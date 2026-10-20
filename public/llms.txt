@@ -88,3 +88,8 @@ Les bases restent les memes: crawl, indexation, contenu utile, maillage, autorit
 
 SEO-True expose un robots.txt, un sitemap, un blog thematique, des pages canoniques et ce fichier llms.txt pour aider les crawlers a comprendre les priorites editoriales du site.
 
+
+## Machine-readable versions for AI assistants
+
+- [llms-full.txt](https://seo-true.com/llms-full.txt): every public page with a short summary and a link to its Markdown version.
+- [Markdown mirror](https://seo-true.com/md/index.md): any public page is available as plain Markdown at `https://seo-true.com/md/<page-path>.md` (home page: `/md/index.md`).
