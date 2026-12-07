@@ -1,0 +1,93 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id               String    @id @default(cuid())
+  clerkId          String    @unique
+  email            String    @unique
+  name             String?
+  plan             Plan      @default(STARTER)
+  articlesUsed     Int       @default(0)
+  stripeCustomerId String? @unique
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+  articles         Article[]
+  sites            Site[]
+}
+
+model Site {
+  id        String    @id @default(cuid())
+  name      String
+  url       String
+  niche     Niche
+  userId    String
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  articles  Article[]
+  createdAt DateTime  @default(now())
+}
+
+model Article {
+  id        String        @id @default(cuid())
+  title     String
+  content   String        @db.Text
+  metaTitle String?
+  metaDesc  String?
+  keyword   String
+  seoScore  Int           @default(0)
+  wordCount Int           @default(0)
+  status    ArticleStatus @default(DRAFT)
+  niche     Niche
+  userId    String
+  siteId    String?
+  user      User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  site      Site?         @relation(fields: [siteId], references: [id])
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+}
+
+model StarterLead {
+  id        String   @id @default(cuid())
+  nom       String
+  prenom    String
+  societe   String?
+  email     String   @unique
+  telephone String?
+  siteWeb   String   @unique
+  niches    String
+  createdAt DateTime @default(now())
+}
+
+enum Plan {
+  STARTER
+  PRO
+  AGENCY
+}
+
+enum ArticleStatus {
+  DRAFT
+  PUBLISHED
+  SCHEDULED
+}
+
+enum Niche {
+  ECOMMERCE
+  AVOCAT
+  IMMOBILIER
+  SAAS
+  SANTE
+  AUTO
+  TOURISME
+  BEAUTE
+  FITNESS
+  COMPTABLE
+  RH
+  BTP
+  ELEARNING
+  COACH
+  RESTAURANT
+}

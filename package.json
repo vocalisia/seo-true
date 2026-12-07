@@ -1,0 +1,51 @@
+{
+  "name": "autoseo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "echo \"⛔ autoseo dev DÉSACTIVÉ — utiliser dev-disabled si vraiment nécessaire (consomme Mammouth API)\" && exit 1",
+    "build": "node scripts/gsc-route-guard.mjs && node scripts/build-homepage-css.mjs && prisma generate && next build",
+    "build:homepage-css": "node scripts/build-homepage-css.mjs",
+    "postinstall": "prisma generate",
+    "start": "echo \"⛔ autoseo start DÉSACTIVÉ — utiliser start-disabled\" && exit 1",
+    "lint": "eslint",
+    "autocontrol": "node scripts/autocontrol.mjs",
+    "autocontrol:local": "node scripts/autocontrol.mjs --url http://localhost:3000",
+    "dev-disabled": "next dev",
+    "start-disabled": "next start"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.80.0",
+    "@base-ui/react": "^1.3.0",
+    "@clerk/nextjs": "^7.0.5",
+    "@prisma/adapter-pg": "^7.5.0",
+    "@prisma/client": "^7.5.0",
+    "@types/pg": "^8.18.0",
+    "@vercel/speed-insights": "^2.0.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.577.0",
+    "next": "16.2.0",
+    "openai": "^6.33.0",
+    "pg": "^8.20.0",
+    "prisma": "^7.5.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "resend": "^6.9.4",
+    "shadcn": "^4.0.8",
+    "stripe": "^20.4.1",
+    "tailwind-merge": "^3.5.0",
+    "tw-animate-css": "^1.4.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.0",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

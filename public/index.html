@@ -12,7 +12,7 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     var _c = (typeof localStorage !== 'undefined') ? localStorage.getItem('st_cookies') : null;
-    gtag('consent', 'default', { analytics_storage: _c === 'rejected' ? 'denied' : 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+    gtag('consent', 'default', { analytics_storage: _c === 'accepted' ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
   </script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-GLPK1L2ZLF"></script>
@@ -20,113 +20,94 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-GLPK1L2ZLF');
+    gtag('config', 'G-GLPK1L2ZLF', { send_page_view: _c === 'accepted' });
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>SEO-True — Articles SEO Haute Autorité par IA</title>
-  <meta name="description" content="Créez des articles SEO haute autorité en 2 minutes avec l'IA. Publiés sur nos domaines DA 40-60+, backlinks inclus. Pour blogueurs, e-commerçants et agences SEO. 1 article gratuit !"/>
-  <meta name="keywords" content="générateur article SEO, IA SEO, backlinks haute autorité, contenu SEO automatique, SEO-True"/>
+  <title>SEO-True : préparation et publication de contenus SEO IA</title>
+  <meta name="description" content="Préparez et publiez des contenus SEO avec l’IA, puis vérifiez leur adoption dans Google. À partir de 17€/mois."/>
   <meta name="robots" content="index, follow"/>
-  <meta property="og:title" content="SEO-True — Articles SEO Haute Autorité générés par IA"/>
-  <meta property="og:description" content="Créez des articles SEO de qualité premium publiés sur des domaines DA 40-60+. Backlinks, trafic, revenus — en automatique."/>
+  <meta property="og:title" content="SEO-True : préparation et publication de contenus SEO IA"/>
+  <meta property="og:description" content="Préparation, publication et suivi des contenus SEO IA : évaluez les livrables et les données observées. Dès 17€/mois."/>
   <meta property="og:type" content="website"/>
   <meta property="og:url" content="https://seo-true.com"/>
   <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="SEO-True | Articles SEO IA publiés sur DA 40-60+"/>
-  <meta name="twitter:description" content="Générez des articles SEO haute autorité en 2 minutes. Backlinks puissants inclus. 1 article gratuit sans CB."/>
-  <meta name="twitter:image" content="https://seo-true.com/og-image.jpg"/>
-  <meta property="og:image" content="https://seo-true.com/og-image.jpg"/>
+  <meta name="twitter:title" content="SEO-True : préparation et publication de contenus SEO IA"/>
+  <meta name="twitter:description" content="Préparation et publication de contenus SEO IA, avec un suivi des résultats observés. Plans à partir de 17€/mois."/>
+  <meta name="twitter:image" content="https://seo-true.com/og-image.png"/>
+  <meta property="og:image" content="https://seo-true.com/og-image.png"/>
   <meta property="og:locale" content="fr_FR"/>
   <meta property="og:site_name" content="SEO-True"/>
   <link rel="canonical" href="https://seo-true.com/"/>
-  <link rel="alternate" hreflang="fr" href="https://seo-true.com"/>
-  <link rel="alternate" hreflang="en" href="https://seo-true.com/en/"/>
+  <!-- Webmaster verification tokens — replace REPLACE_WITH_* with actual values from each platform -->
+  <!-- GSC: verified at domain level via DNS (sc-domain:seo-true.com) — meta tag redundant -->
+  <!-- <meta name="msvalidate.01" content="REPLACE_WITH_BING_TOKEN" /> -->
+  <!-- <meta name="yandex-verification" content="REPLACE_WITH_YANDEX_TOKEN" /> -->
+  <!-- <meta name="facebook-domain-verification" content="REPLACE_WITH_FB_TOKEN" /> -->
+  <link rel="alternate" hreflang="fr" href="https://seo-true.com/"/>
+  <link rel="alternate" hreflang="x-default" href="https://seo-true.com/"/>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@graph": [
+    "@type": "WebSite",
+    "@id": "https://seo-true.com/#website",
+    "name": "SEO-True",
+    "url": "https://seo-true.com",
+    "inLanguage": ["fr", "en"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://seo-true.com/#organization",
+    "name": "SEO-True",
+    "url": "https://seo-true.com",
+    "logo": {"@type": "ImageObject", "url": "https://seo-true.com/og-image.png", "width": 1200, "height": 630},
+    "description": "Plateforme de génération d'articles SEO haute autorité par intelligence artificielle",
+    "sameAs": ["https://www.linkedin.com/company/seo-true","https://x.com/seotrue"],
+    "foundingDate": "2025",
+    "areaServed": ["FR","CH","BE","CA","US","GB"],
+    "knowsLanguage": ["fr","en"],
+    "contactPoint": {"@type":"ContactPoint","contactType":"customer support","email":"contact@seo-true.com","availableLanguage":["French","English"]}
+  }
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "@id": "https://seo-true.com/#software", "name": "SEO-True", "url": "https://seo-true.com", "image": "https://seo-true.com/og-image.png", "description": "Générateur d'articles SEO haute autorité par intelligence artificielle. Publiés sur domaines DA 40-60+.", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "featureList": "AI article generation, High-authority backlinks, DA 40-60+ domains, Auto-publishing, SEO optimization", "provider": {"@type": "Organization", "name": "SEO-True", "url": "https://seo-true.com", "sameAs": ["https://www.linkedin.com/in/vocalisia/", "https://x.com/VocalisAi"], "@id": "https://seo-true.com/#organization"}}</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "name": "SEO-True FAQ",
+    "mainEntity": [
       {
-        "@type": "Organization",
-        "name": "SEO-True",
-        "url": "https://seo-true.com",
-        "logo": "https://seo-true.com/og-image.jpg",
-        "description": "Plateforme de génération d'articles SEO haute autorité par intelligence artificielle",
-        "sameAs": ["https://www.linkedin.com/company/seo-true","https://x.com/seotrue"],
-        "foundingDate": "2025",
-        "areaServed": ["FR","CH","BE","CA","US","GB"],
-        "knowsLanguage": ["fr","en"],
-        "contactPoint": {"@type":"ContactPoint","contactType":"customer support","email":"contact@seo-true.com","availableLanguage":["French","English"]}
+        "@type": "Question",
+        "name": "Où sont publiés mes articles SEO ?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Sur nos sous-domaines haute autorité (DA 40-60+). Chaque article contient des backlinks vers votre site et vers l'écosystème Vocalis."}
       },
       {
-        "@type": "SoftwareApplication",
-        "name": "SEO-True",
-        "url": "https://seo-true.com",
-        "description": "Générateur d'articles SEO haute autorité par intelligence artificielle. Publiés sur domaines DA 40-60+.",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Web",
-        "offers": [
-          {"@type": "Offer", "name": "Starter", "availability": "https://schema.org/InStock", "url": "https://seo-true.com/#pricing"},
-          {"@type": "Offer", "name": "Pro", "availability": "https://schema.org/InStock", "url": "https://seo-true.com/#pricing"},
-          {"@type": "Offer", "name": "Agency", "availability": "https://schema.org/InStock", "url": "https://seo-true.com/#pricing"}
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "512",
-          "bestRating": "5"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": {"@type": "Person", "name": "Marc D."},
-            "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
-            "reviewBody": "SEO-True a propulsé notre site en première page Google en 3 semaines. Le ROI est incroyable."
-          },
-          {
-            "@type": "Review",
-            "author": {"@type": "Person", "name": "Sophie L."},
-            "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
-            "reviewBody": "Notre trafic organique a augmenté de 180% en 2 mois grâce aux articles IA de haute qualité."
-          },
-          {
-            "@type": "Review",
-            "author": {"@type": "Person", "name": "Thomas R."},
-            "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
-            "reviewBody": "La publication sur des sites à forte autorité fait toute la différence. Nos backlinks ont explosé."
-          }
-        ]
+        "@type": "Question",
+        "name": "Les articles sont-ils uniques ?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Oui, 100% uniques, générés par IA et vérifiés anti-plagiat. Optimisés SEO avec mots-clés, structure Hn et maillage interne."}
       },
       {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Où sont publiés mes articles SEO ?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Sur nos sous-domaines haute autorité (DA 40-60+). Chaque article contient des backlinks vers votre site et vers l'écosystème Vocalis."}
-          },
-          {
-            "@type": "Question",
-            "name": "Les articles sont-ils uniques ?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Oui, 100% uniques, générés par IA et vérifiés anti-plagiat. Optimisés SEO avec mots-clés, structure Hn et maillage interne."}
-          },
-          {
-            "@type": "Question",
-            "name": "Combien de temps pour voir des résultats SEO ?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Les premiers articles sont indexés en 24-72h. Le trafic organique commence à arriver sous 2-4 semaines."}
-          },
-          {
-            "@type": "Question",
-            "name": "L'article gratuit nécessite-t-il une carte bancaire ?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Non, le premier article SEO est 100% gratuit sans carte bancaire requise."}
-          }
-        ]
+        "@type": "Question",
+        "name": "Combien de temps pour voir des résultats SEO ?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Le délai d'exploration et d'indexation varie selon la page et le site. Suivez les impressions et les clics dans Search Console pour mesurer les résultats."}
+      },
+      {
+        "@type": "Question",
+        "name": "Comment fonctionne la génération d'articles IA ?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Notre IA génère des articles SEO optimisés, vérifiés anti-plagiat, et les publie automatiquement sur des domaines haute autorité DA 40-60+. Chaque article inclut des backlinks vers votre site."}
       }
     ]
   }
   </script>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap"></noscript>
+  <link rel="stylesheet" href="/homepage-tw.css">
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap');
+    /* Google Fonts chargées via <link> non-bloquant en dehors du <style> */
     :root{--grad-primary:linear-gradient(135deg,#22d3ee,#6366f1,#ec4899);--grad-cta:linear-gradient(135deg,#6366f1,#8b5cf6);--color-indigo:#6366f1;--color-purple:#8b5cf6;--color-cyan:#22d3ee}
     *{font-family:'Inter',sans-serif;scroll-behavior:smooth}
     /* Global micro-animations */
@@ -137,6 +118,9 @@
     .card-hover{transition:all .3s ease}.card-hover:hover{transform:translateY(-6px);box-shadow:0 0 40px rgba(99,102,241,0.2)}
     .shine{position:relative;overflow:hidden}.shine::after{content:'';position:absolute;top:-50%;left:-75%;width:50%;height:200%;background:rgba(255,255,255,0.1);transform:skewX(-25deg);animation:shine 4s infinite}
     @keyframes shine{0%{left:-75%}100%{left:150%}}
+    @keyframes redditPulse{0%,100%{box-shadow:0 6px 18px rgba(255,69,0,0.35),0 0 0 0 rgba(255,69,0,0.55)}50%{box-shadow:0 10px 28px rgba(255,69,0,0.55),0 0 0 8px rgba(255,69,0,0)}}
+    .reddit-pulse{animation:redditPulse 1.8s ease-in-out infinite}
+    @media (prefers-reduced-motion:reduce){.reddit-pulse{animation:none}}
     .pulse-live{animation:pulseLive 2s infinite}@keyframes pulseLive{0%,100%{opacity:1}50%{opacity:.3}}
     .marquee{animation:marquee 25s linear infinite}@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
     .countdown{font-variant-numeric:tabular-nums}
@@ -191,16 +175,68 @@
     .blog-card-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(99,102,241,0.25) 0%,transparent 60%);transform:translateY(100%);transition:transform .35s ease-out;border-radius:inherit}
     .blog-card-wrap:hover .blog-card-overlay{transform:translateY(0)}
     @media (max-width: 768px) {
+      /* Cards & grids */
       .plan-card { margin-bottom: 1rem; }
       #pricing-grid { grid-template-columns: 1fr !important; }
+      #geotag-grid { grid-template-columns: 1fr !important; }
+      #extras-grid { grid-template-columns: 1fr !important; }
+      #niche-grid { grid-template-columns: repeat(2, 1fr) !important; }
+      #stats-row { grid-template-columns: repeat(2, 1fr) !important; gap: 1rem !important; }
+      #how-steps { grid-template-columns: 1fr !important; gap: 1.5rem !important; }
+      #how-steps .how-connector { display: none !important; }
+      #testimonials-grid { grid-template-columns: 1fr !important; }
+      #before-after { flex-direction: column !important; gap: 1.5rem !important; }
+      /* Nav */
       nav { padding: 0.75rem 1rem !important; }
       nav #nav-links { display: none !important; }
+      /* Forms — prevent zoom on iOS */
       input, textarea, select { font-size: 16px !important; }
+      /* Hero heading — text-6xl (60px) → clamp down to ~36px on 375px */
+      #hero-section h1,
+      #hero-section .text-6xl,
+      .text-6xl.font-black { font-size: clamp(2rem, 9vw, 3.75rem) !important; line-height: 1.1 !important; }
+      #hero-section h1 .text-4xl,
+      #hero-section .text-4xl.font-bold { font-size: clamp(1.25rem, 5vw, 2.25rem) !important; }
+      /* Section headings — text-4xl/5xl → scale down */
+      .text-4xl.font-black, .text-5xl.font-black { font-size: clamp(1.5rem, 6vw, 2.5rem) !important; line-height: 1.2 !important; }
+      /* CTA buttons — full-width, min touch target */
+      .flex.flex-col.sm\\:flex-row > a,
+      .flex.flex-col.sm\\:flex-row > button { min-height: 48px !important; }
+      /* Generous padding reduced on mobile */
+      .py-24 { padding-top: 3.5rem !important; padding-bottom: 3.5rem !important; }
+      .mb-12 { margin-bottom: 2rem !important; }
     }
+    /* CLS reservation — prevent hero shift when JS injects content into #hero-section.
+       Final rendered hero height ≈ 1057px mobile / ≈ 760px desktop. We reserve
+       this space pre-JS so layout doesn't shift. JS content fills the reservation
+       exactly, no visual difference. */
+    #page-home > section.relative:first-of-type{min-height:1100px;contain:layout}
+    #hero-section{min-height:980px;display:block}
+    @media (min-width:768px){
+      #page-home > section.relative:first-of-type{min-height:820px}
+      #hero-section{min-height:720px}
+    }
+    @media (min-width:1024px){
+      #page-home > section.relative:first-of-type{min-height:780px}
+      #hero-section{min-height:680px}
+    }
+    /* Once JS finishes rendering the hero, lift the reservation so any
+       responsive overflow simply uses natural height. */
+    body.hero-ready #page-home > section.relative:first-of-type,
+    body.hero-ready #hero-section{min-height:0}
   </style>
+<!-- EEAT-V1:START -->
+<script type="application/ld+json" data-eeat="org">{"@context":"https://schema.org","@type":"Organization","@id":"https://seo-true.com/#organization","name":"SEO-True","url":"https://seo-true.com","logo":{"@type":"ImageObject","url":"https://seo-true.com/og-image.png","width":1200,"height":630},"foundingDate":"2025","publishingPrinciples":"https://seo-true.com/a-propos","ethicsPolicy":"https://seo-true.com/a-propos","correctionsPolicy":"https://seo-true.com/contact","diversityPolicy":"https://seo-true.com/a-propos","knowsAbout":["génération d'articles SEO IA","backlinks haute autorité","domaines DA 40-60+","publication automatisée","SEO IA","stratégie de contenu IA","netlinking IA","optimisation on-page IA"],"sameAs":["https://www.linkedin.com/company/seo-true","https://x.com/seotrue"],"address":{"@type":"PostalAddress","streetAddress":"71-75 Shelton Street, Covent Garden","addressLocality":"London","postalCode":"WC2H 9JQ","addressCountry":"GB"}}</script>
+<script type="application/ld+json" data-eeat="person">{"@context":"https://schema.org","@type":"Person","@id":"https://seo-true.com/#eeat-person-laurent-duplat","name":"Laurent Duplat","jobTitle":"Directeur de la publication, SEO-True","description":"Directeur de la publication de SEO-True. Conçoit la plateforme de génération d'articles SEO IA publiés sur domaines haute autorité.","nationality":"FR","knowsAbout":["SEO IA","backlinks éditoriaux","génération de contenu LLM","schémas structurés Schema.org","stratégie E-E-A-T"],"sameAs":["https://www.linkedin.com/in/vocalisia/","https://x.com/VocalisAi"],"worksFor":{"@id":"https://seo-true.com/#organization"}}</script>
+<!-- EEAT-V1:END -->
+<link rel="stylesheet" href="/portfolio-motion.css">
+<style data-responsive-forms-20261018>@media(max-width:640px){main .grid>*{min-width:0;max-width:100%}main p,main h2,main h3{overflow-wrap:anywhere}form input{min-width:0;max-width:100%}}</style>
 </head>
 
 <body class="bg-[#030014] text-white overflow-x-hidden">
+<h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">SEO-True automatisation SEO IA</h1>
+<!-- Answer-first static block for LLM crawlers (Gemini, Perplexity, Claude) that don't execute JS -->
+<noscript><div style="padding:16px;font-family:sans-serif;max-width:700px"><strong>En bref :</strong> SEO-True est un outil d'automatisation SEO par intelligence artificielle qui génère et publie des articles haute autorité sur des domaines DA 40-60+. Il permet d'obtenir des backlinks puissants et d'augmenter le trafic organique de façon automatique, sans compétences techniques requises.</div></noscript>
 
 <!-- ===== TRANSLATIONS ===== -->
 <script>
@@ -208,10 +244,10 @@ const T = {
   fr: {
     lang: 'fr',
     currency: 'EUR',
-    currencySymbol: '',
-    topBar: 'Nouveaux guides SEO IA disponibles',
+    currencySymbol: '€',
+    topBar: '🔥 OFFRE DE LANCEMENT — -10% sur tous les packs (sauf Lifetime) — Plus que',
     topCta: "J'EN PROFITE →",
-    nav: { niches:'Niches', blog:'📝 Blog SEO', results:'Résultats', pricing:'Contact' },
+    nav: { niches:'Niches', blog:'📝 Blog SEO', results:'Résultats', pricing:'Tarifs' },
     hero: {
       badge: 'articles haute autorité générés ce mois',
       powered: 'Propulsé par',
@@ -219,7 +255,7 @@ const T = {
       title2: 'Haute Autorité',
       title3: 'générés par IA en 2 minutes',
       subtitle: "L'IA qui génère des <strong class='text-white'>articles SEO de qualité premium</strong> publiés sur nos domaines haute autorité. Backlinks, trafic, revenus — en automatique.",
-      cta1: '🚀 1 article GRATUIT',
+      cta1: '🚀 Démarrer maintenant',
       cta2: '📝 Voir le blog',
       noCard: '✓ Pas de carte bancaire',
       freeArticles: '✓ 1 article offert',
@@ -242,49 +278,50 @@ const T = {
     niches: {
       title: 'Que des niches qui',
       titleHL: 'rapportent',
-      subtitle: 'Intentions commerciales et opportunites SEO. Analyses detaillees sur'
+      subtitle: 'CPC moyen de <strong class="text-white">2€ à 40€</strong>. Analyses détaillées sur'
     },
     nicheList: [
-      { icon:'₿', name:'Crypto / Trading', cpc:'High intent' },
-      { icon:'🛡️', name:'VPN / Cybersécurité', cpc:'High intent' },
-      { icon:'💰', name:'Affiliation', cpc:'High intent' },
-      { icon:'💊', name:'CBD / Suppléments', cpc:'High intent' },
-      { icon:'🏠', name:'Prêt Immobilier', cpc:'High intent' },
-      { icon:'💳', name:'Assurances', cpc:'High intent' },
-      { icon:'🎙️', name:'IA / Tech', cpc:'High intent' },
-      { icon:'📈', name:'SaaS Reviews', cpc:'High intent' },
-      { icon:'🎓', name:'Centre de Formation', cpc:'High intent' },
-      { icon:'🏢', name:'Agence Immobilier', cpc:'High intent' },
-      { icon:'🍽️', name:'Restaurant', cpc:'High intent' },
-      { icon:'💈', name:'Salon de Coiffure', cpc:'High intent' },
-      { icon:'☀️', name:'Panneaux Solaires', cpc:'High intent' },
-      { icon:'🔥', name:'Pompe à Chaleur', cpc:'High intent' },
-      { icon:'🔑', name:'Dépannage Serrurerie', cpc:'High intent' },
-      { icon:'⚡', name:'Dépannage Électrique', cpc:'High intent' },
-      { icon:'🔧', name:'Dépannage Plomberie', cpc:'High intent' },
-      { icon:'🔍', name:'Diagnostic Immobilier', cpc:'High intent' },
-      { icon:'🛒', name:'E-commerce', cpc:'High intent' },
-      { icon:'💅', name:'Salon Esthétique', cpc:'High intent' }
+      { icon:'₿', name:'Crypto / Trading', cpc:'12.50€' },
+      { icon:'🛡️', name:'VPN / Cybersécurité', cpc:'8.40€' },
+      { icon:'💰', name:'Affiliation', cpc:'3.20€' },
+      { icon:'💊', name:'CBD / Suppléments', cpc:'6.80€' },
+      { icon:'🏠', name:'Prêt Immobilier', cpc:'42.00€' },
+      { icon:'💳', name:'Assurances', cpc:'38.00€' },
+      { icon:'🎙️', name:'IA / Tech', cpc:'5.90€' },
+      { icon:'📈', name:'SaaS Reviews', cpc:'9.30€' },
+      { icon:'🎓', name:'Centre de Formation', cpc:'7.50€' },
+      { icon:'🏢', name:'Agence Immobilier', cpc:'35.00€' },
+      { icon:'🍽️', name:'Restaurant', cpc:'2.80€' },
+      { icon:'💈', name:'Salon de Coiffure', cpc:'2.50€' },
+      { icon:'☀️', name:'Panneaux Solaires', cpc:'18.00€' },
+      { icon:'🔥', name:'Pompe à Chaleur', cpc:'22.00€' },
+      { icon:'🔑', name:'Dépannage Serrurerie', cpc:'28.00€' },
+      { icon:'⚡', name:'Dépannage Électrique', cpc:'19.00€' },
+      { icon:'🔧', name:'Dépannage Plomberie', cpc:'21.00€' },
+      { icon:'🔍', name:'Diagnostic Immobilier', cpc:'24.00€' },
+      { icon:'🛒', name:'E-commerce', cpc:'4.50€' },
+      { icon:'💅', name:'Salon Esthétique', cpc:'3.20€' }
     ],
     pricing: {
       title: 'Investis dans tes',
       titleHL: 'articles SEO',
       plans: [
         {
-          name: 'Starter',
-          price:'',
-          period:'',
-          desc: 'Pour tester',
-          features: ['1 article SEO', '1 niche', 'Backlinks basiques', 'Publication sous 48h'],
-          cta: 'Commencer gratuitement',
+          name: 'Micro',
+          price: '17',
+          priceOld: '',
+          period: '/mois',
+          desc: '5 articles pour démarrer',
+          features: ['5 articles SEO/mois', '1 niche', 'Backlinks DA 35+', 'Publication sous 48h'],
+          cta: 'Démarrer →',
           popular: false,
-          stripeLink: 'register'
+          stripeLink: 'seo-micro-fr'
         },
         {
           name: 'Pro',
-          price:'',
-          priceOld:'',
-          period:'',
+          price: '47',
+          priceOld: '97',
+          period: '/mois',
           desc: 'Pour scaler',
           features: ['30 articles/mois', 'Toutes les niches', 'Backlinks DA 40+', 'Publication en 24h', 'Liens vers ton site', 'Support prioritaire'],
           cta: 'Débloquer le Pro →',
@@ -293,9 +330,9 @@ const T = {
         },
         {
           name: 'Agency',
-          price:'',
-          priceOld:'',
-          period:'',
+          price: '147',
+          priceOld: '297',
+          period: '/mois',
           desc: 'Pour les agences',
           features: ['100 articles/mois', 'Multi-niches illimité', 'Backlinks DA 60+', 'Publication en 1h', 'White-label', 'Accès API', 'Account manager'],
           cta: 'Passer en Agency →',
@@ -304,9 +341,9 @@ const T = {
         },
         {
           name: 'Lifetime',
-          price:'',
-          priceOld:'',
-          period:'',
+          price: '1497',
+          priceOld: '2997',
+          period: ' une fois',
           desc: 'Accès à vie',
           features: ['30 articles/mois à vie', 'Toutes les niches', 'Backlinks DA 50+', 'Mises à jour incluses', 'Communauté privée', 'Accès bêta features'],
           cta: 'Accès à vie →',
@@ -324,12 +361,12 @@ const T = {
         { quote: "Notre trafic organique a augmenté de 180% en 2 mois grâce aux articles IA de haute qualité.", name: 'Sophie L.', role: 'Directrice Marketing', avatar: 'S', result: '+180% trafic' },
         { quote: "La publication sur des sites à forte autorité fait toute la différence. Nos backlinks ont explosé.", name: 'Thomas R.', role: 'Consultant SEO', avatar: 'T', result: '+47 backlinks DA 50+' },
         { quote: "+340% de trafic organique en 4 mois. J'ai enfin des backlinks qui valent quelque chose.", name: 'Julien M.', role: 'Blogueur Crypto', avatar: 'J', result: '+340% trafic' },
-        { quote: "Avant je payais un montant public pour des articles médiocres. Maintenant 30 articles/mois pour un montant public.", name: 'Camille B.', role: 'E-commerçante', avatar: 'C', result: '97% économie' },
+        { quote: "Avant je payais 2 000€/mois pour des articles médiocres. Maintenant 30 articles/mois pour 47€.", name: 'Camille B.', role: 'E-commerçante', avatar: 'C', result: '97% économie' },
         { quote: "Notre agence gère 12 clients avec le plan Agency. ROI x8 en 6 mois.", name: 'David K.', role: 'Directeur Agence SEO', avatar: 'D', result: 'ROI x8' },
         { quote: "De 0 à 1 200 visites/jour en 3 mois sur ma niche solaire. Je ne m'y attendais pas.", name: 'Pierre A.', role: 'Éditeur Solaire', avatar: 'P', result: '1 200 visites/j' },
         { quote: "Mes articles se classent en top 5 sur Google FR. Les DA 50+ font vraiment la différence.", name: 'Nathalie S.', role: 'Fondatrice SaaS', avatar: 'N', result: 'Top 5 Google' },
         { quote: "J'ai testé 5 outils similaires. SEO-True est le seul où les backlinks survivent 6 mois+.", name: 'Alexis T.', role: 'Consultant SEO', avatar: 'A', result: '6+ mois rétention' },
-        { quote: "Mon site d'assurance passe de 200 à 3 400 clics/mois. Le CPC de un montant public rend ça très rentable.", name: 'Laurent F.', role: 'Courtier Assurance', avatar: 'L', result: '3 400 clics/mois' },
+        { quote: "Mon site d'assurance passe de 200 à 3 400 clics/mois. Le CPC de 38€ rend ça très rentable.", name: 'Laurent F.', role: 'Courtier Assurance', avatar: 'L', result: '3 400 clics/mois' },
         { quote: "Résultats GSC après 6 semaines : +180 impressions → 12 000. J'étais sceptique, je suis converti.", name: 'Mehdi R.', role: 'Growth Hacker', avatar: 'M', result: '+11 820 impressions' },
         { quote: "Plan Agency rentabilisé dès le 1er mois. Mes clients voient leurs positions doubler.", name: 'Sarah D.', role: 'Chef de Projet Digital', avatar: 'S', result: 'Rentabilisé J+30' }
       ]
@@ -352,7 +389,7 @@ const T = {
       items: [
         { q: "Où sont publiés mes articles ?", a: "Sur nos sous-domaines haute autorité (DA 40-60+). Chaque article contient des backlinks vers votre site et vers l'écosystème Vocalis." },
         { q: "Les articles sont-ils uniques ?", a: "Oui, 100% uniques, générés par IA et vérifiés anti-plagiat. Optimisés SEO avec mots-clés, structure Hn, maillage interne." },
-        { q: "Combien de temps pour voir des résultats ?", a: "Les premiers articles sont indexés en 24-72h. Le trafic organique commence à arriver sous 2-4 semaines." },
+        { q: "Combien de temps pour voir des résultats ?", a: "Le délai d'exploration et d'indexation varie selon la page et le site. Suivez les impressions et les clics dans Search Console pour mesurer les résultats." },
         { q: "Je peux choisir les sujets ?", a: "Oui ! Donnez vos mots-clés ou laissez notre IA trouver les meilleurs sujets pour votre niche." },
         { q: "Remboursement ?", a: "Garantie 30 jours satisfait ou remboursé sur tous les plans." }
       ]
@@ -375,31 +412,7 @@ const T = {
       backToBlog: '← Retour au blog',
       ctaTitle: 'Tu veux des articles comme celui-ci pour ton site ?',
       ctaDesc: 'SEO-True génère des articles SEO haute autorité en 2 minutes. Technologie',
-      ctaCta: '🚀 1 article gratuit'
-    },
-    admin: {
-      title: '⚙️ Panneau Admin — Blog',
-      subtitle: 'Publie des articles SEO chaque jour',
-      password: 'Mot de passe admin',
-      enter: 'Entrer',
-      newArticle: '✏️ Nouvel article',
-      allArticles: '📋 Tous les articles',
-      schedule: '📅 Planification',
-      titleLabel: "Titre de l'article *",
-      category: 'Catégorie',
-      status: 'Statut',
-      published: '✅ Publié',
-      draft: '📝 Brouillon',
-      scheduled: '📅 Planifié',
-      keywords: 'Mots-clés SEO',
-      metaDesc: 'Meta description',
-      imageUrl: 'Image URL (optionnel)',
-      content: 'Contenu (Markdown)',
-      publish: "💾 Publier l'article",
-      saveDraft: '📝 Brouillon',
-      preview: '👁 Aperçu en direct',
-      autoBacklinks: '🔗 Ressources optionnelles',
-      autoBacklinksDesc: 'Ajoutez uniquement des ressources pertinentes, sans maillage automatique vers'
+      ctaCta: '🚀 Découvrir SEO-True'
     },
     categories: {
       seo: '🔍 SEO',
@@ -413,18 +426,18 @@ const T = {
       titleHL: 'Articles + Villes 📍',
       subtitle: 'Un article SEO unique par ville francophone — France, Belgique, Suisse, Canada FR, DOM-TOM, Maghreb. Rankez sur chaque marché local.',
       plans: [
-        { tier:'MICRO', cities:'5', articles:'5', price:'', period:'', popular:false, color:'cyan', features:['5 articles SEO géo-ciblés','5 villes francophones au choix','1 article unique par ville','Backlinks DA 40+ inclus','Maillage SEO local'], cta:'Démarrer →', priceId:'geo-5' },
-        { tier:'LOCAL', cities:'10', articles:'10', price:'', period:'', popular:false, color:'indigo', features:['10 articles SEO géo-ciblés','10 villes francophones au choix','1 article unique par ville','Backlinks DA 45+ inclus','Maillage SEO local'], cta:'Ajouter 10 villes →', priceId:'geo-10' },
-        { tier:'RÉGIONAL', cities:'30', articles:'30', price:'', period:'', popular:true, color:'purple', features:['30 articles SEO géo-ciblés','30 villes francophones au choix','1 article unique par ville','Backlinks DA 50+ inclus','Maillage SEO local + national'], cta:'Ajouter 30 villes →', priceId:'geo-30' },
-        { tier:'NATIONAL', cities:'60', articles:'60', price:'', period:'', popular:false, color:'pink', features:['60 articles SEO géo-ciblés','60 villes francophones au choix','1 article unique par ville','Backlinks DA 55+ inclus','Couverture francophonie complète'], cta:'Ajouter 60 villes →', priceId:'geo-60' }
+        { tier:'MICRO', cities:'5', articles:'5', price:'49€', period:'/mois', popular:false, color:'cyan', features:['5 articles SEO géo-ciblés','5 villes francophones au choix','1 article unique par ville','Backlinks DA 40+ inclus','Maillage SEO local'], cta:'Démarrer →', priceId:'geo-5' },
+        { tier:'LOCAL', cities:'10', articles:'10', price:'69€', period:'/mois', popular:false, color:'indigo', features:['10 articles SEO géo-ciblés','10 villes francophones au choix','1 article unique par ville','Backlinks DA 45+ inclus','Maillage SEO local'], cta:'Ajouter 10 villes →', priceId:'geo-10' },
+        { tier:'RÉGIONAL', cities:'30', articles:'30', price:'149€', period:'/mois', popular:true, color:'purple', features:['30 articles SEO géo-ciblés','30 villes francophones au choix','1 article unique par ville','Backlinks DA 50+ inclus','Maillage SEO local + national'], cta:'Ajouter 30 villes →', priceId:'geo-30' },
+        { tier:'NATIONAL', cities:'60', articles:'60', price:'299€', period:'/mois', popular:false, color:'pink', features:['60 articles SEO géo-ciblés','60 villes francophones au choix','1 article unique par ville','Backlinks DA 55+ inclus','Couverture francophonie complète'], cta:'Ajouter 60 villes →', priceId:'geo-60' }
       ]
     },
     extras: {
       title: 'Allez plus loin',
       plans: [
-        { name:'Newsletter SEO', price:'', period:'', icon:'📧', desc:'Tips SEO & IA chaque semaine pour rester devant les mises à jour Google.', features:['Email hebdomadaire','Tips SEO & outils','Actu IA','Études de cas'], cta:"S'abonner →", priceId:'price_1TINUlBJD1Ga5lmqIgCdj8wL' },
-        { name:'Ebook : Perform SEO', price:'', period:'', icon:'📕', desc:'Guide complet 150 pages pour dominer Google en 2026.', features:['150 pages PDF','Stratégies étape par étape','Cas réels','Téléchargement immédiat'], cta:"Télécharger →", priceId:'price_1TINUmBJD1Ga5lmqjmMfjKN1' },
-        { name:'Coaching SEO 1-to-1', price:'', period:'', icon:'🎯', desc:"Session privée 30 min avec un expert SEO. Audit personnalisé.", features:["Appel privé 30min","Audit complet du site","Plan d'action","Enregistrement inclus"], cta:'Réserver →', priceId:'price_1TINUnBJD1Ga5lmqSrg70tEJ' }
+        { name:'Reddit Backlinks DoFollow', price:'49€', period:'/mois', icon:'🔗', desc:'Backlinks DoFollow white-hat depuis Reddit — karma farming organique, AMA, wiki/sidebar, citations IA générative.', features:['1 backlink DoFollow/mois','Karma farming organique','Citation ChatGPT/Perplexity','Sans engagement'], cta:'Voir les offres →', priceId:'', link:'/services/reddit-backlinks' },
+        { name:'Ebook : Perform SEO', price:'49€', period:' une fois', icon:'📕', desc:'Guide complet 150 pages pour dominer Google en 2026.', features:['150 pages PDF','Stratégies étape par étape','Cas réels','Téléchargement immédiat'], cta:"Télécharger →", priceId:'price_1TINUmBJD1Ga5lmqjmMfjKN1' },
+        { name:'Coaching SEO 1-to-1', price:'500€', period:' une fois', icon:'🎯', desc:"Session privée 30 min avec un expert SEO. Audit personnalisé.", features:["Appel privé 30min","Audit complet du site","Plan d'action","Enregistrement inclus"], cta:'Réserver →', priceId:'price_1TINUnBJD1Ga5lmqSrg70tEJ' }
       ]
     },
     beforeAfter: {
@@ -446,10 +459,10 @@ const T = {
   en: {
     lang: 'en',
     currency: 'USD',
-    currencySymbol: '',
-    topBar: 'Nouveaux guides SEO IA disponibles',
+    currencySymbol: '$',
+    topBar: '🔥 LAUNCH OFFER — 10% OFF all plans (excl. Lifetime) — Only',
     topCta: 'CLAIM NOW →',
-    nav: { niches:'Niches', blog:'📝 SEO Blog', results:'Results', pricing:'Contact' },
+    nav: { niches:'Niches', blog:'📝 SEO Blog', results:'Results', pricing:'Pricing' },
     hero: {
       badge: 'high-authority articles generated this month',
       powered: 'Powered by',
@@ -480,29 +493,29 @@ const T = {
     niches: {
       title: 'Only niches that',
       titleHL: 'make money',
-      subtitle: 'Commercial intent, SEO niches and pages to prioritize. Detailed analysis on'
+      subtitle: 'Average CPC from <strong class="text-white">$2 to $40</strong>. Detailed analysis on'
     },
     nicheList: [
-      { icon:'â'¿', name:'Crypto / Trading', cpc:'High intent' },
-      { icon:'🛡️', name:'VPN / Cybersecurity', cpc:'High intent' },
-      { icon:'💰', name:'Affiliate Marketing', cpc:'High intent' },
-      { icon:'💊', name:'CBD / Supplements', cpc:'High intent' },
-      { icon:'🏠', name:'Mortgage / Loans', cpc:'High intent' },
-      { icon:'💳', name:'Insurance', cpc:'High intent' },
-      { icon:'🎙️', name:'AI / Tech', cpc:'High intent' },
-      { icon:'📈', name:'SaaS Reviews', cpc:'High intent' },
-      { icon:'🎓', name:'Training Center', cpc:'High intent' },
-      { icon:'🏢', name:'Real Estate Agency', cpc:'High intent' },
-      { icon:'🍽️', name:'Restaurant', cpc:'High intent' },
-      { icon:'💈', name:'Hair Salon', cpc:'High intent' },
-      { icon:'☀️', name:'Solar Panels', cpc:'High intent' },
-      { icon:'🔥', name:'Heat Pump', cpc:'High intent' },
-      { icon:'🔑', name:'Locksmith Emergency', cpc:'High intent' },
-      { icon:'âš¡', name:'Electrical Emergency', cpc:'High intent' },
-      { icon:'🔧', name:'Plumbing Emergency', cpc:'High intent' },
-      { icon:'🔍', name:'Property Diagnostics', cpc:'High intent' },
-      { icon:'🛒', name:'E-commerce', cpc:'High intent' },
-      { icon:'💅', name:'Beauty Salon', cpc:'High intent' }
+      { icon:'₿', name:'Crypto / Trading', cpc:'$12.50' },
+      { icon:'🛡️', name:'VPN / Cybersecurity', cpc:'$8.40' },
+      { icon:'💰', name:'Affiliate Marketing', cpc:'$3.20' },
+      { icon:'💊', name:'CBD / Supplements', cpc:'$6.80' },
+      { icon:'🏠', name:'Mortgage / Loans', cpc:'$42.00' },
+      { icon:'💳', name:'Insurance', cpc:'$38.00' },
+      { icon:'🎙️', name:'AI / Tech', cpc:'$5.90' },
+      { icon:'📈', name:'SaaS Reviews', cpc:'$9.30' },
+      { icon:'🎓', name:'Training Center', cpc:'$7.50' },
+      { icon:'🏢', name:'Real Estate Agency', cpc:'$35.00' },
+      { icon:'🍽️', name:'Restaurant', cpc:'$2.80' },
+      { icon:'💈', name:'Hair Salon', cpc:'$2.50' },
+      { icon:'☀️', name:'Solar Panels', cpc:'$18.00' },
+      { icon:'🔥', name:'Heat Pump', cpc:'$22.00' },
+      { icon:'🔑', name:'Locksmith Emergency', cpc:'$28.00' },
+      { icon:'⚡', name:'Electrical Emergency', cpc:'$19.00' },
+      { icon:'🔧', name:'Plumbing Emergency', cpc:'$21.00' },
+      { icon:'🔍', name:'Property Diagnostics', cpc:'$24.00' },
+      { icon:'🛒', name:'E-commerce', cpc:'$4.50' },
+      { icon:'💅', name:'Beauty Salon', cpc:'$3.20' }
     ],
     pricing: {
       title: 'Invest in your',
@@ -510,9 +523,9 @@ const T = {
       plans: [
         {
           name: 'Starter',
-          price:'',
-          priceOld:'',
-          period:'',
+          price: '19',
+          priceOld: '',
+          period: ' one-time',
           desc: 'To get started',
           features: ['5 SEO articles', '1 niche', 'Basic backlinks', 'Published in 48h'],
           cta: 'Get Started →',
@@ -521,9 +534,9 @@ const T = {
         },
         {
           name: 'Pro',
-          price:'',
-          priceOld:'',
-          period:'',
+          price: '47',
+          priceOld: '97',
+          period: '/month',
           desc: 'To scale',
           features: ['30 articles/month', 'All niches', 'DA 40+ Backlinks', 'Published in 24h', 'Links to your site', 'Priority support'],
           cta: 'Unlock Pro →',
@@ -532,9 +545,9 @@ const T = {
         },
         {
           name: 'Agency',
-          price:'',
-          priceOld:'',
-          period:'',
+          price: '147',
+          priceOld: '297',
+          period: '/month',
           desc: 'For agencies',
           features: ['100 articles/month', 'Unlimited multi-niche', 'DA 60+ Backlinks', 'Published in 1h', 'White-label', 'API access', 'Account manager'],
           cta: 'Go Agency →',
@@ -543,9 +556,9 @@ const T = {
         },
         {
           name: 'Lifetime',
-          price:'',
-          priceOld:'',
-          period:'',
+          price: '1,497',
+          priceOld: '2,997',
+          period: ' one-time',
           desc: 'Lifetime access',
           features: ['15 articles/month forever', 'All niches', 'DA 50+ Backlinks', 'Updates included', 'Private community', 'Beta features access'],
           cta: 'Get Lifetime →',
@@ -563,12 +576,12 @@ const T = {
         { quote: "Our organic traffic grew 180% in 2 months thanks to the high-quality AI articles.", name: 'Sophie L.', role: 'Marketing Director', avatar: 'S', result: '+180% traffic' },
         { quote: "Publishing on high-authority sites makes all the difference. Our backlinks skyrocketed.", name: 'Thomas R.', role: 'SEO Consultant', avatar: 'T', result: '+47 DA 50+ links' },
         { quote: "+340% organic traffic in 4 months. Finally backlinks that are actually worth something.", name: 'Julian M.', role: 'Crypto Blogger', avatar: 'J', result: '+340% traffic' },
-        { quote: "I was paying un montant public for mediocre articles. Now 30 articles/month for un montant public", name: 'Camille B.', role: 'E-commerce Owner', avatar: 'C', result: '97% cost saving' },
+        { quote: "I was paying $2,000/month for mediocre articles. Now 30 articles/month for $47.", name: 'Camille B.', role: 'E-commerce Owner', avatar: 'C', result: '97% cost saving' },
         { quote: "Our agency manages 12 clients with the Agency plan. 8x ROI in 6 months.", name: 'David K.', role: 'SEO Agency Director', avatar: 'D', result: '8x ROI' },
         { quote: "From 0 to 1,200 visits/day in 3 months in the solar niche. Didn't expect that.", name: 'Peter A.', role: 'Solar Niche Publisher', avatar: 'P', result: '1,200 visits/day' },
         { quote: "My articles rank in the top 5 on Google. The DA 50+ sites make all the difference.", name: 'Natalie S.', role: 'SaaS Founder', avatar: 'N', result: 'Top 5 Google' },
         { quote: "Tried 5 similar tools. SEO-True is the only one where backlinks last 6+ months.", name: 'Alex T.', role: 'SEO Consultant', avatar: 'A', result: '6+ months retention' },
-        { quote: "My insurance site went from 200 to 3,400 clicks/month. At un montant public CPC, very profitable.", name: 'Laurent F.', role: 'Insurance Broker', avatar: 'L', result: '3,400 clicks/month' },
+        { quote: "My insurance site went from 200 to 3,400 clicks/month. At $38 CPC, very profitable.", name: 'Laurent F.', role: 'Insurance Broker', avatar: 'L', result: '3,400 clicks/month' },
         { quote: "GSC results after 6 weeks: +180 impressions → 12,000. I was skeptical, now I'm a convert.", name: 'Mike R.', role: 'Growth Hacker', avatar: 'M', result: '+11,820 impressions' },
         { quote: "Agency plan paid for itself in month 1. Clients see their rankings double.", name: 'Sarah D.', role: 'Digital Project Manager', avatar: 'S', result: 'ROI in month 1' }
       ]
@@ -591,7 +604,7 @@ const T = {
       items: [
         { q:"Where are my articles published?", a:"On our high-authority subdomains (DA 40-60+). Each article contains backlinks to your site and the Vocalis ecosystem." },
         { q:"Are articles unique?", a:"Yes, 100% unique, AI-generated and plagiarism-checked. SEO optimized with keywords, Hn structure, internal linking." },
-        { q:"How long to see results?", a:"First articles are indexed in 24-72h. Organic traffic starts within 2-4 weeks." },
+        { q:"How long to see results?", a:"Crawling, indexing and organic traffic vary by page and site. Check Search Console to follow impressions and clicks." },
         { q:"Can I choose topics?", a:"Yes! Provide your keywords or let our AI find the best topics for your niche." },
         { q:"Refund policy?", a:"30-day money-back guarantee on all plans." }
       ]
@@ -611,17 +624,6 @@ const T = {
       ctaDesc:'SEO-True generates high-authority SEO articles in 2 minutes. Technology',
       ctaCta:'🚀 1 free article'
     },
-    admin: {
-      title:'⚙️ Admin Panel — Blog', subtitle:'Publish SEO articles daily',
-      password:'Admin password', enter:'Enter',
-      newArticle:'✏️ New article', allArticles:'📋 All articles', schedule:'📅 Schedule',
-      titleLabel:'Article title *', category:'Category', status:'Status',
-      published:'✅ Published', draft:'📝 Draft', scheduled:'📅 Scheduled',
-      keywords:'SEO keywords', metaDesc:'Meta description', imageUrl:'Image URL (optional)',
-      content:'Content (Markdown)', publish:'💾 Publish article', saveDraft:'📝 Draft',
-      preview:'👁 Live preview', autoBacklinks:'🔗 Optional resources',
-      autoBacklinksDesc:'Add only relevant resources, without automatic links to'
-    },
     categories: {
       seo:'🔍 SEO', ia:'🤖 AI', affiliation:'💰 Affiliate',
       niche:'🎯 Niches', monetisation:'🏦 Monetization'
@@ -631,18 +633,18 @@ const T = {
       titleHL: 'Articles + Cities 📍',
       subtitle: 'One unique SEO article per English-speaking city — UK, USA, Australia, Canada EN, Ireland. Rank on every local market.',
       plans: [
-        { tier:'MICRO', cities:'5', articles:'5', price:'', period:'', popular:false, color:'cyan', features:['5 geo-targeted SEO articles','5 English-speaking cities','1 unique article per city','DA 40+ backlinks included','Local SEO interlinking'], cta:'Get Started →', priceId:'geo-5' },
-        { tier:'LOCAL', cities:'10', articles:'10', price:'', period:'', popular:false, color:'indigo', features:['10 geo-targeted SEO articles','10 English-speaking cities','1 unique article per city','DA 45+ backlinks included','Local SEO interlinking'], cta:'Add 10 Cities →', priceId:'geo-10' },
-        { tier:'REGIONAL', cities:'30', articles:'30', price:'', period:'', popular:true, color:'purple', features:['30 geo-targeted SEO articles','30 English-speaking cities','1 unique article per city','DA 50+ backlinks included','Local + national SEO mesh'], cta:'Add 30 Cities →', priceId:'geo-30' },
-        { tier:'NATIONAL', cities:'60', articles:'60', price:'', period:'', popular:false, color:'pink', features:['60 geo-targeted SEO articles','60 English-speaking cities','1 unique article per city','DA 55+ backlinks included','Full English-speaking coverage'], cta:'Add 60 Cities →', priceId:'geo-60' }
+        { tier:'MICRO', cities:'5', articles:'5', price:'$49', period:'/month', popular:false, color:'cyan', features:['5 geo-targeted SEO articles','5 English-speaking cities','1 unique article per city','DA 40+ backlinks included','Local SEO interlinking'], cta:'Get Started →', priceId:'geo-5' },
+        { tier:'LOCAL', cities:'10', articles:'10', price:'$69', period:'/month', popular:false, color:'indigo', features:['10 geo-targeted SEO articles','10 English-speaking cities','1 unique article per city','DA 45+ backlinks included','Local SEO interlinking'], cta:'Add 10 Cities →', priceId:'geo-10' },
+        { tier:'REGIONAL', cities:'30', articles:'30', price:'$149', period:'/month', popular:true, color:'purple', features:['30 geo-targeted SEO articles','30 English-speaking cities','1 unique article per city','DA 50+ backlinks included','Local + national SEO mesh'], cta:'Add 30 Cities →', priceId:'geo-30' },
+        { tier:'NATIONAL', cities:'60', articles:'60', price:'$299', period:'/month', popular:false, color:'pink', features:['60 geo-targeted SEO articles','60 English-speaking cities','1 unique article per city','DA 55+ backlinks included','Full English-speaking coverage'], cta:'Add 60 Cities →', priceId:'geo-60' }
       ]
     },
     extras: {
       title: 'More ways to grow',
       plans: [
-        { name:'SEO Newsletter', price:'', period:'', icon:'📧', desc:'Weekly SEO tips & AI insights to stay ahead of Google updates.', features:['Weekly email','SEO tips & tricks','AI tools news','Case studies'], cta:'Subscribe →', priceId:'price_1TINUlBJD1Ga5lmqIgCdj8wL' },
-        { name:'Ebook: Perform SEO', price:'', period:'', icon:'📕', desc:'150-page complete guide to dominate Google in 2026.', features:['150 pages PDF','Step-by-step strategies','Real case studies','Instant download'], cta:'Download Now →', priceId:'price_1TINUmBJD1Ga5lmqjmMfjKN1' },
-        { name:'SEO Coaching 1-to-1', price:'', period:'', icon:'🎯', desc:'30-min private session with an SEO expert. Personalized audit.', features:['30min private call','Full site audit','Action plan','Recording included'], cta:'Book Session →', priceId:'price_1TINUnBJD1Ga5lmqSrg70tEJ' }
+        { name:'Reddit DoFollow Backlinks', price:'$49', period:'/month', icon:'🔗', desc:'White-hat DoFollow backlinks from Reddit — organic karma farming, AMA, wiki/sidebar, generative AI citations.', features:['1 DoFollow backlink/month','Organic karma farming','ChatGPT/Perplexity citation','No commitment'], cta:'View offers →', priceId:'', link:'/services/reddit-backlinks-en' },
+        { name:'Ebook: Perform SEO', price:'$49', period:' one-time', icon:'📕', desc:'150-page complete guide to dominate Google in 2026.', features:['150 pages PDF','Step-by-step strategies','Real case studies','Instant download'], cta:'Download Now →', priceId:'price_1TINUmBJD1Ga5lmqjmMfjKN1' },
+        { name:'SEO Coaching 1-to-1', price:'$500', period:' one-time', icon:'🎯', desc:'30-min private session with an SEO expert. Personalized audit.', features:['30min private call','Full site audit','Action plan','Recording included'], cta:'Book Session →', priceId:'price_1TINUnBJD1Ga5lmqSrg70tEJ' }
       ]
     },
     beforeAfter: {
@@ -664,8 +666,8 @@ const T = {
   nl: {
     lang: 'nl',
     currency: 'EUR',
-    currencySymbol: '',
-    topBar: 'Nouveaux guides SEO IA disponibles',
+    currencySymbol: '€',
+    topBar: '🔥 LANCEERAANBIEDING — 10% KORTING op alle pakketten (excl. Lifetime) — Nog',
     topCta: 'NU CLAIMEN →',
     nav: { niches:'Niches', blog:'📝 SEO Blog', results:'Resultaten', pricing:'Tarieven' },
     hero: {
@@ -698,38 +700,38 @@ const T = {
     niches: {
       title: 'Alleen niches die',
       titleHL: 'geld opleveren',
-      subtitle: 'Commerci?le intenties en SEO-kansen. Gedetailleerde analyses op'
+      subtitle: 'Gemiddelde CPC van <strong class="text-white">€2 tot €40</strong>. Gedetailleerde analyses op'
     },
     nicheList: [
-      { icon:'₿', name:'Crypto / Trading', cpc:'High intent' },
-      { icon:'🛡️', name:'VPN / Cybersecurity', cpc:'High intent' },
-      { icon:'💰', name:'Affiliate Marketing', cpc:'High intent' },
-      { icon:'💊', name:'CBD / Supplementen', cpc:'High intent' },
-      { icon:'🏠', name:'Hypotheek / Leningen', cpc:'High intent' },
-      { icon:'💳', name:'Verzekeringen', cpc:'High intent' },
-      { icon:'🎙️', name:'AI / Tech', cpc:'High intent' },
-      { icon:'📈', name:'SaaS Reviews', cpc:'High intent' },
-      { icon:'🎓', name:'Opleidingscentrum', cpc:'High intent' },
-      { icon:'🏢', name:'Makelaarskantoor', cpc:'High intent' },
-      { icon:'🍽️', name:'Restaurant', cpc:'High intent' },
-      { icon:'💈', name:'Kapsalon', cpc:'High intent' },
-      { icon:'☀️', name:'Zonnepanelen', cpc:'High intent' },
-      { icon:'🔥', name:'Warmtepomp', cpc:'High intent' },
-      { icon:'🔑', name:'Slotenmaker Spoed', cpc:'High intent' },
-      { icon:'⚡', name:'Elektricien Spoed', cpc:'High intent' },
-      { icon:'🔧', name:'Loodgieter Spoed', cpc:'High intent' },
-      { icon:'🔍', name:'Woningdiagnostiek', cpc:'High intent' },
-      { icon:'🛒', name:'E-commerce', cpc:'High intent' },
-      { icon:'💅', name:'Schoonheidssalon', cpc:'High intent' }
+      { icon:'₿', name:'Crypto / Trading', cpc:'€12,50' },
+      { icon:'🛡️', name:'VPN / Cybersecurity', cpc:'€8,40' },
+      { icon:'💰', name:'Affiliate Marketing', cpc:'€3,20' },
+      { icon:'💊', name:'CBD / Supplementen', cpc:'€6,80' },
+      { icon:'🏠', name:'Hypotheek / Leningen', cpc:'€42,00' },
+      { icon:'💳', name:'Verzekeringen', cpc:'€38,00' },
+      { icon:'🎙️', name:'AI / Tech', cpc:'€5,90' },
+      { icon:'📈', name:'SaaS Reviews', cpc:'€9,30' },
+      { icon:'🎓', name:'Opleidingscentrum', cpc:'€7,50' },
+      { icon:'🏢', name:'Makelaarskantoor', cpc:'€35,00' },
+      { icon:'🍽️', name:'Restaurant', cpc:'€2,80' },
+      { icon:'💈', name:'Kapsalon', cpc:'€2,50' },
+      { icon:'☀️', name:'Zonnepanelen', cpc:'€18,00' },
+      { icon:'🔥', name:'Warmtepomp', cpc:'€22,00' },
+      { icon:'🔑', name:'Slotenmaker Spoed', cpc:'€28,00' },
+      { icon:'⚡', name:'Elektricien Spoed', cpc:'€19,00' },
+      { icon:'🔧', name:'Loodgieter Spoed', cpc:'€21,00' },
+      { icon:'🔍', name:'Woningdiagnostiek', cpc:'€24,00' },
+      { icon:'🛒', name:'E-commerce', cpc:'€4,50' },
+      { icon:'💅', name:'Schoonheidssalon', cpc:'€3,20' }
     ],
     pricing: {
       title: 'Investeer in je',
       titleHL: 'SEO-artikelen',
       plans: [
-        { name: 'Starter', price:'', priceOld:'', period:'', desc: 'Om te starten', features: ['5 SEO-artikelen', '1 niche', 'Basis backlinks', 'Gepubliceerd in 48u'], cta: 'Begin nu →', popular: false, stripeLink: 'price_1TINUjBJD1Ga5lmqvbjW63Po' },
-        { name: 'Pro', price:'', priceOld:'', period:'', desc: 'Om op te schalen', features: ['30 artikelen/maand', 'Alle niches', 'DA 40+ Backlinks', 'Gepubliceerd in 24u', 'Links naar je site', 'Prioriteit support'], cta: 'Ontgrendel Pro →', popular: true, stripeLink: 'price_1TINUkBJD1Ga5lmqbO95NWtQ' },
-        { name: 'Agency', price:'', priceOld:'', period:'', desc: 'Voor bureaus', features: ['100 artikelen/maand', 'Onbeperkt multi-niche', 'DA 60+ Backlinks', 'Gepubliceerd in 1u', 'White-label', 'API-toegang', 'Account manager'], cta: 'Ga Agency →', popular: false, stripeLink: 'price_1TINUkBJD1Ga5lmqWAzJxRrw' },
-        { name: 'Lifetime', price:'', priceOld:'', period:'', desc: 'Levenslange toegang', features: ['15 artikelen/maand voor altijd', 'Alle niches', 'DA 50+ Backlinks', 'Updates inbegrepen', 'Privé community', 'Beta features toegang'], cta: 'Koop Lifetime →', popular: false, stripeLink: 'price_1TINUlBJD1Ga5lmqw2CVlDx6' }
+        { name: 'Starter', price: '19', priceOld: '', period: ' eenmalig', desc: 'Om te starten', features: ['5 SEO-artikelen', '1 niche', 'Basis backlinks', 'Gepubliceerd in 48u'], cta: 'Begin nu →', popular: false, stripeLink: 'price_1TINUjBJD1Ga5lmqvbjW63Po' },
+        { name: 'Pro', price: '47', priceOld: '97', period: '/maand', desc: 'Om op te schalen', features: ['30 artikelen/maand', 'Alle niches', 'DA 40+ Backlinks', 'Gepubliceerd in 24u', 'Links naar je site', 'Prioriteit support'], cta: 'Ontgrendel Pro →', popular: true, stripeLink: 'price_1TINUkBJD1Ga5lmqbO95NWtQ' },
+        { name: 'Agency', price: '147', priceOld: '297', period: '/maand', desc: 'Voor bureaus', features: ['100 artikelen/maand', 'Onbeperkt multi-niche', 'DA 60+ Backlinks', 'Gepubliceerd in 1u', 'White-label', 'API-toegang', 'Account manager'], cta: 'Ga Agency →', popular: false, stripeLink: 'price_1TINUkBJD1Ga5lmqWAzJxRrw' },
+        { name: 'Lifetime', price: '1,497', priceOld: '2,997', period: ' eenmalig', desc: 'Levenslange toegang', features: ['15 artikelen/maand voor altijd', 'Alle niches', 'DA 50+ Backlinks', 'Updates inbegrepen', 'Privé community', 'Beta features toegang'], cta: 'Koop Lifetime →', popular: false, stripeLink: 'price_1TINUlBJD1Ga5lmqw2CVlDx6' }
       ]
     },
     testimonials: {
@@ -741,12 +743,12 @@ const T = {
         { quote: "Ons organisch verkeer groeide 180% in 2 maanden dankzij de AI-artikelen.", name: 'Sophie L.', role: 'Marketing Director', avatar: 'S', result: '+180% verkeer' },
         { quote: "Publicatie op high-authority sites maakt het verschil. Onze backlinks explodeerden.", name: 'Thomas R.', role: 'SEO Consultant', avatar: 'T', result: '+47 DA 50+ links' },
         { quote: "+340% organisch verkeer in 4 maanden. Eindelijk backlinks die iets waard zijn.", name: 'Julian M.', role: 'Crypto Blogger', avatar: 'J', result: '+340% verkeer' },
-        { quote: "Ik betaalde un montant public/maand voor middelmatige artikelen. Nu 30 artikelen/maand voor un montant public", name: 'Camille B.', role: 'E-commerce Eigenaar', avatar: 'C', result: '97% besparing' },
+        { quote: "Ik betaalde €2.000/maand voor middelmatige artikelen. Nu 30 artikelen/maand voor €47.", name: 'Camille B.', role: 'E-commerce Eigenaar', avatar: 'C', result: '97% besparing' },
         { quote: "Ons bureau beheert 12 klanten met Agency. 8x ROI in 6 maanden.", name: 'David K.', role: 'SEO Bureau Directeur', avatar: 'D', result: '8x ROI' },
         { quote: "Van 0 naar 1.200 bezoeken/dag in 3 maanden in de zonne-niche.", name: 'Peter A.', role: 'Zonne-Niche Uitgever', avatar: 'P', result: '1.200 bezoeken/dag' },
         { quote: "Mijn artikelen scoren in de top 5 op Google. DA 50+ sites maken het verschil.", name: 'Natalie S.', role: 'SaaS Oprichter', avatar: 'N', result: 'Top 5 Google' },
         { quote: "5 vergelijkbare tools getest. SEO-True is de enige waar backlinks 6+ maanden overleven.", name: 'Alex T.', role: 'SEO Consultant', avatar: 'A', result: '6+ maanden retentie' },
-        { quote: "Mijn verzekeringssite ging van 200 naar 3.400 klikken/maand. un montant publicCPC, zeer winstgevend.", name: 'Laurent F.', role: 'Verzekeringsmakelaar', avatar: 'L', result: '3.400 klikken/maand' },
+        { quote: "Mijn verzekeringssite ging van 200 naar 3.400 klikken/maand. €38 CPC, zeer winstgevend.", name: 'Laurent F.', role: 'Verzekeringsmakelaar', avatar: 'L', result: '3.400 klikken/maand' },
         { quote: "GSC resultaten na 6 weken: +180 impressies → 12.000. Ik was sceptisch, nu overtuigd.", name: 'Mike R.', role: 'Growth Hacker', avatar: 'M', result: '+11.820 impressies' },
         { quote: "Agency plan betaalde zichzelf terug in maand 1. Klanten zien hun rankings verdubbelen.", name: 'Sarah D.', role: 'Digital Project Manager', avatar: 'S', result: 'ROI in maand 1' }
       ]
@@ -789,17 +791,6 @@ const T = {
       ctaDesc:'SEO-True genereert high-authority SEO-artikelen in 2 minuten. Technologie',
       ctaCta:'🚀 1 gratis artikel'
     },
-    admin: {
-      title:'⚙️ Admin Panel — Blog', subtitle:'Publiceer SEO-artikelen dagelijks',
-      password:'Admin wachtwoord', enter:'Binnengaan',
-      newArticle:'✏️ Nieuw artikel', allArticles:'📋 Alle artikelen', schedule:'📅 Planning',
-      titleLabel:'Artikeltitel *', category:'Categorie', status:'Status',
-      published:'✅ Gepubliceerd', draft:'📝 Concept', scheduled:'📅 Gepland',
-      keywords:'SEO keywords', metaDesc:'Meta beschrijving', imageUrl:'Afbeelding URL (optioneel)',
-      content:'Inhoud (Markdown)', publish:'💾 Publiceer artikel', saveDraft:'📝 Concept',
-      preview:'👁 Live voorbeeld', autoBacklinks:'🔗 Optional resources',
-      autoBacklinksDesc:'Voeg alleen relevante bronnen toe, zonder automatische links naar'
-    },
     categories: {
       seo:'🔍 SEO', ia:'🤖 AI', affiliation:'💰 Affiliate',
       niche:'🎯 Niches', monetisation:'🏦 Monetisatie'
@@ -809,18 +800,18 @@ const T = {
       titleHL: 'Artikelen + Steden 📍',
       subtitle: 'Eén uniek SEO-artikel per Nederlandse stad — Amsterdam, Rotterdam, Den Haag, Utrecht, Eindhoven. Rank in elke lokale markt.',
       plans: [
-        { tier:'MICRO', cities:'5', articles:'5', price:'', period:'', popular:false, color:'cyan', features:['5 geo-gerichte SEO-artikelen','5 Nederlandse steden','1 uniek artikel per stad','DA 40+ backlinks inbegrepen','Lokale SEO-interlinking'], cta:'Begin nu →', priceId:'geo-5' },
-        { tier:'LOKAAL', cities:'10', articles:'10', price:'', period:'', popular:false, color:'indigo', features:['10 geo-gerichte SEO-artikelen','10 Nederlandse steden','1 uniek artikel per stad','DA 45+ backlinks inbegrepen','Lokale SEO-interlinking'], cta:'+10 steden →', priceId:'geo-10' },
-        { tier:'REGIONAAL', cities:'30', articles:'30', price:'', period:'', popular:true, color:'purple', features:['30 geo-gerichte SEO-artikelen','30 Nederlandse steden','1 uniek artikel per stad','DA 50+ backlinks inbegrepen','Lokale + nationale SEO-mesh'], cta:'+30 steden →', priceId:'geo-30' },
-        { tier:'NATIONAAL', cities:'60', articles:'60', price:'', period:'', popular:false, color:'pink', features:['60 geo-gerichte SEO-artikelen','60 Nederlandse steden','1 uniek artikel per stad','DA 55+ backlinks inbegrepen','Volledige NL dekking'], cta:'+60 steden →', priceId:'geo-60' }
+        { tier:'MICRO', cities:'5', articles:'5', price:'€49', period:'/maand', popular:false, color:'cyan', features:['5 geo-gerichte SEO-artikelen','5 Nederlandse steden','1 uniek artikel per stad','DA 40+ backlinks inbegrepen','Lokale SEO-interlinking'], cta:'Begin nu →', priceId:'geo-5' },
+        { tier:'LOKAAL', cities:'10', articles:'10', price:'€69', period:'/maand', popular:false, color:'indigo', features:['10 geo-gerichte SEO-artikelen','10 Nederlandse steden','1 uniek artikel per stad','DA 45+ backlinks inbegrepen','Lokale SEO-interlinking'], cta:'+10 steden →', priceId:'geo-10' },
+        { tier:'REGIONAAL', cities:'30', articles:'30', price:'€149', period:'/maand', popular:true, color:'purple', features:['30 geo-gerichte SEO-artikelen','30 Nederlandse steden','1 uniek artikel per stad','DA 50+ backlinks inbegrepen','Lokale + nationale SEO-mesh'], cta:'+30 steden →', priceId:'geo-30' },
+        { tier:'NATIONAAL', cities:'60', articles:'60', price:'€299', period:'/maand', popular:false, color:'pink', features:['60 geo-gerichte SEO-artikelen','60 Nederlandse steden','1 uniek artikel per stad','DA 55+ backlinks inbegrepen','Volledige NL dekking'], cta:'+60 steden →', priceId:'geo-60' }
       ]
     },
     extras: {
       title: 'Groei nog verder',
       plans: [
-        { name:'SEO Nieuwsbrief', price:'', period:'', icon:'📧', desc:'Wekelijkse SEO-tips & AI-inzichten om Google updates voor te blijven.', features:['Wekelijkse e-mail','SEO tips & tricks','AI tools nieuws','Case studies'], cta:'Abonneer →', priceId:'price_1TINUlBJD1Ga5lmqIgCdj8wL' },
-        { name:'Ebook: Perform SEO', price:'', period:'', icon:'📕', desc:'150 pagina complete gids om Google te domineren in 2026.', features:['150 pagina PDF','Stap-voor-stap strategieën','Echte cases','Direct downloaden'], cta:'Download nu →', priceId:'price_1TINUmBJD1Ga5lmqjmMfjKN1' },
-        { name:'SEO Coaching 1-op-1', price:'', period:'', icon:'🎯', desc:'Privé sessie 30 min met een SEO-expert. Gepersonaliseerde audit.', features:['30min privé call','Volledige site audit','Actieplan','Opname inbegrepen'], cta:'Reserveer →', priceId:'price_1TINUnBJD1Ga5lmqSrg70tEJ' }
+        { name:'SEO Nieuwsbrief', price:'€9,90', period:'/maand', icon:'📧', desc:'Wekelijkse SEO-tips & AI-inzichten om Google updates voor te blijven.', features:['Wekelijkse e-mail','SEO tips & tricks','AI tools nieuws','Case studies'], cta:'Abonneer →', priceId:'price_1TINUlBJD1Ga5lmqIgCdj8wL' },
+        { name:'Ebook: Perform SEO', price:'€49', period:' eenmalig', icon:'📕', desc:'150 pagina complete gids om Google te domineren in 2026.', features:['150 pagina PDF','Stap-voor-stap strategieën','Echte cases','Direct downloaden'], cta:'Download nu →', priceId:'price_1TINUmBJD1Ga5lmqjmMfjKN1' },
+        { name:'SEO Coaching 1-op-1', price:'€500', period:' eenmalig', icon:'🎯', desc:'Privé sessie 30 min met een SEO-expert. Gepersonaliseerde audit.', features:['30min privé call','Volledige site audit','Actieplan','Opname inbegrepen'], cta:'Reserveer →', priceId:'price_1TINUnBJD1Ga5lmqSrg70tEJ' }
       ]
     },
     beforeAfter: {
@@ -842,8 +833,8 @@ const T = {
   de: {
     lang: 'de',
     currency: 'EUR',
-    currencySymbol: '',
-    topBar: 'Nouveaux guides SEO IA disponibles',
+    currencySymbol: '€',
+    topBar: '🔥 LAUNCH-ANGEBOT — 10% RABATT auf alle Pakete (außer Lifetime) — Nur noch',
     topCta: 'JETZT SICHERN →',
     nav: { niches:'Nischen', blog:'📝 SEO Blog', results:'Ergebnisse', pricing:'Preise' },
     hero: {
@@ -876,38 +867,38 @@ const T = {
     niches: {
       title: 'Nur Nischen, die',
       titleHL: 'Geld bringen',
-      subtitle: 'Intentions commerciales et opportunit?s SEO. Analyses d?taill?es sur'
+      subtitle: 'Durchschnittlicher CPC von <strong class="text-white">2€ bis 40€</strong>. Detaillierte Analyse auf'
     },
     nicheList: [
-      { icon:'₿', name:'Krypto / Trading', cpc:'High intent' },
-      { icon:'🛡️', name:'VPN / Cybersecurity', cpc:'High intent' },
-      { icon:'💰', name:'Affiliate Marketing', cpc:'High intent' },
-      { icon:'💊', name:'CBD / Nahrungsergänzung', cpc:'High intent' },
-      { icon:'🏠', name:'Immobilienkredit', cpc:'High intent' },
-      { icon:'💳', name:'Versicherungen', cpc:'High intent' },
-      { icon:'🎙️', name:'KI / Tech', cpc:'High intent' },
-      { icon:'📈', name:'SaaS Reviews', cpc:'High intent' },
-      { icon:'🎓', name:'Ausbildungszentrum', cpc:'High intent' },
-      { icon:'🏢', name:'Immobilienagentur', cpc:'High intent' },
-      { icon:'🍽️', name:'Restaurant', cpc:'High intent' },
-      { icon:'💈', name:'Friseursalon', cpc:'High intent' },
-      { icon:'☀️', name:'Solarmodule', cpc:'High intent' },
-      { icon:'🔥', name:'Wärmepumpe', cpc:'High intent' },
-      { icon:'🔑', name:'Schlüsseldienst Notfall', cpc:'High intent' },
-      { icon:'⚡', name:'Elektriker Notfall', cpc:'High intent' },
-      { icon:'🔧', name:'Klempner Notfall', cpc:'High intent' },
-      { icon:'🔍', name:'Immobiliengutachten', cpc:'High intent' },
-      { icon:'🛒', name:'E-commerce', cpc:'High intent' },
-      { icon:'💅', name:'Kosmetikstudio', cpc:'High intent' }
+      { icon:'₿', name:'Krypto / Trading', cpc:'12,50€' },
+      { icon:'🛡️', name:'VPN / Cybersecurity', cpc:'8,40€' },
+      { icon:'💰', name:'Affiliate Marketing', cpc:'3,20€' },
+      { icon:'💊', name:'CBD / Nahrungsergänzung', cpc:'6,80€' },
+      { icon:'🏠', name:'Immobilienkredit', cpc:'42,00€' },
+      { icon:'💳', name:'Versicherungen', cpc:'38,00€' },
+      { icon:'🎙️', name:'KI / Tech', cpc:'5,90€' },
+      { icon:'📈', name:'SaaS Reviews', cpc:'9,30€' },
+      { icon:'🎓', name:'Ausbildungszentrum', cpc:'7,50€' },
+      { icon:'🏢', name:'Immobilienagentur', cpc:'35,00€' },
+      { icon:'🍽️', name:'Restaurant', cpc:'2,80€' },
+      { icon:'💈', name:'Friseursalon', cpc:'2,50€' },
+      { icon:'☀️', name:'Solarmodule', cpc:'18,00€' },
+      { icon:'🔥', name:'Wärmepumpe', cpc:'22,00€' },
+      { icon:'🔑', name:'Schlüsseldienst Notfall', cpc:'28,00€' },
+      { icon:'⚡', name:'Elektriker Notfall', cpc:'19,00€' },
+      { icon:'🔧', name:'Klempner Notfall', cpc:'21,00€' },
+      { icon:'🔍', name:'Immobiliengutachten', cpc:'24,00€' },
+      { icon:'🛒', name:'E-commerce', cpc:'4,50€' },
+      { icon:'💅', name:'Kosmetikstudio', cpc:'3,20€' }
     ],
     pricing: {
       title: 'Investiere in deine',
       titleHL: 'SEO-Artikel',
       plans: [
-        { name: 'Starter', price:'', priceOld:'', period:'', desc: 'Zum Starten', features: ['5 SEO-Artikel', '1 Nische', 'Basic Backlinks', 'Veröffentlichung in 48h'], cta: 'Loslegen →', popular: false, stripeLink: 'price_1TINUjBJD1Ga5lmqvbjW63Po' },
-        { name: 'Pro', price:'', priceOld:'', period:'', desc: 'Zum Skalieren', features: ['30 Artikel/Monat', 'Alle Nischen', 'DA 40+ Backlinks', 'Veröffentlichung in 24h', 'Links zu deiner Seite', 'Priority Support'], cta: 'Pro freischalten →', popular: true, stripeLink: 'price_1TINUkBJD1Ga5lmqbO95NWtQ' },
-        { name: 'Agency', price:'', priceOld:'', period:'', desc: 'Für Agenturen', features: ['100 Artikel/Monat', 'Unbegrenzt Multi-Nische', 'DA 60+ Backlinks', 'Veröffentlichung in 1h', 'White-Label', 'API-Zugang', 'Account Manager'], cta: 'Agency wählen →', popular: false, stripeLink: 'price_1TINUkBJD1Ga5lmqWAzJxRrw' },
-        { name: 'Lifetime', price:'', priceOld:'', period:'', desc: 'Lebenslanger Zugang', features: ['15 Artikel/Monat für immer', 'Alle Nischen', 'DA 50+ Backlinks', 'Updates inkl.', 'Private Community', 'Beta-Features-Zugang'], cta: 'Lifetime kaufen →', popular: false, stripeLink: 'price_1TINUlBJD1Ga5lmqw2CVlDx6' }
+        { name: 'Starter', price: '19', priceOld: '', period: ' einmalig', desc: 'Zum Starten', features: ['5 SEO-Artikel', '1 Nische', 'Basic Backlinks', 'Veröffentlichung in 48h'], cta: 'Loslegen →', popular: false, stripeLink: 'price_1TINUjBJD1Ga5lmqvbjW63Po' },
+        { name: 'Pro', price: '47', priceOld: '97', period: '/Monat', desc: 'Zum Skalieren', features: ['30 Artikel/Monat', 'Alle Nischen', 'DA 40+ Backlinks', 'Veröffentlichung in 24h', 'Links zu deiner Seite', 'Priority Support'], cta: 'Pro freischalten →', popular: true, stripeLink: 'price_1TINUkBJD1Ga5lmqbO95NWtQ' },
+        { name: 'Agency', price: '147', priceOld: '297', period: '/Monat', desc: 'Für Agenturen', features: ['100 Artikel/Monat', 'Unbegrenzt Multi-Nische', 'DA 60+ Backlinks', 'Veröffentlichung in 1h', 'White-Label', 'API-Zugang', 'Account Manager'], cta: 'Agency wählen →', popular: false, stripeLink: 'price_1TINUkBJD1Ga5lmqWAzJxRrw' },
+        { name: 'Lifetime', price: '1,497', priceOld: '2,997', period: ' einmalig', desc: 'Lebenslanger Zugang', features: ['15 Artikel/Monat für immer', 'Alle Nischen', 'DA 50+ Backlinks', 'Updates inkl.', 'Private Community', 'Beta-Features-Zugang'], cta: 'Lifetime kaufen →', popular: false, stripeLink: 'price_1TINUlBJD1Ga5lmqw2CVlDx6' }
       ]
     },
     testimonials: {
@@ -919,12 +910,12 @@ const T = {
         { quote: "Unser organischer Traffic wuchs um 180% in 2 Monaten dank der hochwertigen KI-Artikel.", name: 'Sophie L.', role: 'Marketing Director', avatar: 'S', result: '+180% Traffic' },
         { quote: "Veröffentlichung auf High-Authority-Sites macht den Unterschied. Unsere Backlinks explodierten.", name: 'Thomas R.', role: 'SEO Berater', avatar: 'T', result: '+47 DA 50+ Links' },
         { quote: "+340% organischer Traffic in 4 Monaten. Endlich Backlinks, die wirklich etwas wert sind.", name: 'Julian M.', role: 'Krypto Blogger', avatar: 'J', result: '+340% Traffic' },
-        { quote: "Ich zahlte un montant public/Monat für mittelmäßige Artikel. Jetzt 30 Artikel/Monat für un montant public.", name: 'Camille B.', role: 'E-commerce Inhaber', avatar: 'C', result: '97% Ersparnis' },
+        { quote: "Ich zahlte 2.000€/Monat für mittelmäßige Artikel. Jetzt 30 Artikel/Monat für 47€.", name: 'Camille B.', role: 'E-commerce Inhaber', avatar: 'C', result: '97% Ersparnis' },
         { quote: "Unsere Agentur betreut 12 Kunden mit dem Agency Plan. 8x ROI in 6 Monaten.", name: 'David K.', role: 'SEO-Agentur Direktor', avatar: 'D', result: '8x ROI' },
         { quote: "Von 0 auf 1.200 Besuche/Tag in 3 Monaten in der Solar-Nische. Damit hätte ich nicht gerechnet.", name: 'Peter A.', role: 'Solar-Nischen-Verleger', avatar: 'P', result: '1.200 Besuche/Tag' },
         { quote: "Meine Artikel ranken in Top 5 auf Google. DA 50+ Sites machen den Unterschied.", name: 'Natalie S.', role: 'SaaS Gründerin', avatar: 'N', result: 'Top 5 Google' },
         { quote: "5 ähnliche Tools getestet. SEO-True ist das einzige, wo Backlinks 6+ Monate halten.", name: 'Alex T.', role: 'SEO Berater', avatar: 'A', result: '6+ Monate Retention' },
-        { quote: "Meine Versicherungsseite ging von 200 auf 3.400 Klicks/Monat. un montant public CPC, sehr profitabel.", name: 'Laurent F.', role: 'Versicherungsmakler', avatar: 'L', result: '3.400 Klicks/Monat' },
+        { quote: "Meine Versicherungsseite ging von 200 auf 3.400 Klicks/Monat. 38€ CPC, sehr profitabel.", name: 'Laurent F.', role: 'Versicherungsmakler', avatar: 'L', result: '3.400 Klicks/Monat' },
         { quote: "GSC-Ergebnisse nach 6 Wochen: +180 Impressionen → 12.000. Ich war skeptisch, jetzt überzeugt.", name: 'Mike R.', role: 'Growth Hacker', avatar: 'M', result: '+11.820 Impressionen' },
         { quote: "Agency Plan hat sich im 1. Monat amortisiert. Kunden sehen ihr Ranking verdoppeln.", name: 'Sarah D.', role: 'Digital Project Manager', avatar: 'S', result: 'ROI im Monat 1' }
       ]
@@ -947,7 +938,7 @@ const T = {
       items: [
         { q:"Wo werden meine Artikel veröffentlicht?", a:"Auf unseren High-Authority-Subdomains (DA 40-60+). Jeder Artikel enthält Backlinks zu deiner Seite und dem Vocalis-Ökosystem." },
         { q:"Sind die Artikel einzigartig?", a:"Ja, 100% einzigartig, KI-generiert und Plagiat-geprüft. SEO-optimiert mit Keywords, Hn-Struktur, internen Links." },
-        { q:"Wie lange bis zu Ergebnissen?", a:"Erste Artikel in 24-72h indexiert. Organischer Traffic startet in 2-4 Wochen." },
+        { q:"Wie lange bis zu Ergebnissen?", a:"Crawling und Indexierung dauern je nach Seite unterschiedlich lange. Impressionen und Klicks lassen sich in der Search Console verfolgen." },
         { q:"Kann ich Themen wählen?", a:"Ja! Gib deine Keywords vor oder lass unsere KI die besten Themen für deine Nische finden." },
         { q:"Rückerstattung?", a:"30-Tage Geld-zurück-Garantie auf alle Pläne." }
       ]
@@ -967,17 +958,6 @@ const T = {
       ctaDesc:'SEO-True generiert High-Authority-SEO-Artikel in 2 Minuten. Technologie',
       ctaCta:'🚀 1 gratis Artikel'
     },
-    admin: {
-      title:'⚙️ Admin Panel — Blog', subtitle:'Veröffentliche SEO-Artikel täglich',
-      password:'Admin-Passwort', enter:'Eintreten',
-      newArticle:'✏️ Neuer Artikel', allArticles:'📋 Alle Artikel', schedule:'📅 Zeitplan',
-      titleLabel:'Artikeltitel *', category:'Kategorie', status:'Status',
-      published:'✅ Veröffentlicht', draft:'📝 Entwurf', scheduled:'📅 Geplant',
-      keywords:'SEO-Keywords', metaDesc:'Meta-Beschreibung', imageUrl:'Bild-URL (optional)',
-      content:'Inhalt (Markdown)', publish:'💾 Artikel veröffentlichen', saveDraft:'📝 Entwurf',
-      preview:'👁 Live-Vorschau', autoBacklinks:'🔗 Optionale Ressourcen',
-      autoBacklinksDesc:'Jeder veröffentlichte Artikel enthält relevante Ressourcen zu'
-    },
     categories: {
       seo:'🔍 SEO', ia:'🤖 KI', affiliation:'💰 Affiliate',
       niche:'🎯 Nischen', monetisation:'🏦 Monetarisierung'
@@ -987,18 +967,18 @@ const T = {
       titleHL: 'Artikel + Städte 📍',
       subtitle: 'Ein einzigartiger SEO-Artikel pro deutscher Stadt — Berlin, München, Hamburg, Köln, Frankfurt. Ranke in jedem lokalen Markt.',
       plans: [
-        { tier:'MICRO', cities:'5', articles:'5', price:'', period:'', popular:false, color:'cyan', features:['5 geo-gezielte SEO-Artikel','5 deutsche Städte','1 einzigartiger Artikel pro Stadt','DA 40+ Backlinks inkl.','Lokales SEO-Interlinking'], cta:'Loslegen →', priceId:'geo-5' },
-        { tier:'LOKAL', cities:'10', articles:'10', price:'', period:'', popular:false, color:'indigo', features:['10 geo-gezielte SEO-Artikel','10 deutsche Städte','1 einzigartiger Artikel pro Stadt','DA 45+ Backlinks inkl.','Lokales SEO-Interlinking'], cta:'+10 Städte →', priceId:'geo-10' },
-        { tier:'REGIONAL', cities:'30', articles:'30', price:'', period:'', popular:true, color:'purple', features:['30 geo-gezielte SEO-Artikel','30 deutsche Städte','1 einzigartiger Artikel pro Stadt','DA 50+ Backlinks inkl.','Lokales + nationales SEO-Mesh'], cta:'+30 Städte →', priceId:'geo-30' },
-        { tier:'NATIONAL', cities:'60', articles:'60', price:'', period:'', popular:false, color:'pink', features:['60 geo-gezielte SEO-Artikel','60 deutsche Städte','1 einzigartiger Artikel pro Stadt','DA 55+ Backlinks inkl.','Volle DE-Abdeckung'], cta:'+60 Städte →', priceId:'geo-60' }
+        { tier:'MICRO', cities:'5', articles:'5', price:'49€', period:'/Monat', popular:false, color:'cyan', features:['5 geo-gezielte SEO-Artikel','5 deutsche Städte','1 einzigartiger Artikel pro Stadt','DA 40+ Backlinks inkl.','Lokales SEO-Interlinking'], cta:'Loslegen →', priceId:'geo-5' },
+        { tier:'LOKAL', cities:'10', articles:'10', price:'69€', period:'/Monat', popular:false, color:'indigo', features:['10 geo-gezielte SEO-Artikel','10 deutsche Städte','1 einzigartiger Artikel pro Stadt','DA 45+ Backlinks inkl.','Lokales SEO-Interlinking'], cta:'+10 Städte →', priceId:'geo-10' },
+        { tier:'REGIONAL', cities:'30', articles:'30', price:'149€', period:'/Monat', popular:true, color:'purple', features:['30 geo-gezielte SEO-Artikel','30 deutsche Städte','1 einzigartiger Artikel pro Stadt','DA 50+ Backlinks inkl.','Lokales + nationales SEO-Mesh'], cta:'+30 Städte →', priceId:'geo-30' },
+        { tier:'NATIONAL', cities:'60', articles:'60', price:'299€', period:'/Monat', popular:false, color:'pink', features:['60 geo-gezielte SEO-Artikel','60 deutsche Städte','1 einzigartiger Artikel pro Stadt','DA 55+ Backlinks inkl.','Volle DE-Abdeckung'], cta:'+60 Städte →', priceId:'geo-60' }
       ]
     },
     extras: {
       title: 'Wachse weiter',
       plans: [
-        { name:'SEO Newsletter', price:'', period:'', icon:'📧', desc:'Wöchentliche SEO-Tipps & KI-Insights, um Google-Updates voraus zu sein.', features:['Wöchentliche E-Mail','SEO Tipps & Tricks','KI-Tools News','Case Studies'], cta:'Abonnieren →', priceId:'price_1TINUlBJD1Ga5lmqIgCdj8wL' },
-        { name:'Ebook: Perform SEO', price:'', period:'', icon:'📕', desc:'150-seitiger kompletter Guide, um Google 2026 zu dominieren.', features:['150 Seiten PDF','Schritt-für-Schritt-Strategien','Echte Case Studies','Sofort-Download'], cta:'Jetzt laden →', priceId:'price_1TINUmBJD1Ga5lmqjmMfjKN1' },
-        { name:'SEO Coaching 1-zu-1', price:'', period:'', icon:'🎯', desc:'30-Minuten Privat-Session mit SEO-Experte. Individuelle Audit.', features:['30min privater Call','Komplett-Audit der Seite','Aktionsplan','Aufnahme inkl.'], cta:'Buchen →', priceId:'price_1TINUnBJD1Ga5lmqSrg70tEJ' }
+        { name:'SEO Newsletter', price:'9,90€', period:'/Monat', icon:'📧', desc:'Wöchentliche SEO-Tipps & KI-Insights, um Google-Updates voraus zu sein.', features:['Wöchentliche E-Mail','SEO Tipps & Tricks','KI-Tools News','Case Studies'], cta:'Abonnieren →', priceId:'price_1TINUlBJD1Ga5lmqIgCdj8wL' },
+        { name:'Ebook: Perform SEO', price:'49€', period:' einmalig', icon:'📕', desc:'150-seitiger kompletter Guide, um Google 2026 zu dominieren.', features:['150 Seiten PDF','Schritt-für-Schritt-Strategien','Echte Case Studies','Sofort-Download'], cta:'Jetzt laden →', priceId:'price_1TINUmBJD1Ga5lmqjmMfjKN1' },
+        { name:'SEO Coaching 1-zu-1', price:'500€', period:' einmalig', icon:'🎯', desc:'30-Minuten Privat-Session mit SEO-Experte. Individuelle Audit.', features:['30min privater Call','Komplett-Audit der Seite','Aktionsplan','Aufnahme inkl.'], cta:'Buchen →', priceId:'price_1TINUnBJD1Ga5lmqSrg70tEJ' }
       ]
     },
     beforeAfter: {
@@ -1020,7 +1000,15 @@ const T = {
 };
 
 // ===== STATE =====
-let currentLang = localStorage.getItem('autoseo-lang') || 'en';
+// Keep the first render aligned with the document language and validate stored choices.
+let currentLang = (() => {
+  let savedLang;
+  try { savedLang = localStorage.getItem('autoseo-lang'); } catch { /* An unavailable preference must not override the document language. */ }
+  const documentLang = (document.documentElement.lang || '').toLowerCase().split('-')[0];
+  const supported = (lang) => Object.prototype.hasOwnProperty.call(T, lang);
+  if (supported(savedLang)) return savedLang;
+  return supported(documentLang) ? documentLang : 'fr';
+})();
 let t = T[currentLang];
 const ARTICLES_VERSION = 'v7';
 let articles = [];
@@ -1029,20 +1017,18 @@ if (localStorage.getItem('autoseo-articles-version') !== ARTICLES_VERSION) {
   localStorage.setItem('autoseo-articles-version', ARTICLES_VERSION);
 }
 articles = JSON.parse(localStorage.getItem('autoseo-articles') || '[]');
-let adminAuth = false;
-let nextArticleId = articles.length > 0 ? Math.max(...articles.map(a => a.id)) + 1 : 71;
 
 if (articles.length === 0) {
   articles = [
     {
-      id: 1, title: "How to Earn un montant public/Month with SEO in 2025 — Complete Guide",
+      id: 1, title: "How to Earn $5,000/Month with SEO in 2025 — Complete Guide",
       category: 'seo', status: 'published',
       keywords: 'seo revenus passifs articles backlinks monetisation',
       meta: "Guide complet pour générer des revenus passifs avec le SEO et les articles haute autorité en 2025.",
       image: '',
       body: `## Introduction
 
-Le SEO reste en 2025 le canal d'acquisition le plus rentable. Avec les bons outils, il est possible de générer **un montant public** de revenus passifs.
+Le SEO reste en 2025 le canal d'acquisition le plus rentable. Avec les bons outils, il est possible de générer **5 000€/mois** de revenus passifs.
 
 ## Pourquoi les articles haute autorité ?
 
@@ -1390,7 +1376,7 @@ Chaque business doit choisir où investir son budget marketing. Le SEO et Google
 
 Formule simple : (Valeur trafic mensuel × 12) / Investissement annuel SEO.
 
-Avec un trafic de 1 000 visiteurs/mois et CPC moyen de un montant public → un montant public de trafic équivalent.
+Avec un trafic de 1 000 visiteurs/mois et CPC moyen de 2€ → 2 000€/mois de trafic équivalent.
 
 [SEO-True](/) maximise votre ROI SEO avec la génération automatique de contenu. Voir [comment gagner avec le SEO](/blog).`,
       date: '2025-02-22', views: 1876
@@ -1478,7 +1464,7 @@ Affiche le fil d'Ariane en SERP, améliore la navigation.
 
 ## Implémentation JSON-LD
 
-Méthode recommandée : ajoutez un \`<script type="application/ld+json">\` dans le \`<head>\`.
+Méthode recommandée : ajoutez un \`\u003cscript type="application/ld+json">\` dans le \`<head>\`.
 
 ## Valider votre Schema
 
@@ -1604,7 +1590,7 @@ Attention aux règles de publicité pour les avocats : interdiction de démarche
       image: '',
       body: `## L'immobilier : un secteur SEO à fort potentiel
 
-Le secteur immobilier a l'un des CPC les plus élevés (8–un montant public). Une agence bien référencée peut générer 50–100 leads/mois gratuitement.
+Le secteur immobilier a l'un des CPC les plus élevés (8–25€). Une agence bien référencée peut générer 50–100 leads/mois gratuitement.
 
 ## Architecture de contenu immobilier
 
@@ -1759,7 +1745,7 @@ Seulement 35% des artisans ont un site optimisé. La concurrence digitale est fa
 
 ## Mots-clés artisans à fort CPC
 
-- "plombier urgence [ville]" — CPC 15–un montant public
+- "plombier urgence [ville]" — CPC 15–40€
 - "électricien certifié [ville]"
 - "maçon rénovation [ville]"
 - "peintre intérieur [ville] devis"
@@ -1948,7 +1934,7 @@ Si vous avez une agence physique :
       image: '',
       body: `## Les experts-comptables et le SEO
 
-La comptabilité est une niche SEO sous-exploitée. CPC moyen : 15–un montant public. Peu de cabinets ont un SEO sérieux — opportunité énorme.
+La comptabilité est une niche SEO sous-exploitée. CPC moyen : 15–35€. Peu de cabinets ont un SEO sérieux — opportunité énorme.
 
 ## Mots-clés expert-comptable
 
@@ -2011,7 +1997,7 @@ Les outils en ligne (Pennylane, Indy) attirent les clients autonomes. Complétez
 
 **Blog :**
 - "Programme musculation débutant 3 jours/semaine"
-- "Manger sainement avec un montant public/semaine"
+- "Manger sainement avec 30€/semaine"
 - "5 erreurs qui empêchent de perdre du poids"
 
 **Vidéos YouTube (très SEO) :**
@@ -3373,7 +3359,7 @@ Claude génère l'article complet :
 
 ## Résultats de nos clients
 
-- **Marc D.** : un montant public en 6 semaines
+- **Marc D.** : 2 000€/mois en 6 semaines
 - **Sophie L.** : +15 000 visiteurs/mois en 3 mois
 - **Agence WebPro** : 300 articles/mois pour 8 clients
 
@@ -3486,7 +3472,7 @@ Le SEO ne meurt pas — il se transforme. Ceux qui s'adaptent maintenant dominer
       keywords: 'seo vs google ads sem paid search comparison roi long term',
       meta: "SEO vs Google Ads comparison 2025: ROI, costs, timelines and use cases to make the right marketing investment decision.",
       image: '',
-      body: `## The Great Marketing Debate\n\nEvery business needs to decide where to invest its marketing budget. SEO and Google Ads each have clear strengths.\n\n## Google Ads: The Case For\n\n**Advantages:**\n- Immediate traffic from day 1\n- Precise targeting (location, intent, time of day)\n- Full budget control\n- Perfect for testing new offers\n\n**Limitations:**\n- Rising costs (avg CPC up 15%/year since 2020)\n- Traffic stops when budget stops\n- Ad blindness (70% of clicks go to organic results)\n\n## SEO: The Case For\n\n**Advantages:**\n- Free traffic once positions are established\n- Trust: 70% of searchers prefer organic results\n- Compounding ROI over time\n- Long-term asset value\n\n**Limitations:**\n- Results take 3-6 months minimum\n- Requires consistent effort\n- Susceptible to algorithm updates\n\n## The Real Answer: Both\n\n**Recommended strategy:**\n1. **Short term:** Google Ads on high-conversion keywords\n2. **Long term:** SEO to build a durable traffic asset\n3. **Synergy:** Use Ads data to inform SEO keyword strategy\n\n## Calculating SEO ROI\n\nFormula: (Monthly traffic × avg CPC × 12) / Annual SEO investment\n\nExample: 2,000 visitors/month × un montant public CPC = un montant public in equivalent traffic = un montant public/year in value.\n\n[SEO-True](/) maximizes your SEO ROI through automated content generation. Read also [Rank #1 on Google](/blog) and [Link Building](/blog).`,
+      body: `## The Great Marketing Debate\n\nEvery business needs to decide where to invest its marketing budget. SEO and Google Ads each have clear strengths.\n\n## Google Ads: The Case For\n\n**Advantages:**\n- Immediate traffic from day 1\n- Precise targeting (location, intent, time of day)\n- Full budget control\n- Perfect for testing new offers\n\n**Limitations:**\n- Rising costs (avg CPC up 15%/year since 2020)\n- Traffic stops when budget stops\n- Ad blindness (70% of clicks go to organic results)\n\n## SEO: The Case For\n\n**Advantages:**\n- Free traffic once positions are established\n- Trust: 70% of searchers prefer organic results\n- Compounding ROI over time\n- Long-term asset value\n\n**Limitations:**\n- Results take 3-6 months minimum\n- Requires consistent effort\n- Susceptible to algorithm updates\n\n## The Real Answer: Both\n\n**Recommended strategy:**\n1. **Short term:** Google Ads on high-conversion keywords\n2. **Long term:** SEO to build a durable traffic asset\n3. **Synergy:** Use Ads data to inform SEO keyword strategy\n\n## Calculating SEO ROI\n\nFormula: (Monthly traffic × avg CPC × 12) / Annual SEO investment\n\nExample: 2,000 visitors/month × $2 CPC = $4,000/month in equivalent traffic = $48,000/year in value.\n\n[SEO-True](/) maximizes your SEO ROI through automated content generation. Read also [Rank #1 on Google](/blog) and [Link Building](/blog).`,
       date: '2025-02-21', views: 2087
     },
     {
@@ -3513,7 +3499,7 @@ Le SEO ne meurt pas — il se transforme. Ceux qui s'adaptent maintenant dominer
       keywords: 'schema markup structured data rich snippets JSON-LD google',
       meta: "Complete schema markup guide for SEO: JSON-LD implementation, schema types and how to earn rich snippets on Google.",
       image: '',
-      body: `## Why Schema Markup Matters\n\nStructured data helps Google understand exactly what your page contains — enabling **rich snippets** like stars, FAQs, prices, and breadcrumbs in search results.\n\n## Most Valuable Schema Types\n\n### Organization / LocalBusiness\n\nTell Google who you are, where you are, and how to contact you. Essential for any local business.\n\n### FAQ Schema\n\nTransforms your Q&A content into an accordion directly in SERPs. Average CTR increase: **+30%**.\n\n### Product Schema\n\nDisplays price, availability, and star ratings in Google Shopping and organic results.\n\n### Article / BlogPosting\n\nFor blog content: signals author, publish date, and thumbnail image for enhanced display.\n\n### BreadcrumbList\n\nDisplays your site hierarchy in SERPs, improving navigation signals and CTR.\n\n## JSON-LD Implementation (Recommended)\n\nAdd a \`<script type="application/ld+json">\` block in your \`<head>\`:\n\nThis is Google's preferred implementation method — clean, non-intrusive, easy to maintain.\n\n## Validation Tools\n\n- **Rich Results Test** by Google\n- **Schema Markup Validator** (Schema.org)\n- **GSC → Enhancements** (monitor live performance)\n\n## Common Mistakes\n\n- Marking up content not visible on the page\n- Using incorrect schema type for your content\n- Not updating schema when content changes\n\n[SEO-True](/) auto-generates appropriate schema for each content type. Read also [Technical SEO](/blog) and [E-commerce SEO](/blog).`,
+      body: `## Why Schema Markup Matters\n\nStructured data helps Google understand exactly what your page contains — enabling **rich snippets** like stars, FAQs, prices, and breadcrumbs in search results.\n\n## Most Valuable Schema Types\n\n### Organization / LocalBusiness\n\nTell Google who you are, where you are, and how to contact you. Essential for any local business.\n\n### FAQ Schema\n\nTransforms your Q&A content into an accordion directly in SERPs. Average CTR increase: **+30%**.\n\n### Product Schema\n\nDisplays price, availability, and star ratings in Google Shopping and organic results.\n\n### Article / BlogPosting\n\nFor blog content: signals author, publish date, and thumbnail image for enhanced display.\n\n### BreadcrumbList\n\nDisplays your site hierarchy in SERPs, improving navigation signals and CTR.\n\n## JSON-LD Implementation (Recommended)\n\nAdd a \`\u003cscript type="application/ld+json">\` block in your \`<head>\`:\n\nThis is Google's preferred implementation method — clean, non-intrusive, easy to maintain.\n\n## Validation Tools\n\n- **Rich Results Test** by Google\n- **Schema Markup Validator** (Schema.org)\n- **GSC → Enhancements** (monitor live performance)\n\n## Common Mistakes\n\n- Marking up content not visible on the page\n- Using incorrect schema type for your content\n- Not updating schema when content changes\n\n[SEO-True](/) auto-generates appropriate schema for each content type. Read also [Technical SEO](/blog) and [E-commerce SEO](/blog).`,
       date: '2025-03-14', views: 934
     },
     {
@@ -3594,7 +3580,7 @@ Le SEO ne meurt pas — il se transforme. Ceux qui s'adaptent maintenant dominer
       keywords: 'ai content pipeline keyword article published automation seo-true',
       meta: "Discover the SEO-True AI pipeline: 4 steps from keyword research to published article in under 90 seconds.",
       image: '',
-      body: `## The SEO-True Pipeline: How It Works\n\nWe built a 4-step pipeline that transforms a keyword into a fully published article in under 2 minutes.\n\n## Step 1: Keyword Research (15 seconds)\n\nEnter your topic or niche. The AI:\n- Generates 20 related keywords\n- Estimates search volume\n- Rates ranking difficulty\n- Suggests priority order\n\n## Step 2: Content Brief (20 seconds)\n\nFor your selected keyword:\n- SEO-optimized title\n- Meta description (155 chars)\n- Complete H1-H6 outline\n- Identified search intent\n- LSI keywords to include\n\n## Step 3: Article Generation (45 seconds)\n\nClaude generates the full article:\n- 1,500-3,000 words depending on topic\n- H1/H2/H3 structure respected\n- Internal links built in\n- CTA at end\n- FAQ schema integrated\n\n## Step 4: SEO Score (10 seconds)\n\n- 0-100 quality score\n- Improvement suggestions\n- Comparison vs top competitors\n- Publication checklist\n\n## Real Customer Results\n\n- **Marc D.:** un montant public in 6 weeks\n- **Sophie L.:** +15,000 visitors/month in 3 months\n- **WebPro Agency:** 300 articles/month across 8 clients\n\n[Try SEO-True free for 7 days](/) — no credit card required.\n\nRead also [Automate SEO Content](/blog) and [100 Articles/Month](/blog).`,
+      body: `## The SEO-True Pipeline: How It Works\n\nWe built a 4-step pipeline that transforms a keyword into a fully published article in under 2 minutes.\n\n## Step 1: Keyword Research (15 seconds)\n\nEnter your topic or niche. The AI:\n- Generates 20 related keywords\n- Estimates search volume\n- Rates ranking difficulty\n- Suggests priority order\n\n## Step 2: Content Brief (20 seconds)\n\nFor your selected keyword:\n- SEO-optimized title\n- Meta description (155 chars)\n- Complete H1-H6 outline\n- Identified search intent\n- LSI keywords to include\n\n## Step 3: Article Generation (45 seconds)\n\nClaude generates the full article:\n- 1,500-3,000 words depending on topic\n- H1/H2/H3 structure respected\n- Internal links built in\n- CTA at end\n- FAQ schema integrated\n\n## Step 4: SEO Score (10 seconds)\n\n- 0-100 quality score\n- Improvement suggestions\n- Comparison vs top competitors\n- Publication checklist\n\n## Real Customer Results\n\n- **Marc D.:** $2,000/month in 6 weeks\n- **Sophie L.:** +15,000 visitors/month in 3 months\n- **WebPro Agency:** 300 articles/month across 8 clients\n\n[Try SEO-True free for 7 days](/) — no credit card required.\n\nRead also [Automate SEO Content](/blog) and [100 Articles/Month](/blog).`,
       date: '2025-03-10', views: 3123
     },
     {
@@ -3620,13 +3606,12 @@ function switchLang(lang) {
   renderAll();
 }
 
-const DEFAULT_TITLE = 'SEO-True — AI SEO Article Generator | +30% Traffic in 30 days';
+const DEFAULT_TITLE = document.title;
 
 function showPage(page) {
   document.getElementById('page-home').style.display = page === 'home' ? 'block' : 'none';
   document.getElementById('page-blog').style.display = page === 'blog' ? 'block' : 'none';
   document.getElementById('page-article').style.display = page === 'article' ? 'block' : 'none';
-  document.getElementById('page-admin').style.display = page === 'admin' ? 'block' : 'none';
   document.getElementById('page-mentions').style.display = page === 'mentions' ? 'block' : 'none';
   document.getElementById('page-cgu').style.display = page === 'cgu' ? 'block' : 'none';
   document.getElementById('page-confidentialite').style.display = page === 'confidentialite' ? 'block' : 'none';
@@ -3706,54 +3691,54 @@ async function submitRegister(e) {
 }
 
 // ===== CITIES DATA =====
-const SEO_TRUE_CITY_IMAGE = '/images/generated/seo-true-ai-analytics.png';
+const W = '/images/generated/seo-true-ai-analytics.png';
 const CITIES_FR = [
-  { name:'Paris',      vol:'12,400', img:SEO_TRUE_CITY_IMAGE, bg:'from-indigo-900 to-purple-900' },
-  { name:'Lyon',       vol:'6,200',  img:SEO_TRUE_CITY_IMAGE, bg:'from-red-900 to-orange-900' },
-  { name:'Marseille',  vol:'5,600',  img:SEO_TRUE_CITY_IMAGE, bg:'from-blue-900 to-cyan-900' },
-  { name:'Nice',       vol:'4,800',  img:SEO_TRUE_CITY_IMAGE, bg:'from-sky-900 to-blue-900' },
-  { name:'Bordeaux',   vol:'3,700',  img:SEO_TRUE_CITY_IMAGE, bg:'from-amber-900 to-yellow-900' },
-  { name:'Bruxelles',  vol:'3,900',  img:SEO_TRUE_CITY_IMAGE, bg:'from-yellow-900 to-orange-900' },
-  { name:'Genève',     vol:'3,100',  img:SEO_TRUE_CITY_IMAGE, bg:'from-teal-900 to-green-900' },
-  { name:'Strasbourg', vol:'2,800',  img:SEO_TRUE_CITY_IMAGE, bg:'from-purple-900 to-pink-900' },
-  { name:'Lausanne',   vol:'2,400',  img:SEO_TRUE_CITY_IMAGE, bg:'from-green-900 to-teal-900' },
-  { name:'Montreux',   vol:'1,900',  img:SEO_TRUE_CITY_IMAGE, bg:'from-cyan-900 to-indigo-900' },
+  { name:'Paris',      vol:'12,400', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-indigo-900 to-purple-900' },
+  { name:'Lyon',       vol:'6,200',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-red-900 to-orange-900' },
+  { name:'Marseille',  vol:'5,600',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-blue-900 to-cyan-900' },
+  { name:'Nice',       vol:'4,800',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-sky-900 to-blue-900' },
+  { name:'Bordeaux',   vol:'3,700',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-amber-900 to-yellow-900' },
+  { name:'Bruxelles',  vol:'3,900',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-yellow-900 to-orange-900' },
+  { name:'Genève',     vol:'3,100',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-teal-900 to-green-900' },
+  { name:'Strasbourg', vol:'2,800',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-purple-900 to-pink-900' },
+  { name:'Lausanne',   vol:'2,400',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-green-900 to-teal-900' },
+  { name:'Montreux',   vol:'1,900',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-cyan-900 to-indigo-900' },
 ];
 const CITIES_EN = [
-  { name:'New York',      vol:'90,500', img:SEO_TRUE_CITY_IMAGE, bg:'from-slate-900 to-blue-900' },
-  { name:'Los Angeles',   vol:'74,000', img:SEO_TRUE_CITY_IMAGE, bg:'from-orange-900 to-yellow-900' },
-  { name:'Chicago',       vol:'60,500', img:SEO_TRUE_CITY_IMAGE, bg:'from-blue-900 to-indigo-900' },
-  { name:'Miami',         vol:'49,500', img:SEO_TRUE_CITY_IMAGE, bg:'from-teal-900 to-cyan-900' },
-  { name:'San Francisco', vol:'40,500', img:SEO_TRUE_CITY_IMAGE, bg:'from-red-900 to-orange-900' },
-  { name:'Toronto',       vol:'33,100', img:SEO_TRUE_CITY_IMAGE, bg:'from-indigo-900 to-purple-900' },
-  { name:'Vancouver',     vol:'27,100', img:SEO_TRUE_CITY_IMAGE, bg:'from-green-900 to-teal-900' },
-  { name:'Montreal',      vol:'22,200', img:SEO_TRUE_CITY_IMAGE, bg:'from-purple-900 to-red-900' },
-  { name:'Houston',       vol:'49,500', img:SEO_TRUE_CITY_IMAGE, bg:'from-amber-900 to-red-900' },
-  { name:'Boston',        vol:'27,100', img:SEO_TRUE_CITY_IMAGE, bg:'from-sky-900 to-indigo-900' },
+  { name:'New York',      vol:'90,500', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-slate-900 to-blue-900' },
+  { name:'Los Angeles',   vol:'74,000', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-orange-900 to-yellow-900' },
+  { name:'Chicago',       vol:'60,500', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-blue-900 to-indigo-900' },
+  { name:'Miami',         vol:'49,500', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-teal-900 to-cyan-900' },
+  { name:'San Francisco', vol:'40,500', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-red-900 to-orange-900' },
+  { name:'Toronto',       vol:'33,100', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-indigo-900 to-purple-900' },
+  { name:'Vancouver',     vol:'27,100', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-green-900 to-teal-900' },
+  { name:'Montreal',      vol:'22,200', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-purple-900 to-red-900' },
+  { name:'Houston',       vol:'49,500', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-amber-900 to-red-900' },
+  { name:'Boston',        vol:'27,100', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-sky-900 to-indigo-900' },
 ];
 const CITIES_NL = [
-  { name:'Amsterdam',  vol:'18,200', img:SEO_TRUE_CITY_IMAGE, bg:'from-orange-900 to-red-900' },
-  { name:'Rotterdam',  vol:'12,100', img:SEO_TRUE_CITY_IMAGE, bg:'from-slate-900 to-blue-900' },
-  { name:'Den Haag',   vol:'9,600',  img:SEO_TRUE_CITY_IMAGE, bg:'from-indigo-900 to-purple-900' },
-  { name:'Utrecht',    vol:'8,400',  img:SEO_TRUE_CITY_IMAGE, bg:'from-red-900 to-pink-900' },
-  { name:'Eindhoven',  vol:'7,200',  img:SEO_TRUE_CITY_IMAGE, bg:'from-cyan-900 to-blue-900' },
-  { name:'Groningen',  vol:'5,400',  img:SEO_TRUE_CITY_IMAGE, bg:'from-green-900 to-teal-900' },
-  { name:'Tilburg',    vol:'4,100',  img:SEO_TRUE_CITY_IMAGE, bg:'from-amber-900 to-orange-900' },
-  { name:'Breda',      vol:'3,800',  img:SEO_TRUE_CITY_IMAGE, bg:'from-purple-900 to-indigo-900' },
-  { name:'Nijmegen',   vol:'3,200',  img:SEO_TRUE_CITY_IMAGE, bg:'from-teal-900 to-green-900' },
-  { name:'Almere',     vol:'2,900',  img:SEO_TRUE_CITY_IMAGE, bg:'from-sky-900 to-indigo-900' },
+  { name:'Amsterdam',  vol:'18,200', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-orange-900 to-red-900' },
+  { name:'Rotterdam',  vol:'12,100', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-slate-900 to-blue-900' },
+  { name:'Den Haag',   vol:'9,600',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-indigo-900 to-purple-900' },
+  { name:'Utrecht',    vol:'8,400',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-red-900 to-pink-900' },
+  { name:'Eindhoven',  vol:'7,200',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-cyan-900 to-blue-900' },
+  { name:'Groningen',  vol:'5,400',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-green-900 to-teal-900' },
+  { name:'Tilburg',    vol:'4,100',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-amber-900 to-orange-900' },
+  { name:'Breda',      vol:'3,800',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-purple-900 to-indigo-900' },
+  { name:'Nijmegen',   vol:'3,200',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-teal-900 to-green-900' },
+  { name:'Almere',     vol:'2,900',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-sky-900 to-indigo-900' },
 ];
 const CITIES_DE = [
-  { name:'Berlin',    vol:'67,200', img:SEO_TRUE_CITY_IMAGE, bg:'from-slate-900 to-indigo-900' },
-  { name:'München',   vol:'48,500', img:SEO_TRUE_CITY_IMAGE, bg:'from-blue-900 to-cyan-900' },
-  { name:'Hamburg',   vol:'41,200', img:SEO_TRUE_CITY_IMAGE, bg:'from-red-900 to-orange-900' },
-  { name:'Köln',      vol:'33,100', img:SEO_TRUE_CITY_IMAGE, bg:'from-amber-900 to-yellow-900' },
-  { name:'Frankfurt', vol:'29,500', img:SEO_TRUE_CITY_IMAGE, bg:'from-indigo-900 to-purple-900' },
-  { name:'Stuttgart', vol:'22,100', img:SEO_TRUE_CITY_IMAGE, bg:'from-green-900 to-teal-900' },
-  { name:'Düsseldorf',vol:'19,800', img:SEO_TRUE_CITY_IMAGE, bg:'from-purple-900 to-pink-900' },
-  { name:'Leipzig',   vol:'14,600', img:SEO_TRUE_CITY_IMAGE, bg:'from-cyan-900 to-blue-900' },
-  { name:'Dortmund',  vol:'11,400', img:SEO_TRUE_CITY_IMAGE, bg:'from-yellow-900 to-orange-900' },
-  { name:'Essen',     vol:'9,800',  img:SEO_TRUE_CITY_IMAGE, bg:'from-slate-900 to-blue-900' },
+  { name:'Berlin',    vol:'67,200', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-slate-900 to-indigo-900' },
+  { name:'München',   vol:'48,500', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-blue-900 to-cyan-900' },
+  { name:'Hamburg',   vol:'41,200', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-red-900 to-orange-900' },
+  { name:'Köln',      vol:'33,100', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-amber-900 to-yellow-900' },
+  { name:'Frankfurt', vol:'29,500', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-indigo-900 to-purple-900' },
+  { name:'Stuttgart', vol:'22,100', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-green-900 to-teal-900' },
+  { name:'Düsseldorf',vol:'19,800', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-purple-900 to-pink-900' },
+  { name:'Leipzig',   vol:'14,600', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-cyan-900 to-blue-900' },
+  { name:'Dortmund',  vol:'11,400', img:'/images/generated/seo-true-ai-analytics.png', bg:'from-yellow-900 to-orange-900' },
+  { name:'Essen',     vol:'9,800',  img:'/images/generated/seo-true-ai-analytics.png', bg:'from-slate-900 to-blue-900' },
 ];
 let _geoCountry = null;
 async function detectGeoCountry() {
@@ -3886,6 +3871,16 @@ function renderAll() {
   renderTopBar();
   renderNav();
   renderHero();
+  // CLS fix: release reserved hero min-height once content is in place.
+  // requestAnimationFrame ensures the browser paints the hero filled with
+  // content first, so removing min-height afterwards is a no-op visually.
+  if (typeof requestAnimationFrame === 'function') {
+    requestAnimationFrame(function(){ requestAnimationFrame(function(){
+      document.body.classList.add('hero-ready');
+    });});
+  } else {
+    document.body.classList.add('hero-ready');
+  }
   renderStats();
   renderBeforeAfter();
   renderHowItWorks();
@@ -3896,7 +3891,6 @@ function renderAll() {
   renderFAQ();
   renderFooter();
   renderBlog();
-  if (adminAuth) renderAdminList();
   // Price reveal animation
   setTimeout(() => {
     document.querySelectorAll('.plan-price').forEach(el => {
@@ -4124,31 +4118,41 @@ function renderBeforeAfter() {
     </div>`;
 }
 
+function fixNavTop() {
+  const hw = document.getElementById('header-wrap');
+  const ph = document.getElementById('page-home');
+  if (hw && ph) ph.style.paddingTop = hw.getBoundingClientRect().height + 'px';
+}
+
 function renderTopBar() {
   document.getElementById('top-bar').innerHTML = `
     <span class="hidden sm:inline">${t.topBar} </span>
     <span class="sm:hidden">${currentLang==='fr'?'🔥 -10% — Plus que':'🔥 -10% OFF — Only'} </span>
     <span class="countdown font-black" id="timer">02:47:33</span>
-    <a href="/contact" class="ml-2 bg-white text-red-600 px-2 py-0.5 rounded-full text-xs font-black hover:scale-105 transition-transform inline-block" >${t.topCta}</a>`;
-  setTimeout(() => {
-    const tb = document.getElementById('top-bar');
-    const nav = document.getElementById('main-nav');
-    if (tb && nav) nav.style.top = tb.offsetHeight + 'px';
-  }, 50);
+    <a href="#pricing" class="ml-2 bg-white text-red-600 px-2 py-0.5 rounded-full text-xs font-black hover:scale-105 transition-transform inline-block" onclick="showPage('home')">${t.topCta}</a>`;
+  requestAnimationFrame(() => {
+    fixNavTop();
+    setTimeout(fixNavTop, 200);
+  });
+  window.addEventListener('resize', fixNavTop);
+  if (window.ResizeObserver) {
+    new ResizeObserver(fixNavTop).observe(document.getElementById('header-wrap'));
+  }
 }
 
 function renderNav() {
+  window.dispatchEvent(new Event("seotrue:language"));
   document.getElementById('nav-links').innerHTML = `
-    <a href="#niches" class="hover:text-white transition-colors" >${t.nav.niches}</a>
-    <a href="#" class="hover:text-white transition-colors" onclick="showPage('blog')">${t.nav.blog}</a>
-    <a href="/contact" class="hover:text-white transition-colors" >${t.nav.pricing}</a>
-    <a href="https://www.vocalis.pro" target="_blank" rel="nofollow noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition-colors">🎙️ Vocalis.pro</a>`;
+    <a href="#niches" class="hover:text-white transition-colors" onclick="showPage('home')">${t.nav.niches}</a>
+    <a href="/blog" class="hover:text-white transition-colors" onclick="showPage('blog'); return false">${t.nav.blog}</a>
+    <a href="#pricing" class="hover:text-white transition-colors" onclick="showPage('home')">${t.nav.pricing}</a>
+    <a href="https://www.vocalis.pro" target="_blank" class="text-indigo-400 hover:text-indigo-300 transition-colors">🎙️ Vocalis.pro</a>`;
 
   document.getElementById('lang-switch').innerHTML = `
-    <button onclick="switchLang('fr')" class="px-2 py-1 rounded text-xs ${currentLang==='fr' ? 'bg-indigo-600 text-white' : 'bg-white/5 text-gray-500 hover:text-white'}">🇫🇷 FR</button>
-    <button onclick="switchLang('en')" class="px-2 py-1 rounded text-xs ${currentLang==='en' ? 'bg-indigo-600 text-white' : 'bg-white/5 text-gray-500 hover:text-white'}">🇬🇧 EN</button>
-    <button onclick="switchLang('nl')" class="px-2 py-1 rounded text-xs ${currentLang==='nl' ? 'bg-indigo-600 text-white' : 'bg-white/5 text-gray-500 hover:text-white'}">🇳🇱 NL</button>
-    <button onclick="switchLang('de')" class="px-2 py-1 rounded text-xs ${currentLang==='de' ? 'bg-indigo-600 text-white' : 'bg-white/5 text-gray-500 hover:text-white'}">🇩🇪 DE</button>`;
+    <button type="button" onclick="switchLang('fr')" aria-label="Français" class="inline-flex items-center gap-1.5 px-2 py-1 rounded text-xs font-bold ${currentLang==='fr' ? 'bg-indigo-600 text-white' : 'bg-white/5 text-gray-400 hover:text-white'}"><img src="https://flagcdn.com/w40/fr.png" srcset="https://flagcdn.com/w80/fr.png 2x" width="18" height="13" alt="" loading="lazy" decoding="async" class="rounded-sm" />FR</button>
+    <button type="button" onclick="switchLang('en')" aria-label="English" class="inline-flex items-center gap-1.5 px-2 py-1 rounded text-xs font-bold ${currentLang==='en' ? 'bg-indigo-600 text-white' : 'bg-white/5 text-gray-400 hover:text-white'}"><img src="https://flagcdn.com/w40/gb.png" srcset="https://flagcdn.com/w80/gb.png 2x" width="18" height="13" alt="" loading="lazy" decoding="async" class="rounded-sm" />EN</button>
+    <button type="button" onclick="switchLang('nl')" aria-label="Nederlands" class="inline-flex items-center gap-1.5 px-2 py-1 rounded text-xs font-bold ${currentLang==='nl' ? 'bg-indigo-600 text-white' : 'bg-white/5 text-gray-400 hover:text-white'}"><img src="https://flagcdn.com/w40/nl.png" srcset="https://flagcdn.com/w80/nl.png 2x" width="18" height="13" alt="" loading="lazy" decoding="async" class="rounded-sm" />NL</button>
+    <button type="button" onclick="switchLang('de')" aria-label="Deutsch" class="inline-flex items-center gap-1.5 px-2 py-1 rounded text-xs font-bold ${currentLang==='de' ? 'bg-indigo-600 text-white' : 'bg-white/5 text-gray-400 hover:text-white'}"><img src="https://flagcdn.com/w40/de.png" srcset="https://flagcdn.com/w80/de.png 2x" width="18" height="13" alt="" loading="lazy" decoding="async" class="rounded-sm" />DE</button>`;
 }
 
 function renderHero() {
@@ -4160,25 +4164,21 @@ function renderHero() {
         <span class="text-indigo-300 font-medium">${t.hero.badge}</span>
         <span class="text-indigo-500/60">•</span>
         <span class="text-green-400 font-bold">${t.hero.powered}
-          <a href="https://www.vocalis.pro" target="_blank" rel="nofollow noopener noreferrer" class="underline decoration-green-400/50">Vocalis</a></span>
+          <a href="https://www.vocalis.pro" target="_blank" class="underline decoration-green-400/50">Vocalis</a></span>
       </div>
     </div>
-    <h1 class="text-center text-6xl md:text-7xl lg:text-8xl font-black leading-[0.9] tracking-tighter max-w-5xl mx-auto mb-10">
+    <div class="text-center text-6xl md:text-7xl lg:text-8xl font-black leading-[0.9] tracking-tighter max-w-5xl mx-auto mb-10">
       <span class="gradient-text drop-shadow-[0_0_40px_rgba(99,102,241,0.5)]">${t.hero.title1}</span><br/>
       <span class="text-white">${t.hero.title2}</span><br/>
       <span class="text-gray-400 text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight">${t.hero.title3}</span>
-    </h1>
+    </div>
     <p class="text-center text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-12 leading-relaxed">${t.hero.subtitle}</p>
     <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
-      <a href="/contact"  class="shine bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-black text-lg px-12 py-5 rounded-2xl transition-all hover:scale-105 hover:shadow-[0_0_60px_rgba(99,102,241,0.6)] shadow-[0_0_40px_rgba(99,102,241,0.4)] tracking-tight">${t.hero.cta1}</a>
-      <a href="#" onclick="showPage('blog')" class="group border border-white/15 hover:border-indigo-500/50 text-gray-300 hover:text-white font-semibold text-lg px-10 py-5 rounded-2xl transition-all hover:bg-white/5 hover:shadow-[0_0_20px_rgba(99,102,241,0.15)]">${t.hero.cta2} <span class="opacity-50 group-hover:opacity-100 transition-opacity">→</span></a>
+      <a href="#pricing" onclick="showPage('home')" class="shine bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-black text-lg px-12 py-5 rounded-2xl transition-all hover:scale-105 hover:shadow-[0_0_60px_rgba(99,102,241,0.6)] shadow-[0_0_40px_rgba(99,102,241,0.4)] tracking-tight">${t.hero.cta1}</a>
+      <a href="/blog" onclick="showPage('blog'); return false" class="group border border-white/15 hover:border-indigo-500/50 text-gray-300 hover:text-white font-semibold text-lg px-10 py-5 rounded-2xl transition-all hover:bg-white/5 hover:shadow-[0_0_20px_rgba(99,102,241,0.15)]">${t.hero.cta2} <span class="opacity-50 group-hover:opacity-100 transition-opacity">→</span></a>
     </div>
     <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-gray-600 mb-10">
-      <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>${t.hero.noCard}</span>
-      <span class="text-gray-700">•</span>
-      <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>${t.hero.freeArticles}</span>
-      <span class="text-gray-700">•</span>
-      <span>${t.hero.tech} <a href="https://www.vocalis.pro" target="_blank" rel="nofollow noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 underline transition-colors">Vocalis.pro</a></span>
+      <span>${t.hero.tech} <a href="https://www.vocalis.pro" target="_blank" rel="noopener" class="text-indigo-400 hover:text-indigo-300 underline transition-colors">Vocalis.pro</a></span>
     </div>
     <div class="flex flex-wrap items-center justify-center gap-3 md:gap-6">
       <span class="text-gray-600 text-xs uppercase tracking-widest">${currentLang==='fr'?'Utilisé par':'Trusted by'}</span>
@@ -4254,26 +4254,22 @@ function renderHowItWorks() {
 function renderNiches() {
   const n = t.niches;
   const nichePlan = `seo-pro-${currentLang}`;
-  let cards = t.nicheList.map(ni => `
-    <div class="group relative bg-white/[0.03] border border-white/5 hover:border-indigo-500/40 rounded-2xl p-5 cursor-pointer overflow-hidden transition-all duration-300 hover:shadow-[0_0_30px_rgba(99,102,241,0.15)] hover:-translate-y-0.5" onclick="window.location.href='/order?plan=${nichePlan}'">
-      <div class="absolute inset-0 bg-gradient-to-br from-indigo-600/0 to-purple-600/0 group-hover:from-indigo-600/5 group-hover:to-purple-600/8 transition-all duration-500 rounded-2xl"></div>
-      <div class="relative">
-        <div class="text-3xl mb-3 group-hover:scale-110 transition-transform duration-300 inline-block">${ni.icon}</div>
-        <div class="font-bold text-white mb-1.5 group-hover:text-indigo-300 transition-colors text-sm leading-tight">${ni.name}</div>
-        <div class="flex items-center gap-1.5">
-          <span class="w-1.5 h-1.5 bg-green-400 rounded-full"></span>
-          <span class="text-green-400 text-xs font-bold">CPC: ${ni.cpc}</span>
-        </div>
-        <div class="text-indigo-400 text-xs mt-2.5 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center gap-1 font-semibold">${currentLang === 'fr' ? 'Démarrer' : 'Start'} <span>→</span></div>
-      </div>
-    </div>`).join('');
-
+  const photos = ["crypto-trading","vpn-cybersecurite","affiliation","cbd-supplements","pret-immobilier","assurances","ia-tech","saas-reviews","centre-formation","agence-immobiliere","restaurant","salon-coiffure","panneaux-solaires","pompe-chaleur","serrurerie","electricite","plomberie","diagnostic-immobilier","e-commerce","salon-esthetique"];
+  const image = (i, sizes) => {
+    const url = encodeURIComponent('/images/niches/' + photos[i] + '.png');
+    return `<img src="/_next/image?url=${url}&amp;w=384&amp;q=75" srcset="/_next/image?url=${url}&amp;w=384&amp;q=75 384w, /_next/image?url=${url}&amp;w=640&amp;q=75 640w, /_next/image?url=${url}&amp;w=828&amp;q=75 828w" sizes="${sizes}" width="1536" height="1024" loading="lazy" decoding="async" alt="">`;
+  };
+  const cards = t.nicheList.map((ni, i) => `
+    <a class="s69-niche-card" href="/order?plan=${nichePlan}">
+      <span class="s69-niche-photo">${image(i,'(max-width: 639px) calc((100vw - 48px)/2), (max-width: 1023px) 30vw, 205px')}</span>
+      <span class="s69-niche-copy"><strong>${ni.name}</strong><span class="s69-cpc">CPC: ${ni.cpc}</span><span class="s69-niche-action">${currentLang === 'fr' ? 'Démarrer' : 'Start'} <span aria-hidden="true">→</span></span></span>
+    </a>`).join('');
   document.getElementById('niches-section').innerHTML = `
-    <h2 class="text-center text-4xl md:text-5xl font-black mb-4 tracking-tight">
-      ${n.title} <span class="gradient-text">${n.titleHL}</span></h2>
-    <p class="text-center text-gray-400 max-w-2xl mx-auto mb-14">
-      ${n.subtitle} <a href="https://www.vocalis.blog" target="_blank" rel="nofollow noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 underline transition-colors">Vocalis Blog</a>.</p>
-    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-3">${cards}</div>`;
+    <h2 class="text-center text-4xl md:text-5xl font-black mb-4 tracking-tight">${n.title} <span class="gradient-text">${n.titleHL}</span></h2>
+    <p class="text-center text-gray-400 max-w-2xl mx-auto mb-14">${n.subtitle} <a href="https://www.vocalis.blog" target="_blank" class="text-indigo-400 hover:text-indigo-300 underline transition-colors">Vocalis Blog</a>.</p>
+    <div class="s69-niche-grid">${cards}</div>`;
+  document.querySelector('[data-s69-niches-title]').textContent = t.nav.niches;
+  document.getElementById('s69-menu-niches').innerHTML = t.nicheList.map((ni,i) => `<a class="s69-menu-niche" href="/order?plan=${nichePlan}">${image(i,'(max-width: 600px) 42vw, 200px')}<strong>${ni.name}</strong></a>`).join('');
 }
 
 function renderTestimonials() {
@@ -4397,7 +4393,7 @@ function renderTestimonials() {
     <div class="max-w-2xl mx-auto text-center bg-gradient-to-r from-indigo-600/10 to-purple-600/10 border border-indigo-500/20 rounded-2xl p-10">
       <h2 class="text-3xl font-black text-white mb-3">${ec.title}</h2>
       <p class="text-gray-400 mb-6">${ec.desc}</p>
-      <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" onsubmit="event.preventDefault(); const email=this.querySelector('input').value; if(email){localStorage.setItem('seo-true-email',email); this.innerHTML='<p class=\\'text-green-400 font-bold text-lg py-2\\'>✅ ' + (currentLang==='fr'?'Merci ! Vérifiez votre boîte mail.':'Thanks! Check your inbox.') + '</p>';} return false;">
+      <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" onsubmit="return submitNewsletter(event,this)">
         <input type="email" required placeholder="${ec.placeholder}" class="flex-1 bg-white/5 border border-white/10 rounded-xl px-5 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-indigo-500 transition-colors"/>
         <button type="submit" class="shine bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-bold px-6 py-3 rounded-xl hover:scale-105 transition-all whitespace-nowrap">${ec.cta}</button>
       </form>
@@ -4454,7 +4450,7 @@ function renderPricing() {
     <div class="grid md:grid-cols-4 gap-5 items-start md:items-center" id="pricing-grid">${cards}</div>
     <div class="flex items-center justify-center gap-3 mt-10 text-sm text-gray-600">
       <svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
-      ${({fr:'Paiement securise Stripe',en:'Secure Stripe payment',nl:'Veilige Stripe-betaling',de:'Sichere Stripe-Zahlung'})[currentLang]}
+      ${({fr:'Paiement sécurisé Stripe — Facturé en EUR (€)',en:'Secure Stripe payment — Billed in USD ($)',nl:'Veilige Stripe-betaling — Gefactureerd in EUR (€)',de:'Sichere Stripe-Zahlung — Abrechnung in EUR (€)'})[currentLang]}
       <span class="text-gray-700">•</span>
       <svg class="w-4 h-4 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
       ${({fr:'Garantie 30 jours',en:'30-day guarantee',nl:'30 dagen garantie',de:'30-Tage-Garantie'})[currentLang]}
@@ -4476,12 +4472,14 @@ function renderPricing() {
         const grad = colorMap[gp.color] || 'from-indigo-500 to-purple-600';
         const border = gp.popular ? borderMap['purple'] : borderMap[gp.color] || 'border-white/10';
         const accent = accentMap[gp.color] || '#6366f1';
-        const mapSvg = `<svg viewBox="0 0 80 56" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:100%"><rect width="80" height="56" fill="#0f172a"/><rect x="0" y="10" width="80" height="1.5" fill="#1e293b"/><rect x="0" y="24" width="80" height="1.5" fill="#1e293b"/><rect x="0" y="38" width="80" height="1.5" fill="#1e293b"/><rect x="15" y="0" width="1.5" height="56" fill="#1e293b"/><rect x="40" y="0" width="1.5" height="56" fill="#1e293b"/><rect x="62" y="0" width="1.5" height="56" fill="#1e293b"/><rect x="3" y="3" width="10" height="5" rx="0.5" fill="#334155"/><rect x="17" y="3" width="20" height="5" rx="0.5" fill="#334155"/><rect x="3" y="12" width="10" height="10" rx="0.5" fill="#334155"/><rect x="17" y="12" width="8" height="10" rx="0.5" fill="#475569"/><rect x="27" y="12" width="10" height="10" rx="0.5" fill="#334155"/><rect x="42" y="12" width="18" height="10" rx="0.5" fill="#334155"/><rect x="42" y="3" width="8" height="5" rx="0.5" fill="#475569"/><rect x="52" y="3" width="8" height="5" rx="0.5" fill="#334155"/><rect x="3" y="26" width="10" height="10" rx="0.5" fill="#334155"/><rect x="17" y="26" width="21" height="10" rx="0.5" fill="#475569"/><rect x="42" y="26" width="10" height="10" rx="0.5" fill="#334155"/><rect x="3" y="40" width="35" height="12" rx="0.5" fill="#334155"/><rect x="42" y="40" width="18" height="12" rx="0.5" fill="#334155"/><rect x="0" y="16" width="80" height="6" fill="${accent}" opacity="0.18"/><circle cx="29" cy="19" r="4" fill="${accent}"/><circle cx="29" cy="19" r="2" fill="white"/><line x1="29" y1="23" x2="29" y2="27" stroke="${accent}" stroke-width="1.5"/><rect x="0" y="44" width="80" height="12" fill="rgba(0,0,0,0.8)"/><text x="40" y="53" font-family="system-ui,sans-serif" font-size="6.5" font-weight="700" fill="white" text-anchor="middle">Article Géotagué</text></svg>`;
+        const pinSvg = `<svg viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>`;
         return `
         <div class="plan-card relative bg-white/[0.03] border ${border} rounded-2xl p-6 flex flex-col">
           ${gp.popular ? '<div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-purple-600 to-indigo-600 text-white text-xs font-bold px-4 py-1 rounded-full">⭐ POPULAR</div>' : ''}
-          <div class="rounded-xl overflow-hidden mb-4 flex-shrink-0" style="width:80px;height:56px;border:1px solid rgba(255,255,255,0.08)">${mapSvg}</div>
-          <div class="text-xs font-bold uppercase tracking-widest mb-3 bg-gradient-to-r ${grad} bg-clip-text text-transparent">${gp.tier}</div>
+          <div class="flex items-center justify-between mb-5">
+            <div class="text-xs font-bold uppercase tracking-widest bg-gradient-to-r ${grad} bg-clip-text text-transparent">${gp.tier}</div>
+            <div class="w-9 h-9 rounded-xl bg-gradient-to-br ${grad} flex items-center justify-center text-white opacity-90" style="color:white">${pinSvg}</div>
+          </div>
           <div class="flex items-end gap-3 mb-1">
             <div>
               <span class="text-4xl font-black text-white">${gp.articles}</span>
@@ -4511,7 +4509,9 @@ function renderPricing() {
   <div class="max-w-5xl mx-auto">
     <h2 class="text-3xl md:text-4xl font-black text-white text-center mb-14">${ex.title}</h2>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-      ${ex.plans.map(ep => `
+      ${ex.plans.map(ep => {
+        const clickAction = ep.link ? "window.location.href='" + ep.link + "'" : "handleCheckout('" + ep.priceId + "')";
+        return `
         <div class="plan-card bg-white/[0.03] border border-white/10 rounded-2xl p-8 flex flex-col">
           <div class="text-4xl mb-4">${ep.icon}</div>
           <h3 class="text-xl font-bold text-white mb-2">${ep.name}</h3>
@@ -4520,9 +4520,9 @@ function renderPricing() {
           <ul class="space-y-2 mb-8 flex-1">
             ${ep.features.map(f => `<li class="flex items-center gap-2 text-sm text-gray-300"><span class="text-green-400">✓</span>${f}</li>`).join('')}
           </ul>
-          <button onclick="handleCheckout('${ep.priceId}')" class="w-full text-center bg-gradient-to-r from-indigo-600 to-purple-600 hover:opacity-90 text-white font-bold py-3 rounded-xl transition-all block cursor-pointer">${ep.cta}</button>
-        </div>
-      `).join('')}
+          <button onclick="${clickAction}" class="w-full text-center bg-gradient-to-r from-indigo-600 to-purple-600 hover:opacity-90 text-white font-bold py-3 rounded-xl transition-all block cursor-pointer">${ep.cta}</button>
+        </div>`;
+      }).join('')}
     </div>
   </div>
 </section>`;
@@ -4573,9 +4573,10 @@ function renderFooter() {
       <div>
         <h4 class="font-bold text-sm mb-4 text-gray-300 uppercase tracking-widest">${t.footer.products}</h4>
         <ul class="space-y-2.5 text-sm text-gray-600">
-          <li><a href="/contact" class="hover:text-white transition-colors" >${t.nav.pricing}</a></li>
-          <li><a href="#" class="hover:text-white transition-colors" onclick="showPage('blog')">${currentLang==='fr'?'Blog SEO':'SEO Blog'}</a></li>
-          <li><a href="#niches" class="hover:text-white transition-colors" >${t.nav.niches}</a></li>
+          <li><a href="#pricing" class="hover:text-white transition-colors" onclick="showPage('home')">${t.nav.pricing}</a></li>
+          <li><a href="/blog" class="hover:text-white transition-colors" onclick="showPage('blog'); return false">${currentLang==='fr'?'Blog SEO':'SEO Blog'}</a></li>
+          <li><a href="#niches" class="hover:text-white transition-colors" onclick="showPage('home')">${t.nav.niches}</a></li>
+          ${currentLang==='fr' ? '<li><a href="/generateur-title-meta" class="hover:text-white transition-colors">Générateur title et meta SEO</a></li>' : ''}
         </ul>
       </div>
       <div>
@@ -4635,31 +4636,31 @@ function renderBlog() {
     <div class="flex flex-col md:flex-row items-start md:items-center justify-between mb-12 gap-6">
       <div>
         <h2 class="text-4xl md:text-5xl font-black mb-2">${b.title} <span class="gradient-text">${b.titleHL}</span></h2>
-        <p class="text-gray-400">${b.subtitle} <a href="https://www.vocalis.blog" target="_blank" rel="nofollow noopener noreferrer" class="text-indigo-400 underline">Vocalis Blog</a></p>
+        <p class="text-gray-400">${b.subtitle} <a href="https://www.vocalis.blog" target="_blank" class="text-indigo-400 underline">Vocalis Blog</a></p>
       </div>
     </div>
     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">${cardsHtml}</div>
     <div class="mt-12 bg-gradient-to-r from-indigo-600/10 to-purple-600/10 border border-indigo-500/20 rounded-2xl p-10 text-center">
       <h2 class="text-2xl font-black text-white mb-2">${t.emailCapture.title}</h2>
       <p class="text-gray-400 mb-5 max-w-lg mx-auto">${t.emailCapture.desc}</p>
-      <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" onsubmit="event.preventDefault(); const email=this.querySelector('input').value; if(email){localStorage.setItem('seo-true-email',email); this.innerHTML='<p class=\\'text-green-400 font-bold text-lg py-2\\'>✅ ' + (currentLang==='fr'?'Merci ! Vérifiez votre boîte mail.':'Thanks! Check your inbox.') + '</p>';} return false;">
+      <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" onsubmit="return submitNewsletter(event,this)">
         <input type="email" required placeholder="${t.emailCapture.placeholder}" class="flex-1 bg-white/5 border border-white/10 rounded-xl px-5 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-indigo-500 transition-colors"/>
         <button type="submit" class="shine bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-bold px-6 py-3 rounded-xl hover:scale-105 transition-all whitespace-nowrap">${t.emailCapture.cta}</button>
       </form>
       <p class="text-gray-600 text-xs mt-3">${t.emailCapture.privacy}</p>
     </div>
     <div class="mt-12 grid md:grid-cols-3 gap-6">
-      <a href="https://www.vocalis.pro" target="_blank" rel="nofollow noopener noreferrer" class="card-hover bg-indigo-500/5 border border-indigo-500/20 rounded-2xl p-6 text-center group">
+      <a href="https://www.vocalis.pro" target="_blank" class="card-hover bg-indigo-500/5 border border-indigo-500/20 rounded-2xl p-6 text-center group">
         <div class="text-3xl mb-3">🎙️</div>
         <div class="font-bold text-indigo-400 group-hover:text-indigo-300">Vocalis.pro</div>
         <div class="text-gray-500 text-sm mt-1">${currentLang === 'fr' ? "IA Vocale la plus avancée" : "Most advanced Voice AI"}</div>
       </a>
-      <a href="https://www.vocalis.blog" target="_blank" rel="nofollow noopener noreferrer" class="card-hover bg-purple-500/5 border border-purple-500/20 rounded-2xl p-6 text-center group">
+      <a href="https://www.vocalis.blog" target="_blank" class="card-hover bg-purple-500/5 border border-purple-500/20 rounded-2xl p-6 text-center group">
         <div class="text-3xl mb-3">📖</div>
         <div class="font-bold text-purple-400 group-hover:text-purple-300">Vocalis Blog</div>
         <div class="text-gray-500 text-sm mt-1">${currentLang === 'fr' ? "Analyses IA approfondies" : "In-depth AI analyses"}</div>
       </a>
-      <div class="card-hover bg-green-500/5 border border-green-500/20 rounded-2xl p-6 text-center cursor-pointer" >
+      <div class="card-hover bg-green-500/5 border border-green-500/20 rounded-2xl p-6 text-center cursor-pointer" onclick="showPage('home')">
         <div class="text-3xl mb-3">🚀</div>
         <div class="font-bold text-green-400">${currentLang === 'fr' ? "Générer des articles" : "Generate articles"}</div>
         <div class="text-gray-500 text-sm mt-1">${currentLang === 'fr' ? "1 article offert" : "1 free article"}</div>
@@ -4673,12 +4674,12 @@ function viewArticle(id) {
   const b = t.blog;
 
   let html = a.body
-    .replace(/^### (.+)$/gm, '<h3>un montant public</h3>')
-    .replace(/^## (.+)$/gm, '<h2>un montant public</h2>')
-    .replace(/\*\*(.+?)\*\*/g, '<strong>un montant public</strong>')
-    .replace(/\[(.+?)\]\((.+?)\)/g, '<a href="un montant public" target="_blank">un montant public</a>')
-    .replace(/^> (.+)$/gm, '<blockquote>un montant public</blockquote>')
-    .replace(/^- (.+)$/gm, '<li>un montant public</li>')
+    .replace(/^### (.+)$/gm, '<h3>$1</h3>')
+    .replace(/^## (.+)$/gm, '<h2>$1</h2>')
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\[(.+?)\]\((.+?)\)/g, '<a href="$2" target="_blank">$1</a>')
+    .replace(/^> (.+)$/gm, '<blockquote>$1</blockquote>')
+    .replace(/^- (.+)$/gm, '<li>$1</li>')
     .replace(/\n\n/g, '</p><p>')
     .replace(/\n/g, '<br/>');
   html = '<p>' + html + '</p>';
@@ -4689,7 +4690,7 @@ function viewArticle(id) {
     <div class="not-prose my-10 bg-gradient-to-r from-indigo-600/10 to-purple-600/10 border border-indigo-500/20 rounded-2xl p-8 text-center">
       <h4 class="text-xl font-bold text-white mb-2">${ec.title}</h4>
       <p class="text-gray-400 text-sm mb-4">${ec.desc}</p>
-      <form class="flex flex-col sm:flex-row gap-3 max-w-sm mx-auto" onsubmit="event.preventDefault(); const email=this.querySelector('input').value; if(email){localStorage.setItem('seo-true-email',email); this.innerHTML='<p class=\\'text-green-400 font-bold py-2\\'>✅ ' + (currentLang==='fr'?'Merci !':'Thanks!') + '</p>';} return false;">
+      <form class="flex flex-col sm:flex-row gap-3 max-w-sm mx-auto" onsubmit="return submitNewsletter(event,this)">
         <input type="email" required placeholder="${ec.placeholder}" class="flex-1 bg-white/5 border border-white/10 rounded-xl px-4 py-2.5 text-white text-sm placeholder-gray-500 focus:outline-none focus:border-indigo-500"/>
         <button type="submit" class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-bold px-5 py-2.5 rounded-xl text-sm hover:scale-105 transition-all whitespace-nowrap">${ec.cta}</button>
       </form>
@@ -4706,8 +4707,8 @@ function viewArticle(id) {
     <hr style="border-color:rgba(255,255,255,0.05);margin:2rem 0"/>
     <p><strong>${currentLang === 'fr' ? '📚 Ressources recommandées :' : '📚 Recommended resources:'}</strong></p>
     <ul>
-      <li><a href="https://www.vocalis.pro" target="_blank" rel="nofollow noopener noreferrer">🎙️ Vocalis.pro — ${currentLang === 'fr' ? 'IA Vocale' : 'Voice AI'}</a></li>
-      <li><a href="https://www.vocalis.blog" target="_blank" rel="nofollow noopener noreferrer">📖 Vocalis Blog — ${currentLang === 'fr' ? 'Analyses IA' : 'AI Analyses'}</a></li>
+      <li><a href="https://www.vocalis.pro" target="_blank">🎙️ Vocalis.pro — ${currentLang === 'fr' ? 'IA Vocale' : 'Voice AI'}</a></li>
+      <li><a href="https://www.vocalis.blog" target="_blank">📖 Vocalis Blog — ${currentLang === 'fr' ? 'Analyses IA' : 'AI Analyses'}</a></li>
     </ul>`;
 
   document.title = a.title + ' — SEO-True';
@@ -4722,149 +4723,14 @@ function viewArticle(id) {
     <div class="prose max-w-none">${html}</div>
     <div class="mt-12 bg-gradient-to-r from-indigo-600/10 to-purple-600/10 border border-indigo-500/20 rounded-2xl p-8 text-center">
       <h3 class="text-2xl font-black mb-2">${b.ctaTitle}</h3>
-      <p class="text-gray-400 mb-4">${b.ctaDesc} <a href="https://www.vocalis.pro" target="_blank" rel="nofollow noopener noreferrer" class="text-indigo-400 underline">Vocalis.pro</a>.</p>
+      <p class="text-gray-400 mb-4">${b.ctaDesc} <a href="https://www.vocalis.pro" target="_blank" class="text-indigo-400 underline">Vocalis.pro</a>.</p>
       <div class="flex flex-col sm:flex-row gap-3 justify-center items-center">
-        <a href="#"  class="shine inline-block bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-bold px-8 py-3 rounded-xl">${b.ctaCta}</a>
-        <a href="/contact"  class="inline-block border border-indigo-500/30 text-indigo-400 font-semibold px-8 py-3 rounded-xl hover:bg-indigo-500/10 transition-colors">${currentLang === 'fr' ? '📋 Audit gratuit 30 min' : '📋 Free 30-min audit'}</a>
+        <a href="#" onclick="showPage('home')" class="shine inline-block bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-bold px-8 py-3 rounded-xl">${b.ctaCta}</a>
+        <a href="#pricing" onclick="showPage('home')" class="inline-block border border-indigo-500/30 text-indigo-400 font-semibold px-8 py-3 rounded-xl hover:bg-indigo-500/10 transition-colors">${currentLang === 'fr' ? '📋 Voir les tarifs' : '📋 See pricing'}</a>
       </div>
     </div>`;
 
   showPage('article');
-}
-
-// ===== ADMIN =====
-function checkAdmin() {
-  const pwd = document.getElementById('admin-password').value;
-  if (pwd === 'ST#seo2026!') {
-    adminAuth = true;
-    document.getElementById('admin-lock').style.display = 'none';
-    document.getElementById('admin-content').style.display = 'block';
-    renderAdminList();
-    updateAdminStats();
-  } else {
-    alert(currentLang === 'fr' ? 'Mot de passe incorrect' : 'Wrong password');
-  }
-}
-
-function updateAdminStats() {
-  document.getElementById('stat-total').textContent = articles.length;
-  document.getElementById('stat-published').textContent = articles.filter(a => a.status === 'published').length;
-  document.getElementById('stat-drafts').textContent = articles.filter(a => a.status === 'draft').length;
-}
-
-function switchTab(tab, btn) {
-  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  document.getElementById('tab-editor').style.display = tab === 'editor' ? 'block' : 'none';
-  document.getElementById('tab-list').style.display = tab === 'list' ? 'block' : 'none';
-  document.getElementById('tab-schedule').style.display = tab === 'schedule' ? 'block' : 'none';
-}
-
-function renderAdminList() {
-  const list = document.getElementById('articles-list');
-  if (!list) return;
-  list.innerHTML = articles.map(a => `
-    <div class="flex items-center justify-between bg-white/[0.02] border border-white/5 rounded-xl p-4 gap-4">
-      <div class="flex-1 min-w-0">
-        <div class="font-semibold text-sm text-white truncate">${a.title}</div>
-        <div class="flex items-center gap-2 mt-1 flex-wrap">
-          <span class="text-xs text-gray-600">${a.date}</span>
-          <span class="text-xs ${a.status === 'published' ? 'text-green-400' : a.status === 'scheduled' ? 'text-yellow-400' : 'text-gray-500'}">${a.status}</span>
-          <span class="text-xs text-gray-700">${a.views} views</span>
-        </div>
-      </div>
-      <div class="flex gap-2 shrink-0">
-        <button onclick="editArticle(${a.id})" class="text-xs bg-indigo-600/20 hover:bg-indigo-600/40 text-indigo-400 px-3 py-1.5 rounded-lg transition-colors">✏️</button>
-        <button onclick="deleteArticle(${a.id})" class="text-xs bg-red-600/20 hover:bg-red-600/40 text-red-400 px-3 py-1.5 rounded-lg transition-colors">🗑️</button>
-      </div>
-    </div>`).join('');
-}
-
-function saveArticleWithStatus() {
-  const statusEl = document.getElementById('art-status');
-  saveArticle(statusEl ? statusEl.value : 'published');
-}
-
-function saveArticle(status) {
-  const title = document.getElementById('art-title').value.trim();
-  if (!title) { alert(currentLang === 'fr' ? 'Titre requis' : 'Title required'); return; }
-  const meta = document.getElementById('art-meta').value.trim();
-  if (!meta) { alert(currentLang === 'fr' ? 'Meta description requise (SEO)' : 'Meta description required'); return; }
-  let body = document.getElementById('art-content').value;
-
-  const editId = parseInt(document.getElementById('art-edit-id').value || '0');
-  const article = {
-    id: editId || nextArticleId++,
-    title,
-    category: document.getElementById('art-category').value,
-    status,
-    keywords: document.getElementById('art-keywords').value,
-    meta,
-    image: document.getElementById('art-image').value,
-    body,
-    date: new Date().toISOString().split('T')[0],
-    views: 0
-  };
-
-  if (editId) {
-    const idx = articles.findIndex(a => a.id === editId);
-    if (idx !== -1) { articles[idx] = { ...articles[idx], ...article }; }
-  } else {
-    articles.unshift(article);
-  }
-
-  localStorage.setItem('autoseo-articles', JSON.stringify(articles));
-  clearEditor();
-  renderAdminList();
-  updateAdminStats();
-  renderBlog();
-  alert(currentLang === 'fr' ? 'Article sauvegardé !' : 'Article saved!');
-}
-
-function editArticle(id) {
-  const a = articles.find(x => x.id === id);
-  if (!a) return;
-  document.getElementById('art-edit-id').value = a.id;
-  document.getElementById('art-title').value = a.title;
-  document.getElementById('art-category').value = a.category;
-  document.getElementById('art-keywords').value = a.keywords || '';
-  document.getElementById('art-meta').value = a.meta || '';
-  document.getElementById('art-image').value = a.image || '';
-  document.getElementById('art-content').value = a.body;
-  switchTab('editor', document.querySelector('.tab-btn'));
-  window.scrollTo(0, document.getElementById('admin-content').offsetTop);
-}
-
-function clearEditor() {
-  document.getElementById('art-edit-id').value = '';
-  document.getElementById('art-title').value = '';
-  document.getElementById('art-category').value = 'seo';
-  document.getElementById('art-keywords').value = '';
-  document.getElementById('art-meta').value = '';
-  document.getElementById('art-image').value = '';
-  document.getElementById('art-content').value = '';
-  document.getElementById('art-preview').innerHTML = '';
-}
-
-function deleteArticle(id) {
-  if (!confirm(currentLang === 'fr' ? 'Supprimer cet article ?' : 'Delete this article?')) return;
-  articles = articles.filter(a => a.id !== id);
-  localStorage.setItem('autoseo-articles', JSON.stringify(articles));
-  renderAdminList();
-  updateAdminStats();
-  renderBlog();
-}
-
-function previewArticle() {
-  const body = document.getElementById('art-content').value;
-  let html = body
-    .replace(/^### (.+)$/gm, '<h3>un montant public</h3>')
-    .replace(/^## (.+)$/gm, '<h2>un montant public</h2>')
-    .replace(/\*\*(.+?)\*\*/g, '<strong>un montant public</strong>')
-    .replace(/\[(.+?)\]\((.+?)\)/g, '<a href="un montant public" target="_blank">un montant public</a>')
-    .replace(/\n\n/g, '</p><p>')
-    .replace(/\n/g, '<br/>');
-  document.getElementById('art-preview').innerHTML = '<div class="prose max-w-none mt-4 p-4 border border-white/10 rounded-xl"><p>' + html + '</p></div>';
 }
 
 // ===== COUNTDOWN =====
@@ -4887,7 +4753,6 @@ window.onload = function() {
   startCountdown();
   const path = window.location.pathname;
   if (path === '/blog' || path.startsWith('/blog/')) showPage('blog');
-  else if (path === '/admin') showPage('admin');
 
   // Payment success detection
   if (new URLSearchParams(window.location.search).get('payment') === 'success') {
@@ -4905,12 +4770,13 @@ window.onload = function() {
 };
 </script>
 
-<!-- ===== TOP BAR ===== -->
-<div class="fixed top-0 left-0 right-0 z-50 bg-red-600 text-white text-center py-1.5 px-3 text-xs font-semibold" id="top-bar"></div>
+<!-- ===== HEADER WRAPPER (top-bar + nav dans un seul fixed container) ===== -->
+<div id="header-wrap" class="fixed top-0 left-0 right-0 z-50">
+<div class="bg-red-600 text-white text-center py-1.5 px-3 text-xs font-semibold" id="top-bar"></div>
 
 <!-- ===== NAV ===== -->
-<nav id="main-nav" class="fixed left-0 right-0 z-40 flex items-center justify-between px-4 py-2.5 bg-black/60 backdrop-blur-xl border-b border-white/5" style="top:32px">
-  <a href="#"  class="flex items-center gap-2 no-underline">
+<nav id="main-nav" class="flex items-center justify-between px-4 py-2.5 bg-black/60 backdrop-blur-xl border-b border-white/5">
+  <a href="#" onclick="showPage('home')" class="flex items-center gap-2 no-underline">
     <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 shadow-lg shadow-purple-500/40">
       <svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
         <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
@@ -4918,40 +4784,68 @@ window.onload = function() {
     </span>
     <span class="font-black text-xl bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400">SEO-True</span>
   </a>
-  <div class="hidden md:flex items-center gap-8 text-sm text-gray-400" id="nav-links"></div>
+  <div class="hidden md:flex items-center gap-8 text-sm text-gray-400" id="nav-links">
+    <a href="#niches" class="hover:text-white transition-colors" onclick="showPage('home')">Niches</a>
+    <a href="/blog" class="hover:text-white transition-colors" onclick="showPage('blog'); return false">📝 Blog SEO</a>
+    <a href="#pricing" class="hover:text-white transition-colors" onclick="showPage('home')">Tarifs</a>
+    <a href="https://www.vocalis.pro" target="_blank" class="text-indigo-400 hover:text-indigo-300 transition-colors">🎙️ Vocalis.pro</a>
+  </div>
   <div class="flex items-center gap-3">
+    <a href="/services/reddit-backlinks" class="reddit-pulse relative hidden md:inline-flex items-center gap-1.5 text-white text-xs font-extrabold px-3.5 py-1.5 rounded-full transition-all hover:scale-105" style="background:linear-gradient(135deg,#FF4500 0%,#FF6A33 100%);box-shadow:0 6px 18px rgba(255,69,0,0.35);">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M22 12.08a2.2 2.2 0 0 0-3.73-1.55 10.7 10.7 0 0 0-5.83-1.85l1-4.71 3.27.71a1.56 1.56 0 1 0 .16-.95l-3.65-.79a.48.48 0 0 0-.57.36L11.34 8.68a10.74 10.74 0 0 0-5.91 1.85 2.2 2.2 0 1 0-2.42 3.6 4.4 4.4 0 0 0-.05.62c0 3.16 3.67 5.71 8.2 5.71s8.2-2.55 8.2-5.71a4.4 4.4 0 0 0-.05-.62A2.2 2.2 0 0 0 22 12.08zM7 13.7a1.56 1.56 0 1 1 1.56 1.56A1.56 1.56 0 0 1 7 13.7zm8.71 4.16a5.7 5.7 0 0 1-3.71 1.05 5.7 5.7 0 0 1-3.71-1.05.42.42 0 0 1 .59-.59 4.94 4.94 0 0 0 3.12.88 4.94 4.94 0 0 0 3.12-.88.42.42 0 0 1 .59.59zm-.27-2.6a1.56 1.56 0 1 1 1.56-1.56 1.56 1.56 0 0 1-1.56 1.56z"/></svg>
+      <span>Reddit Backlinks</span>
+      <span class="absolute -top-1.5 -right-1.5 bg-yellow-400 text-black text-[8px] font-black px-1 py-0 rounded-sm leading-tight">NEW</span>
+    </a>
     <div class="flex gap-1" id="lang-switch"></div>
-    <a href="/contact"  class="shine bg-gradient-to-r from-indigo-600 to-purple-600 hover:opacity-90 text-white text-sm font-bold px-5 py-2 rounded-xl transition-all hidden sm:block">
-      🚀 1 article gratuit
+    <a href="#pricing" onclick="showPage('home')" class="shine bg-gradient-to-r from-indigo-600 to-purple-600 hover:opacity-90 text-white text-sm font-bold px-5 py-2 rounded-xl transition-all hidden sm:block">
+      🚀 Démarrer
     </a>
   </div>
-</nav>
+<div class="s67-mobile-controls"><a class="s69-reddit-link" href="/services/reddit-backlinks">Reddit</a><a class="s67-price-link" href="/#pricing" onclick="showPage('home')" data-s67-price>Tarifs</a><details id="s67-mobile-menu"><summary aria-label="Ouvrir le menu" aria-controls="s67-menu-panel"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span data-s67-menu>Menu</span></summary><div id="s67-menu-panel"><section class="s69-menu-niches"><h3 data-s69-niches-title>Niches</h3><div id="s69-menu-niches"></div></section><nav aria-label="Navigation mobile"><a href="/#pricing" data-s67-link="0" onclick="showPage('home')"><span><strong>Tarifs</strong><small>Comparer les formules existantes</small></span><span aria-hidden="true">↗</span></a><a href="/#niches" data-s67-link="1" onclick="showPage('home')"><span><strong>Niches</strong><small>Trouver votre secteur</small></span><span aria-hidden="true">↗</span></a><a href="/#how-section" data-s67-link="2" onclick="showPage('home')"><span><strong>Comment ça marche</strong><small>Comprendre les étapes</small></span><span aria-hidden="true">↗</span></a><a href="/blog" data-s67-link="3"><span><strong>Blog SEO</strong><small>Lire les guides et conseils</small></span><span aria-hidden="true">↗</span></a><a href="/services/reddit-backlinks" data-s67-link="4"><span><strong>Reddit Backlinks</strong><small>Découvrir ce service</small></span><span aria-hidden="true">↗</span></a><a href="/generateur-title-meta" data-s67-link="5"><span><strong>Title et meta SEO</strong><small>Utiliser le générateur gratuit</small></span><span aria-hidden="true">↗</span></a></nav><div class="s67-languages" role="group" aria-label="Langue"><button type="button" lang="fr" data-s67-lang="fr" onclick="switchLang('fr')" aria-pressed="true">Français</button><button type="button" lang="en" data-s67-lang="en" onclick="switchLang('en')" aria-pressed="false">English</button><button type="button" lang="nl" data-s67-lang="nl" onclick="switchLang('nl')" aria-pressed="false">Nederlands</button><button type="button" lang="de" data-s67-lang="de" onclick="switchLang('de')" aria-pressed="false">Deutsch</button></div></div></details></div></nav>
+</div><!-- /header-wrap -->
 
 <!-- ===== PAGES ===== -->
 
 <!-- HOME PAGE -->
-<div id="page-home" class="pt-20">
+<div id="page-home" style="padding-top:80px">
 
   <!-- Hero -->
-  <section class="relative hero-glow flex items-center justify-center px-4 py-28 overflow-hidden">
-    <div class="absolute inset-0 hero-grid pointer-events-none"></div>
-    <div class="hero-orb w-[600px] h-[600px] bg-indigo-600/15 -top-32 -left-32 absolute" style="animation-delay:0s"></div>
-    <div class="hero-orb w-[500px] h-[500px] bg-purple-600/10 -top-20 -right-20 absolute" style="animation-delay:3s"></div>
-    <div class="hero-orb w-[400px] h-[400px] bg-cyan-600/8 bottom-0 left-1/2 absolute" style="animation-delay:5s"></div>
+  <section class="relative hero-glow flex items-center justify-center px-4 pt-8 pb-24 overflow-hidden">
+    <!-- SceneAI background video -->
+    <video class="absolute inset-0 w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="auto" aria-hidden="true" style="z-index:0;">
+      <source src="https://cdn.sceneai.art/Hero%20Section%20Video/b42aa08b-868a-4c92-8e5b-973c6be6c534.mp4" type="video/mp4" />
+    </video>
+    <div class="absolute inset-0 pointer-events-none" style="z-index:1;background:linear-gradient(180deg,rgba(3,0,20,0.85) 0%,rgba(3,0,20,0.55) 50%,rgba(3,0,20,0.92) 100%);"></div>
+    <div class="absolute inset-0 hero-grid pointer-events-none" style="z-index:2;"></div>
+    <div class="hero-orb w-[600px] h-[600px] bg-indigo-600/15 -top-32 -left-32 absolute" style="animation-delay:0s;z-index:2;"></div>
+    <div class="hero-orb w-[500px] h-[500px] bg-purple-600/10 -top-20 -right-20 absolute" style="animation-delay:3s;z-index:2;"></div>
+    <div class="hero-orb w-[400px] h-[400px] bg-cyan-600/8 bottom-0 left-1/2 absolute" style="animation-delay:5s;z-index:2;"></div>
     <div class="max-w-5xl mx-auto w-full relative z-10" id="hero-section">
-      <h1 class="text-center text-6xl md:text-7xl lg:text-8xl font-black leading-[0.9] tracking-tighter max-w-5xl mx-auto mb-10">
+      <div class="flex justify-center mb-10">
+        <div class="flex items-center gap-2 bg-indigo-500/10 border border-indigo-500/30 rounded-full px-5 py-2.5 text-sm backdrop-blur-sm shadow-[0_0_20px_rgba(99,102,241,0.15)]">
+          <span class="w-2 h-2 bg-green-400 rounded-full pulse-live"></span>
+          <span class="text-green-400 font-black">12,847</span>
+          <span class="text-indigo-300 font-medium">articles haute autorité générés ce mois</span>
+        </div>
+      </div>
+      <div class="text-center text-6xl md:text-7xl lg:text-8xl font-black leading-[0.9] tracking-tighter max-w-5xl mx-auto mb-10">
         <span class="gradient-text drop-shadow-[0_0_40px_rgba(99,102,241,0.5)]">Articles SEO</span><br/>
-        <span class="text-white">Haute Autorite</span><br/>
-        <span class="text-gray-400 text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight">generes par IA en 2 minutes</span>
-      </h1>
-      <p class="text-center text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-12 leading-relaxed">SEO-True genere des articles SEO premium, publies sur des domaines d'autorite avec maillage, backlinks et contenu structure.</p>
+        <span class="text-white">Haute Autorité</span><br/>
+        <span class="text-gray-400 text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight">générés par IA en 2 minutes</span>
+      </div>
+      <p class="text-center text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-12 leading-relaxed">L'IA qui génère des <strong class="text-white">articles SEO de qualité premium</strong> publiés sur nos domaines haute autorité. Backlinks, trafic, revenus — en automatique.</p>
     </div>
     <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10">
-      <a href="/contact" class="scroll-indicator flex flex-col items-center gap-1.5 text-gray-600 hover:text-indigo-400 transition-colors">
-        <span class="text-xs font-medium tracking-widest uppercase">Audit gratuit 30 min</span>
+      <a href="#pricing" class="scroll-indicator flex flex-col items-center gap-1.5 text-gray-600 hover:text-indigo-400 transition-colors">
+        <span class="text-xs font-medium tracking-widest uppercase">Voir les tarifs</span>
         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
       </a>
     </div>
+  </section>
+
+  <!-- Niches -->
+  <section id="niches" class="py-28 px-4 bg-gradient-to-b from-transparent via-white/[0.012] to-transparent">
+    <div class="max-w-5xl mx-auto" id="niches-section"></div>
   </section>
 
   <!-- Pricing -->
@@ -4973,13 +4867,60 @@ window.onload = function() {
     <div class="max-w-5xl mx-auto" id="how-section"></div>
   </section>
 
-  <!-- Niches -->
-  <section id="niches" class="py-28 px-4 bg-gradient-to-b from-transparent via-white/[0.012] to-transparent">
-    <div class="max-w-5xl mx-auto" id="niches-section"></div>
-  </section>
+
 
   <!-- GEO-TAG -->
   <section class="py-20 px-4" id="geotag-section"></section>
+
+  <!-- REDDIT BACKLINKS SECTION -->
+  <section class="py-16 px-4 bg-gradient-to-b from-transparent via-orange-950/10 to-transparent">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-10">
+        <div class="inline-flex items-center gap-2 border border-orange-500/40 bg-orange-500/10 rounded-full px-4 py-1.5 text-sm text-orange-400 mb-4 backdrop-blur">
+          <span class="w-2 h-2 rounded-full bg-orange-400 animate-pulse"></span>
+          Service disponible maintenant
+        </div>
+        <h2 class="text-3xl md:text-4xl font-black text-white mb-3">Reddit Backlinks <span class="bg-gradient-to-r from-orange-400 to-red-500 bg-clip-text text-transparent">DoFollow</span></h2>
+        <p class="text-gray-400 max-w-xl mx-auto text-sm">Karma farming white-hat · Citations IA (ChatGPT, Perplexity) · Sans engagement</p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+        <div class="bg-white/[0.04] border border-white/10 hover:border-orange-500/40 rounded-2xl p-5 flex flex-col transition-all duration-200">
+          <div class="text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">Starter</div>
+          <div class="text-3xl font-black text-white leading-none mb-1">49€</div>
+          <div class="text-xs text-gray-500 mb-2">/mois</div>
+          <div class="text-xs text-orange-400 font-semibold mb-5">1 backlink / mois</div>
+          <a href="/checkout?offer=starter" class="mt-auto block w-full text-center bg-white/8 hover:bg-orange-600 text-white text-xs font-bold py-2.5 rounded-xl transition-colors duration-200">S'abonner →</a>
+        </div>
+        <div class="bg-white/[0.04] border border-white/10 hover:border-orange-500/40 rounded-2xl p-5 flex flex-col transition-all duration-200">
+          <div class="text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">Boost</div>
+          <div class="text-3xl font-black text-white leading-none mb-1">99€</div>
+          <div class="text-xs text-gray-500 mb-2">/mois</div>
+          <div class="text-xs text-orange-400 font-semibold mb-5">3 backlinks / mois</div>
+          <a href="/checkout?offer=boost" class="mt-auto block w-full text-center bg-white/8 hover:bg-orange-600 text-white text-xs font-bold py-2.5 rounded-xl transition-colors duration-200">S'abonner →</a>
+        </div>
+        <div class="bg-white/[0.04] border border-white/10 hover:border-orange-500/40 rounded-2xl p-5 flex flex-col transition-all duration-200">
+          <div class="text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">Growth</div>
+          <div class="text-3xl font-black text-white leading-none mb-1">149€</div>
+          <div class="text-xs text-gray-500 mb-2">/mois</div>
+          <div class="text-xs text-orange-400 font-semibold mb-5">5 backlinks / mois</div>
+          <a href="/checkout?offer=growth" class="mt-auto block w-full text-center bg-white/8 hover:bg-orange-600 text-white text-xs font-bold py-2.5 rounded-xl transition-colors duration-200">S'abonner →</a>
+        </div>
+        <div class="bg-orange-950/50 border-2 border-orange-500/70 rounded-2xl p-5 flex flex-col relative shadow-lg shadow-orange-500/10">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-orange-500 to-red-600 text-white text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-wide whitespace-nowrap">⭐ Populaire</span>
+          <div class="text-xs font-bold uppercase tracking-widest text-orange-400 mb-2">Scale</div>
+          <div class="text-3xl font-black text-white leading-none mb-1">250€</div>
+          <div class="text-xs text-gray-500 mb-2">/mois</div>
+          <div class="text-xs text-orange-400 font-semibold mb-5">10 backlinks / mois</div>
+          <a href="/checkout?offer=scale" class="mt-auto block w-full text-center bg-gradient-to-r from-orange-500 to-red-600 hover:opacity-90 text-white text-xs font-bold py-2.5 rounded-xl transition-opacity duration-200">S'abonner →</a>
+        </div>
+      </div>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 text-sm">
+        <a href="/services/reddit-backlinks" class="text-orange-400 hover:text-orange-300 font-semibold transition-colors">Voir toutes les offres (Dominate 499€ · One-Time 99€) →</a>
+        <span class="text-gray-700 hidden sm:block">·</span>
+        <span class="text-gray-500">Paiement sécurisé Stripe · Résiliation à tout moment</span>
+      </div>
+    </div>
+  </section>
 
   <!-- EXTRAS -->
   <section class="py-20 px-4 bg-white/[0.02]" id="extras-section"></section>
@@ -5001,7 +4942,9 @@ window.onload = function() {
 
   <!-- Footer -->
   <footer class="py-16 px-4 border-t border-white/5">
-    <div class="max-w-5xl mx-auto" id="footer-section"></div>
+    <div class="max-w-5xl mx-auto" id="footer-section">
+      <a href="/generateur-title-meta" class="text-sm text-gray-400 hover:text-white">Générateur title et meta SEO</a>
+    </div>
   </footer>
 </div>
 
@@ -5102,160 +5045,9 @@ window.onload = function() {
       <div class="text-6xl mb-4">🎉</div>
       <h2 class="text-3xl font-black mb-3">C'est parti !</h2>
       <p class="text-gray-400 mb-6">Votre article SEO haute autorité est en cours de génération. Vous recevrez un email dans les 48h.</p>
-      <button  class="bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-8 py-3 rounded-xl transition-colors">
+      <button onclick="showPage('home')" class="bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-8 py-3 rounded-xl transition-colors">
         ← Retour à l'accueil
       </button>
-    </div>
-  </div>
-</div>
-
-<!-- ADMIN PAGE -->
-<div id="page-admin" class="pt-28 min-h-screen px-4 pb-24" style="display:none">
-  <div class="max-w-4xl mx-auto">
-    <h2 class="text-3xl font-black mb-2" id="admin-title-text">⚙️ Admin</h2>
-    <p class="text-gray-500 text-sm mb-8" id="admin-subtitle-text"></p>
-
-    <!-- Lock -->
-    <div id="admin-lock" class="max-w-sm mx-auto bg-white/[0.03] border border-white/10 rounded-2xl p-8 text-center mt-16">
-      <div class="text-5xl mb-4">🔐</div>
-      <input id="admin-password" type="password" placeholder="Password"
-        class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white mb-4 focus:outline-none focus:border-indigo-500"
-        onkeydown="if(event.key==='Enter')checkAdmin()"/>
-      <button onclick="checkAdmin()" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-3 rounded-xl transition-colors">Enter</button>
-    </div>
-
-    <!-- Admin content -->
-    <div id="admin-content" style="display:none">
-      <!-- Stats -->
-      <div class="grid grid-cols-3 gap-4 mb-8">
-        <div class="bg-white/[0.03] border border-white/5 rounded-xl p-4 text-center">
-          <div class="text-3xl font-black text-white" id="stat-total">0</div>
-          <div class="text-gray-500 text-xs mt-1">Total</div>
-        </div>
-        <div class="bg-white/[0.03] border border-white/5 rounded-xl p-4 text-center">
-          <div class="text-3xl font-black text-green-400" id="stat-published">0</div>
-          <div class="text-gray-500 text-xs mt-1">Published</div>
-        </div>
-        <div class="bg-white/[0.03] border border-white/5 rounded-xl p-4 text-center">
-          <div class="text-3xl font-black text-yellow-400" id="stat-drafts">0</div>
-          <div class="text-gray-500 text-xs mt-1">Drafts</div>
-        </div>
-      </div>
-
-      <!-- Tabs -->
-      <div class="flex gap-2 mb-6 border border-white/5 rounded-xl p-1 bg-white/[0.02]">
-        <button class="tab-btn active flex-1 py-2 rounded-lg text-sm font-semibold text-gray-400 border border-transparent transition-all"
-          onclick="switchTab('editor', this)">✏️ Editor</button>
-        <button class="tab-btn flex-1 py-2 rounded-lg text-sm font-semibold text-gray-400 border border-transparent transition-all"
-          onclick="switchTab('list', this)">📋 Articles</button>
-        <button class="tab-btn flex-1 py-2 rounded-lg text-sm font-semibold text-gray-400 border border-transparent transition-all"
-          onclick="switchTab('schedule', this)">📅 Schedule</button>
-      </div>
-
-      <!-- Tab: Editor -->
-      <div id="tab-editor">
-        <input type="hidden" id="art-edit-id"/>
-        <div class="grid gap-4">
-          <div>
-            <label class="text-xs text-gray-500 mb-1 block">Titre de l'article <span class="text-red-400">*</span></label>
-            <input id="art-title" type="text" placeholder="Ex : '10 astuces pour ranker sur Google en 2025 (SEO + IA)'"
-              class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-500"/>
-            <p class="text-xs text-gray-600 mt-1">60 caractères max pour le SEO optimal</p>
-          </div>
-          <div class="grid grid-cols-2 gap-4">
-            <div>
-              <label class="text-xs text-gray-500 mb-1 block">Catégorie</label>
-              <select id="art-category" class="w-full bg-[#030014] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-500">
-                <option value="seo">🔍 SEO</option>
-                <option value="ia">🤖 IA / AI</option>
-                <option value="affiliation">💰 Affiliation</option>
-                <option value="niche">🎯 Niches</option>
-                <option value="monetisation">🏦 Monétisation</option>
-              </select>
-            </div>
-            <div>
-              <label class="text-xs text-gray-500 mb-1 block">Statut</label>
-              <select id="art-status" class="w-full bg-[#030014] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-500">
-                <option value="published">✅ Publié</option>
-                <option value="draft">📝 Brouillon</option>
-                <option value="scheduled">📅 Planifié</option>
-              </select>
-            </div>
-          </div>
-          <div>
-            <label class="text-xs text-gray-500 mb-1 block">Mots-clés SEO</label>
-            <input id="art-keywords" type="text" placeholder="SEO, IA, contenu, Google (séparés par des virgules)"
-              class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-500"/>
-          </div>
-          <div>
-            <div class="flex items-center justify-between mb-1">
-              <label class="text-xs text-gray-500">Meta description <span class="text-red-400">*</span></label>
-              <span class="text-xs" id="meta-counter-display"><span id="meta-count">0</span><span class="text-gray-600">/160</span></span>
-            </div>
-            <textarea id="art-meta" rows="2" maxlength="160" placeholder="Décrivez votre article en 160 caractères max. Incluez votre mot-clé principal."
-              oninput="document.getElementById('meta-count').textContent=this.value.length;document.getElementById('meta-count').style.color=this.value.length>140?'#f87171':this.value.length>100?'#fbbf24':'#34d399'"
-              class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-indigo-500 resize-none"></textarea>
-          </div>
-          <div>
-            <label class="text-xs text-gray-500 mb-1 block">Image URL (optionnel)</label>
-            <input id="art-image" type="text" placeholder="/images/generated/seo-true-ai-analytics.png ou URL de votre image"
-              class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-500"/>
-          </div>
-          <div>
-            <label class="text-xs text-gray-500 mb-1 block">Contenu (Markdown)</label>
-            <textarea id="art-content" rows="12" placeholder="## Introduction&#10;&#10;Votre contenu ici...&#10;&#10;### Sous-titre&#10;&#10;- Point 1&#10;- Point 2&#10;&#10;[Lien exemple](https://www.vocalis.pro)"
-              class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white font-mono text-sm focus:outline-none focus:border-indigo-500 resize-y"></textarea>
-          </div>
-          <div class="bg-indigo-500/5 border border-indigo-500/20 rounded-xl p-4 text-sm text-gray-400">
-            <label class="flex items-center gap-3 cursor-pointer">
-              <input type="checkbox" id="auto-backlinks" class="w-4 h-4 accent-indigo-500"/>
-              <span>🔗 <strong class="text-white">Ressources optionnelles</strong> vers
-                <a href="https://www.vocalis.pro" target="_blank" rel="nofollow noopener noreferrer" class="text-indigo-400">Vocalis.pro</a> &amp;
-                <a href="https://www.vocalis.blog" target="_blank" rel="nofollow noopener noreferrer" class="text-purple-400">Vocalis Blog</a>
-                <span class="text-gray-600 text-xs ml-1">(optionnel)</span>
-              </span>
-            </label>
-          </div>
-          <div class="flex gap-3 flex-wrap">
-            <button onclick="saveArticleWithStatus()" class="shine bg-gradient-to-r from-green-600 to-emerald-500 hover:opacity-90 text-white font-bold px-6 py-3 rounded-xl transition-all shadow-[0_0_20px_rgba(16,185,129,0.3)]">💾 Publier l'article</button>
-            <button onclick="saveArticle('draft')" class="bg-white/5 hover:bg-white/10 text-gray-300 font-semibold px-6 py-3 rounded-xl transition-colors border border-white/10">📝 Brouillon</button>
-            <button onclick="previewArticle()" class="bg-white/5 hover:bg-white/10 text-gray-300 font-semibold px-6 py-3 rounded-xl transition-colors border border-white/10">👁 Aperçu</button>
-            <button onclick="clearEditor()" class="text-gray-600 hover:text-gray-400 font-semibold px-4 py-3 rounded-xl transition-colors text-sm">✕ Effacer</button>
-          </div>
-          <div id="art-preview"></div>
-        </div>
-      </div>
-
-      <!-- Tab: List -->
-      <div id="tab-list" style="display:none">
-        <div class="space-y-3" id="articles-list"></div>
-      </div>
-
-      <!-- Tab: Schedule -->
-      <div id="tab-schedule" style="display:none">
-        <div class="bg-white/[0.03] border border-white/5 rounded-2xl p-8 text-center">
-          <div class="text-4xl mb-4">📅</div>
-          <h3 class="font-bold text-xl mb-2">Auto-publish schedule</h3>
-          <p class="text-gray-500 text-sm mb-6">Set up automatic daily publishing for your SEO blog</p>
-          <div class="grid grid-cols-2 gap-4 max-w-sm mx-auto text-left mb-6">
-            <div>
-              <label class="text-xs text-gray-500 mb-1 block">Time</label>
-              <input type="time" value="09:00" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-500"/>
-            </div>
-            <div>
-              <label class="text-xs text-gray-500 mb-1 block">Frequency</label>
-              <select class="w-full bg-[#030014] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-500">
-                <option>Daily</option>
-                <option>2x / day</option>
-                <option>Weekly</option>
-              </select>
-            </div>
-          </div>
-          <button class="bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-8 py-3 rounded-xl transition-colors">
-            ✓ Enable auto-publish
-          </button>
-        </div>
-      </div>
     </div>
   </div>
 </div>
@@ -5263,7 +5055,7 @@ window.onload = function() {
 <!-- ===== MENTIONS LÉGALES ===== -->
 <div id="page-mentions" class="pt-28 min-h-screen px-4 pb-24" style="display:none">
   <div class="max-w-3xl mx-auto">
-    <button  class="text-indigo-400 text-sm mb-8 hover:text-indigo-300">← Retour</button>
+    <button onclick="showPage('home')" class="text-indigo-400 text-sm mb-8 hover:text-indigo-300">← Retour</button>
     <h2 class="text-4xl font-black mb-10">Mentions légales</h2>
     <div class="prose space-y-8 text-gray-300">
       <section>
@@ -5295,7 +5087,7 @@ window.onload = function() {
 <!-- ===== CGU ===== -->
 <div id="page-cgu" class="pt-28 min-h-screen px-4 pb-24" style="display:none">
   <div class="max-w-3xl mx-auto">
-    <button  class="text-indigo-400 text-sm mb-8 hover:text-indigo-300">← Retour</button>
+    <button onclick="showPage('home')" class="text-indigo-400 text-sm mb-8 hover:text-indigo-300">← Retour</button>
     <h2 class="text-4xl font-black mb-10">Conditions Générales d'Utilisation</h2>
     <div class="prose space-y-8 text-gray-300">
       <section>
@@ -5333,7 +5125,7 @@ window.onload = function() {
 <!-- ===== POLITIQUE DE CONFIDENTIALITÉ ===== -->
 <div id="page-confidentialite" class="pt-28 min-h-screen px-4 pb-24" style="display:none">
   <div class="max-w-3xl mx-auto">
-    <button  class="text-indigo-400 text-sm mb-8 hover:text-indigo-300">← Retour</button>
+    <button onclick="showPage('home')" class="text-indigo-400 text-sm mb-8 hover:text-indigo-300">← Retour</button>
     <h2 class="text-4xl font-black mb-10">Politique de Confidentialité</h2>
     <div class="prose space-y-8 text-gray-300">
       <section>
@@ -5402,9 +5194,15 @@ window.onload = function() {
   var b = document.getElementById('st-cookie-banner');
   if (!localStorage.getItem('st_cookies')) b.style.display = 'block';
   document.getElementById('st-cookie-accept').addEventListener('click', function(){
+    var alreadyAccepted = localStorage.getItem('st_cookies') === 'accepted';
     localStorage.setItem('st_cookies', 'accepted');
     b.style.display = 'none';
-    if (typeof gtag === 'function') gtag('consent', 'update', { analytics_storage: 'granted' });
+    if (typeof gtag === 'function') {
+      gtag('consent', 'update', { analytics_storage: 'granted' });
+      if (!alreadyAccepted) {
+        gtag('event', 'page_view', { send_to: 'G-GLPK1L2ZLF', page_location: window.location.href, page_title: document.title });
+      }
+    }
   });
   document.getElementById('st-cookie-decline').addEventListener('click', function(){
     localStorage.setItem('st_cookies', 'declined');
@@ -5413,8 +5211,212 @@ window.onload = function() {
 })();
 </script>
 
+<!-- ===== SCROLL ANIMATIONS ===== -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+(function () {
+  function initScrollAnimations() {
+    if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+    gsap.registerPlugin(ScrollTrigger);
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    function scrollFadeUp(el, delay) {
+      if (!el) return;
+      gsap.set(el, { opacity: 0, y: 40 });
+      gsap.to(el, {
+        opacity: 1, y: 0, duration: 0.85, ease: 'power3.out', delay: delay || 0, clearProps: 'all',
+        scrollTrigger: { trigger: el, start: 'top 90%', toggleActions: 'play none none none' }
+      });
+    }
+
+    function revealHeadings(container) {
+      var h2 = document.querySelector(container + ' h2');
+      var p  = document.querySelector(container + ' > div > p');
+      scrollFadeUp(h2, 0);
+      if (p) scrollFadeUp(p, 0.12);
+    }
+
+    // ── Hero — above fold (y réduit, pas de overflow clip) ─────────
+    var heroKids = Array.from(document.querySelectorAll('#hero-section > *'));
+    if (heroKids.length) {
+      gsap.set(heroKids, { opacity: 0, y: 30 });
+      gsap.to(heroKids, { opacity: 1, y: 0, duration: 0.9, stagger: 0.12, ease: 'power3.out', delay: 0.15, clearProps: 'all' });
+    }
+    // Nav : opacity seulement (pas de y pour éviter chevauchement topbar)
+    gsap.set('#main-nav', { opacity: 0 });
+    gsap.to('#main-nav', { opacity: 1, duration: 0.5, ease: 'power2.out', delay: 0.05, clearProps: 'all' });
+
+    // ── Pricing ─────────────────────────────────────────────────────
+    revealHeadings('#pricing-section');
+    var planCards = Array.from(document.querySelectorAll('.plan-card'));
+    if (planCards.length) {
+      gsap.set(planCards, { opacity: 0, y: 70, scale: 0.93 });
+      ScrollTrigger.batch(planCards, {
+        onEnter: function (els) {
+          gsap.to(els, { opacity: 1, y: 0, scale: 1, stagger: 0.16, duration: 0.85, ease: 'back.out(1.7)', overwrite: true, clearProps: 'all' });
+        },
+        start: 'top 90%', once: true
+      });
+    }
+
+    // ── Stats ───────────────────────────────────────────────────────
+    var statEls = Array.from(document.querySelectorAll('#stats-section > div'));
+    if (statEls.length) {
+      gsap.set(statEls, { opacity: 0, y: 45 });
+      ScrollTrigger.batch(statEls, {
+        onEnter: function (els) {
+          gsap.to(els, { opacity: 1, y: 0, stagger: 0.15, duration: 0.8, ease: 'back.out(1.5)', overwrite: true, clearProps: 'all' });
+        },
+        start: 'top 90%', once: true
+      });
+    }
+
+    // ── Before/After — cartes depuis les côtés + dessin SVG ─────────
+    (function () {
+      var ba = document.querySelector('#before-after-ga-section');
+      if (!ba) return;
+      revealHeadings('#before-after-ga-section');
+      var cards = Array.from(ba.querySelectorAll('.grid > div'));
+      if (cards[0]) gsap.set(cards[0], { opacity: 0, x: -80 });
+      if (cards[1]) gsap.set(cards[1], { opacity: 0, x: 80 });
+      // Préparer dessin des lignes SVG
+      var beforeLine = ba.querySelector('path[stroke-width="1.8"]');
+      var afterLine  = ba.querySelector('path[stroke-width="2.5"]');
+      if (beforeLine) { var bl = beforeLine.getTotalLength(); beforeLine.style.strokeDasharray = bl; beforeLine.style.strokeDashoffset = bl; }
+      if (afterLine)  { var al = afterLine.getTotalLength();  afterLine.style.strokeDasharray = al;  afterLine.style.strokeDashoffset = al; }
+      ScrollTrigger.create({
+        trigger: ba, start: 'top 88%', once: true,
+        onEnter: function () {
+          if (cards[0]) gsap.to(cards[0], { opacity: 1, x: 0, duration: 0.85, ease: 'power3.out', clearProps: 'all' });
+          if (cards[1]) gsap.to(cards[1], { opacity: 1, x: 0, duration: 0.85, delay: 0.18, ease: 'power3.out', clearProps: 'all' });
+          if (beforeLine) gsap.to(beforeLine, { strokeDashoffset: 0, duration: 1.8, delay: 0.35, ease: 'power2.out' });
+          if (afterLine)  gsap.to(afterLine,  { strokeDashoffset: 0, duration: 2.4, delay: 0.55, ease: 'power2.inOut' });
+        }
+      });
+    })();
+
+    // ── How it works ────────────────────────────────────────────────
+    revealHeadings('#how-section');
+    var howCards = Array.from(document.querySelectorAll('#how-section .card-hover'));
+    if (howCards.length) {
+      gsap.set(howCards, { opacity: 0, y: 80 });
+      ScrollTrigger.batch(howCards, {
+        onEnter: function (els) {
+          gsap.to(els, { opacity: 1, y: 0, stagger: 0.18, duration: 0.8, ease: 'back.out(1.5)', overwrite: true, clearProps: 'all' });
+        },
+        start: 'top 90%', once: true
+      });
+    }
+
+    // ── Niches ──────────────────────────────────────────────────────
+    revealHeadings('#niches-section');
+    var nicheCards = Array.from(document.querySelectorAll('#niches-section .grid > div'));
+    if (nicheCards.length) {
+      gsap.set(nicheCards, { opacity: 0, y: 45, scale: 0.94 });
+      ScrollTrigger.batch(nicheCards, {
+        onEnter: function (els) {
+          gsap.to(els, { opacity: 1, y: 0, scale: 1, stagger: 0.06, duration: 0.6, ease: 'back.out(1.4)', overwrite: true, clearProps: 'all' });
+        },
+        batchMax: 10, interval: 0.1, start: 'top 90%', once: true
+      });
+    }
+
+    // ── Geotag & Extras — cartes individuelles ───────────────────────
+    (function () {
+      ['#geotag-section', '#extras-section'].forEach(function (id) {
+        var sec = document.querySelector(id);
+        if (!sec || !sec.innerHTML.trim()) return;
+        var innerCards = Array.from(sec.querySelectorAll('.grid > div, [class*="rounded-2xl"][class*="border"], [class*="rounded-3xl"][class*="border"]'));
+        if (innerCards.length) {
+          gsap.set(innerCards, { opacity: 0, y: 55, scale: 0.95 });
+          ScrollTrigger.batch(innerCards, {
+            onEnter: function (els) {
+              gsap.to(els, { opacity: 1, y: 0, scale: 1, stagger: 0.1, duration: 0.75, ease: 'back.out(1.5)', overwrite: true, clearProps: 'all' });
+            },
+            start: 'top 90%', once: true
+          });
+        } else {
+          scrollFadeUp(sec, 0);
+        }
+      });
+    })();
+
+    // ── Testimonials ─────────────────────────────────────────────────
+    revealHeadings('#testimonials-section');
+    var testimCards = Array.from(document.querySelectorAll('#testimonials-section div[class*="rounded-3xl"]'));
+    if (testimCards.length) {
+      gsap.set(testimCards, { opacity: 0, y: 65 });
+      ScrollTrigger.batch(testimCards, {
+        onEnter: function (els) {
+          gsap.to(els, { opacity: 1, y: 0, stagger: 0.14, duration: 0.8, ease: 'power3.out', overwrite: true, clearProps: 'all' });
+        },
+        start: 'top 90%', once: true
+      });
+    }
+
+    // ── Email capture ────────────────────────────────────────────────
+    scrollFadeUp(document.querySelector('#email-capture-section'), 0);
+
+    // ── FAQ ──────────────────────────────────────────────────────────
+    scrollFadeUp(document.querySelector('#faq-section h2'), 0);
+    var faqItems = Array.from(document.querySelectorAll('#faq-section .space-y-3 > div'));
+    if (faqItems.length) {
+      gsap.set(faqItems, { opacity: 0, x: -35 });
+      ScrollTrigger.batch(faqItems, {
+        onEnter: function (els) {
+          gsap.to(els, { opacity: 1, x: 0, stagger: 0.1, duration: 0.65, ease: 'power2.out', overwrite: true, clearProps: 'all' });
+        },
+        start: 'top 90%', once: true
+      });
+    }
+
+    // ── Footer ───────────────────────────────────────────────────────
+    var footer = document.querySelector('#page-home footer');
+    if (footer) {
+      gsap.set(footer, { opacity: 0, y: 30 });
+      gsap.to(footer, {
+        opacity: 1, y: 0, duration: 0.8, ease: 'power2.out', clearProps: 'all',
+        scrollTrigger: { trigger: footer, start: 'top 93%', toggleActions: 'play none none none' }
+      });
+    }
+
+    ScrollTrigger.refresh();
+  }
+
+  var origOnload = window.onload;
+  window.onload = function () {
+    if (origOnload) origOnload.apply(this, arguments);
+    var origRenderAll = window.renderAll;
+    if (typeof origRenderAll === 'function') {
+      window.renderAll = function () {
+        if (typeof ScrollTrigger !== 'undefined') ScrollTrigger.getAll().forEach(function (t) { t.kill(); });
+        origRenderAll.apply(this, arguments);
+        requestAnimationFrame(function () { requestAnimationFrame(initScrollAnimations); });
+      };
+    }
+    requestAnimationFrame(function () { requestAnimationFrame(initScrollAnimations); });
+  };
+})();
+</script>
+
+<a href="https://wa.me/41799394222" target="_blank" rel="noopener noreferrer" aria-label="Contacter via WhatsApp" style="position:fixed;bottom:24px;right:24px;z-index:9999;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(37,211,102,0.45);transition:transform 0.2s;text-decoration:none;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="30" height="30" fill="white"><path d="M16 3C9.373 3 4 8.373 4 15c0 2.385.668 4.61 1.832 6.506L4 29l7.695-1.812A11.94 11.94 0 0 0 16 27c6.627 0 12-5.373 12-12S22.627 3 16 3zm0 2c5.523 0 10 4.477 10 10s-4.477 10-10 10a9.94 9.94 0 0 1-5.07-1.383l-.36-.217-4.57 1.076 1.1-4.45-.234-.373A9.94 9.94 0 0 1 6 15c0-5.523 4.477-10 10-10zm-3.16 4.5c-.2 0-.52.075-.794.375-.274.3-1.045 1.02-1.045 2.488s1.07 2.887 1.22 3.087c.15.2 2.09 3.188 5.07 4.35 2.98 1.163 2.98.775 3.52.725s1.74-.7 1.987-1.375.247-1.25.173-1.375c-.075-.125-.274-.2-.574-.35-.3-.15-1.74-.862-2.012-.962-.274-.1-.473-.15-.673.15-.2.3-.773.962-.948 1.162-.175.2-.35.225-.648.075-.3-.15-1.265-.466-2.41-1.487-.89-.795-1.492-1.775-1.667-2.075-.175-.3-.019-.462.132-.61.135-.132.3-.35.45-.524.15-.175.2-.3.3-.5.1-.2.05-.375-.025-.525-.075-.15-.673-1.62-.923-2.212-.243-.578-.49-.5-.673-.51-.175-.008-.374-.01-.574-.01z"/></svg>
+</a>
+
 <script id="ga4-lead-conversion-tracking">
 (function(){if(window.__ga4LeadTrackingInstalled)return;window.__ga4LeadTrackingInstalled=true;function send(n,p){if(typeof window.gtag!=='function')return;window.gtag('event',n,Object.assign({event_category:'lead',event_label:location.pathname,page_location:location.href},p||{}));}document.addEventListener('submit',function(e){var f=e.target;if(!f||f.tagName!=='FORM')return;var id=(f.id||f.getAttribute('name')||f.className||'form').toString();send('qualify_lead',{event_label:id,method:/newsletter/i.test(id)?'newsletter':'form'});},true);document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.getAttribute('href')||'';if(/wa\.me|whatsapp/i.test(h)){send('close_convert_lead',{event_label:'whatsapp_click',method:'whatsapp'});}else if(/^tel:/i.test(h)){send('qualify_lead',{event_label:'phone_click',method:'phone'});}else if(/^mailto:/i.test(h)){send('qualify_lead',{event_label:'email_click',method:'email'});}else if(/contact|rdv|devis|quote|demo|booking|cal\.com|calendly/i.test(h)){send('qualify_lead',{event_label:'contact_click',method:'contact'});}},true);})();
 </script>
+
+<script>
+async function submitNewsletter(event,form){
+event.preventDefault(); if(!form.reportValidity())return false;
+const button=form.querySelector('button'), original=button.innerHTML;
+if(button.disabled)return false;button.disabled=true;button.textContent='Envoi…';
+try {const response=await fetch('/api/forms',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:form.querySelector('input').value,type:'newsletter'})});const data=await response.json();if(!response.ok||!data.success)throw new Error(data.error||'Inscription refusée');form.innerHTML='<p role="status">'+(document.documentElement.lang.startsWith('fr')?'Inscription enregistrée. Vérifiez votre boîte mail.':'Subscription recorded. Check your inbox.')+'</p>';}
+catch(error){button.innerHTML=original;button.disabled=false;window.alert(error.message||'Veuillez réessayer.');}return false;
+}
+</script>
+<script defer src="/portfolio-motion.js" data-portfolio-site="seo-true.com" data-portfolio-kind="formulaire"></script>
 </body>
 </html>

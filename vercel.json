@@ -1,25 +1,24 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": false,
   "redirects": [
     {
-      "source": "/index.html",
-      "destination": "/",
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.seo-true.com"
+        }
+      ],
+      "destination": "https://seo-true.com/$1",
       "permanent": true
     },
     {
-      "source": "/blog/alternative-a-oliverlist-2026-top-5-agences-prospection-b2b",
-      "destination": "/oliverlist-alternative",
+      "source": "/blog/link-building-2025-strategie-complete-pour-obtenir-des-backlinks",
+      "destination": "/blog/netlinking-strategie-complete-pour-obtenir-des-backlinks-puissants-2026",
       "permanent": true
     },
     {
-      "source": "/blog/best-autoseo-alternatives-2026-complete-comparison",
-      "destination": "/getautoseo-alternative",
-      "permanent": true
-    },
-    {
-      "source": "/blog/getautoseo-review-2026-pricing-alternatives-and-honest-verdict",
-      "destination": "/getautoseo-alternative",
+      "source": "/blog/link-building-2026-strategie-complete-pour-obtenir-des-backlinks",
+      "destination": "/blog/netlinking-strategie-complete-pour-obtenir-des-backlinks-puissants-2026",
       "permanent": true
     },
     {
@@ -33,8 +32,28 @@
       "permanent": true
     },
     {
-      "source": "/blog/link-building-2025-strategie-complete-pour-obtenir-des-backlinks",
-      "destination": "/blog/link-building-2026-strategie-complete-pour-obtenir-des-backlinks",
+      "source": "/blog/getautoseo-review-2026-pricing-alternatives-and-honest-verdict",
+      "destination": "/blog/getautoseo-review-2026-honest-alternatives-and-limits",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-autoseo-alternatives-2026-complete-comparison",
+      "destination": "/getautoseo-alternative",
+      "permanent": true
+    },
+    {
+      "source": "/blog/autoseo-avis-2026-test-complet-et-meilleures-alternatives",
+      "destination": "/blog/autoseo-avis-2026-limites-preuves-et-alternatives",
+      "permanent": true
+    },
+    {
+      "source": "/blog/oliverlist-avis-2026-test-complet-prix-et-alternatives",
+      "destination": "/blog/oliverlist-avis-2026-test-et-alternatives",
+      "permanent": true
+    },
+    {
+      "source": "/blog/oliverlist-review-2026-pricing-pros-and-cons",
+      "destination": "/blog/oliverlist-review-2026-pros-cons-and-alternatives",
       "permanent": true
     },
     {
@@ -50,11 +69,37 @@
   ],
   "headers": [
     {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://seo-true.com/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        }
       ]
     }
   ]

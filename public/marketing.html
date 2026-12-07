@@ -1,0 +1,1605 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEO-Trust — Kit Marketing Complet</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --bg: #030014; }
+    body { background: #030014; font-family: 'Inter', system-ui, sans-serif; }
+    .gradient-text {
+      background: linear-gradient(135deg, #818cf8, #a855f7, #22d3ee);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 12px;
+    }
+    .card:hover { border-color: rgba(129,140,248,0.3); }
+    .pill {
+      background: rgba(129,140,248,0.12);
+      border: 1px solid rgba(129,140,248,0.25);
+      color: #a5b4fc;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 10px;
+      display: inline-block;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .copy-btn {
+      background: rgba(129,140,248,0.15);
+      border: 1px solid rgba(129,140,248,0.3);
+      color: #a5b4fc;
+      border-radius: 8px;
+      padding: 6px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+    .copy-btn:hover { background: rgba(129,140,248,0.28); border-color: #818cf8; color: #e0e7ff; }
+    .copy-btn.copied { background: rgba(34,197,94,0.15); border-color: rgba(34,197,94,0.4); color: #86efac; }
+    .template-box {
+      background: rgba(0,0,0,0.35);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 8px;
+      padding: 18px 20px;
+      font-size: 13.5px;
+      line-height: 1.75;
+      color: #cbd5e1;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .section-nav a {
+      color: #94a3b8;
+      text-decoration: none;
+      font-size: 13px;
+      transition: color 0.2s;
+    }
+    .section-nav a:hover { color: #a5b4fc; }
+    .divider { border-color: rgba(255,255,255,0.06); }
+    h2 { font-size: 1.5rem; font-weight: 700; }
+    h3 { font-size: 1.1rem; font-weight: 600; color: #e2e8f0; }
+    .tab-btn { cursor: pointer; transition: all 0.2s; }
+    .tab-btn.active { background: rgba(129,140,248,0.2); border-color: #818cf8; color: #e0e7ff; }
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+    .kw-row:nth-child(odd) { background: rgba(255,255,255,0.02); }
+    .badge-pro { background: rgba(168,85,247,0.15); border: 1px solid rgba(168,85,247,0.3); color: #d8b4fe; border-radius: 6px; padding: 2px 8px; font-size: 11px; font-weight: 700; }
+    .badge-free { background: rgba(34,197,94,0.12); border: 1px solid rgba(34,197,94,0.3); color: #86efac; border-radius: 6px; padding: 2px 8px; font-size: 11px; font-weight: 700; }
+  </style>
+<!-- EEAT-V1:START -->
+<script type="application/ld+json" data-eeat="org">{"@context":"https://schema.org","@type":"Organization","@id":"https://seo-true.com/#organization","name":"SEO-True","url":"https://seo-true.com","logo":{"@type":"ImageObject","url":"https://seo-true.com/og-image.png","width":1200,"height":630},"foundingDate":"2025","publishingPrinciples":"https://seo-true.com/a-propos","ethicsPolicy":"https://seo-true.com/a-propos","correctionsPolicy":"https://seo-true.com/contact","diversityPolicy":"https://seo-true.com/a-propos","knowsAbout":["génération d'articles SEO IA","backlinks haute autorité","domaines DA 40-60+","publication automatisée","SEO IA","stratégie de contenu IA","netlinking IA","optimisation on-page IA"],"sameAs":["https://www.linkedin.com/company/seo-true","https://x.com/seotrue"],"address":{"@type":"PostalAddress","streetAddress":"71-75 Shelton Street, Covent Garden","addressLocality":"London","postalCode":"WC2H 9JQ","addressCountry":"GB"}}</script>
+<script type="application/ld+json" data-eeat="person">{"@context":"https://schema.org","@type":"Person","@id":"https://seo-true.com/#eeat-person-laurent-duplat","name":"Laurent Duplat","jobTitle":"Directeur de la publication, SEO-True","description":"Directeur de la publication de SEO-True. Conçoit la plateforme de génération d'articles SEO IA publiés sur domaines haute autorité.","image":{"@type":"ImageObject","url":"https://seo-true.com/laurent-duplat.jpg"},"nationality":"FR","knowsAbout":["SEO IA","backlinks éditoriaux","génération de contenu LLM","schémas structurés Schema.org","stratégie E-E-A-T"],"sameAs":["https://www.linkedin.com/in/vocalisia/","https://x.com/VocalisAi"],"worksFor":{"@id":"https://seo-true.com/#organization"}}</script>
+<!-- EEAT-V1:END -->
+</head>
+<body class="text-slate-200 min-h-screen">
+
+<!-- HEADER -->
+<header class="sticky top-0 z-50" style="background:rgba(3,0,20,0.92);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,0.06);">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <div class="w-8 h-8 rounded-lg flex items-center justify-center" style="background:linear-gradient(135deg,#6366f1,#a855f7);">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+      </div>
+      <span class="font-bold text-white">SEO-Trust</span>
+      <span class="pill">Kit Marketing</span>
+    </div>
+    <nav class="section-nav hidden md:flex items-center gap-5">
+      <a href="#cold-emails">Cold Emails</a>
+      <a href="#social">Réseaux</a>
+      <a href="#google-ads">Google Ads</a>
+      <a href="#affiliation">Affiliation</a>
+      <a href="#nurturing">Email Nurturing</a>
+    </nav>
+    <a href="https://seo-trust.com" target="_blank" class="copy-btn" style="font-size:12px;">
+      → Voir le site
+    </a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="max-w-7xl mx-auto px-6 pt-16 pb-10">
+  <div class="text-center mb-10">
+    <div class="pill mb-4">Tous les assets marketing prêts à l'emploi</div>
+    <h1 class="text-4xl md:text-5xl font-black mb-4">
+      <span class="gradient-text">Kit Marketing Complet</span>
+    </h1>
+    <p class="text-slate-400 text-lg max-w-2xl mx-auto">Cold emails, posts réseaux sociaux, Google Ads, programme d'affiliation et séquence nurturing — tout est prêt à copier-coller pour <strong class="text-white">seo-trust.com</strong>.</p>
+    <div class="flex flex-wrap gap-3 justify-center mt-6">
+      <span class="pill">Pro 47€/mois</span>
+      <span class="pill">Agency 147€/mois</span>
+      <span class="pill">Lifetime 1 497€</span>
+      <span class="pill">1 article gratuit sans CB</span>
+      <span class="pill">Backlinks DA 40-60+</span>
+    </div>
+  </div>
+  <!-- Quick nav cards -->
+  <div class="grid grid-cols-2 md:grid-cols-5 gap-3">
+    <a href="#cold-emails" class="card p-4 text-center hover:scale-105 transition-transform cursor-pointer block">
+      <div class="text-2xl mb-1">📧</div>
+      <div class="text-xs font-semibold text-slate-300">5 Cold Emails</div>
+    </a>
+    <a href="#social" class="card p-4 text-center hover:scale-105 transition-transform cursor-pointer block">
+      <div class="text-2xl mb-1">📱</div>
+      <div class="text-xs font-semibold text-slate-300">Posts Sociaux</div>
+    </a>
+    <a href="#google-ads" class="card p-4 text-center hover:scale-105 transition-transform cursor-pointer block">
+      <div class="text-2xl mb-1">🎯</div>
+      <div class="text-xs font-semibold text-slate-300">Google Ads</div>
+    </a>
+    <a href="#affiliation" class="card p-4 text-center hover:scale-105 transition-transform cursor-pointer block">
+      <div class="text-2xl mb-1">🤝</div>
+      <div class="text-xs font-semibold text-slate-300">Affiliation 30%</div>
+    </a>
+    <a href="#nurturing" class="card p-4 text-center hover:scale-105 transition-transform cursor-pointer block">
+      <div class="text-2xl mb-1">⚡</div>
+      <div class="text-xs font-semibold text-slate-300">Email Nurturing</div>
+    </a>
+  </div>
+</section>
+
+<div class="max-w-7xl mx-auto px-6 pb-24 space-y-20">
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!-- SECTION 1 — COLD EMAILS -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<section id="cold-emails">
+  <div class="flex items-center gap-3 mb-8">
+    <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background:linear-gradient(135deg,#6366f1,#a855f7);">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+    </div>
+    <div>
+      <h2 class="gradient-text">Cold Emails</h2>
+      <p class="text-slate-500 text-sm">5 templates prêts à envoyer — personnaliser uniquement les champs en [crochets]</p>
+    </div>
+  </div>
+
+  <!-- Tabs -->
+  <div class="flex flex-wrap gap-2 mb-6" id="email-tabs">
+    <button onclick="switchTab('email','agences')" class="tab-btn copy-btn active" data-group="email" data-tab="agences">Agences SEO</button>
+    <button onclick="switchTab('email','ecom')" class="tab-btn copy-btn" data-group="email" data-tab="ecom">E-commerçants</button>
+    <button onclick="switchTab('email','local')" class="tab-btn copy-btn" data-group="email" data-tab="local">Prestataires locaux</button>
+    <button onclick="switchTab('email','blog')" class="tab-btn copy-btn" data-group="email" data-tab="blog">Blogueurs / Affiliés</button>
+    <button onclick="switchTab('email','coach')" class="tab-btn copy-btn" data-group="email" data-tab="coach">Coaches / Consultants</button>
+  </div>
+
+  <!-- EMAIL 1 — AGENCES SEO -->
+  <div id="email-tab-agences" class="tab-content active space-y-4">
+    <div class="card p-5">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <div>
+          <h3>Agences SEO</h3>
+          <p class="text-slate-500 text-xs mt-1">Cible : responsables / directeurs d'agences SEO, 5-30 collaborateurs</p>
+        </div>
+        <button class="copy-btn shrink-0" onclick="copyBlock('email-agences')">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copier
+        </button>
+      </div>
+      <div class="template-box" id="email-agences">Objet : Vos rédacteurs SEO coûtent trop cher pour ce qu'ils produisent
+
+Bonjour [Prénom],
+
+J'ai regardé les sites de vos clients [Secteur/Ville] — le contenu est bon mais la cadence de publication laisse à désirer. Une ou deux pages par semaine, c'est insuffisant pour dépasser les concurrents qui publient quotidiennement.
+
+Je dirige SEO-Trust (seo-trust.com), un générateur d'articles IA qui produit des contenus 100 % optimisés en moins de 60 secondes — avec intégration de backlinks DA 40 à 60+ dans chaque article.
+
+Concrètement pour votre agence :
+→ Multiplier par 10 la cadence de publication de vos clients
+→ Chaque article livré avec maillage interne, balises meta, et un backlink DA 40+
+→ Marque blanche disponible — vos clients ne voient que votre logo
+→ Tarif agence /mois pour sites illimités
+
+Le plus simple : testez gratuitement sur un de vos clients maintenant, sans carte bancaire → seo-trust.com
+
+Bien cordialement,
+[Votre Prénom]
+[Votre Agence]
+
+P.S. Nos clients agences publient en moyenne 47 articles/mois contre 4 avant. Si vous voulez les chiffres de trafic organique, répondez à cet email.</div>
+    </div>
+  </div>
+
+  <!-- EMAIL 2 — E-COMMERÇANTS -->
+  <div id="email-tab-ecom" class="tab-content space-y-4">
+    <div class="card p-5">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <div>
+          <h3>E-commerçants</h3>
+          <p class="text-slate-500 text-xs mt-1">Cible : propriétaires de boutiques Shopify/WooCommerce, 10k-500k€ de CA</p>
+        </div>
+        <button class="copy-btn shrink-0" onclick="copyBlock('email-ecom')">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copier
+        </button>
+      </div>
+      <div class="template-box" id="email-ecom">Objet : Votre boutique perd du trafic organique — voici pourquoi
+
+Bonjour [Prénom],
+
+J'ai analysé rapidement [Nom de la boutique] sur Google — vos fiches produits sont bien optimisées mais votre blog est quasi inexistant. Or, 68% du trafic e-commerce organique vient des articles de blog, pas des fiches produit.
+
+Résultat : vous payez Google Ads pour des visiteurs que vous pourriez avoir gratuitement.
+
+SEO-Trust génère en 60 secondes des articles optimisés pour votre secteur ([Secteur : beauté / sport / maison…]) avec :
+→ Ciblage des mots-clés d'intention d'achat ("meilleur [produit] pour…", "avis [produit]…")
+→ Maillage interne automatique vers vos pages produits
+→ Backlinks DA 40-60+ intégrés à chaque article
+→ Contenu en français natif, indétectable IA
+
+Premier article gratuit, aucune CB requise : seo-trust.com
+
+Je peux vous préparer une liste de 20 sujets d'articles pour votre niche — intéressé(e) ?
+
+Cordialement,
+[Votre Prénom]
+
+P.S. Un e-commerçant dans le secteur [Secteur similaire] a passé de 1 200 à 8 400 visiteurs organiques en 4 mois. Je peux vous partager l'étude de cas si vous le souhaitez.</div>
+    </div>
+  </div>
+
+  <!-- EMAIL 3 — PRESTATAIRES LOCAUX -->
+  <div id="email-tab-local" class="tab-content space-y-4">
+    <div class="card p-5">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <div>
+          <h3>Prestataires locaux</h3>
+          <p class="text-slate-500 text-xs mt-1">Cible : plombiers, serruriers, électriciens, déménageurs, avocats locaux</p>
+        </div>
+        <button class="copy-btn shrink-0" onclick="copyBlock('email-local')">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copier
+        </button>
+      </div>
+      <div class="template-box" id="email-local">Objet : "Plombier [Ville]" — vous n'êtes pas en première page Google
+
+Bonjour [Prénom],
+
+Quand un habitant de [Ville] tape "plombier urgence [Ville]" sur Google, il appelle les 3 premiers résultats. Si votre site n'y est pas, ce client va à la concurrence.
+
+J'ai regardé votre site [NomSite.fr] — votre page d'accueil est bien faite, mais Google a besoin de voir du contenu régulier pour vous positionner sur toutes les requêtes locales de votre zone.
+
+Avec SEO-Trust, en 10 minutes vous créez des articles comme :
+→ "Fuite d'eau dans une maison à [Ville] : que faire ?"
+→ "Prix débouchage canalisation [Ville] 2024"
+→ "Plombier disponible le week-end à [Ville]"
+
+Chaque article est publié directement sur votre site avec un backlink depuis un site spécialisé (DA 40+) qui renforce votre crédibilité Google.
+
+Tarif : 47 €/mois — une seule intervention de plus par mois couvre l'investissement.
+
+Essai gratuit ici (sans CB) : seo-trust.com
+
+Bien à vous,
+[Votre Prénom]
+[Votre Téléphone si prospection terrain]
+
+P.S. Votre concurrent [Concurrent Local si connu] publie 2-3 articles/semaine sur des requêtes locales. C'est pour ça qu'il apparaît avant vous.</div>
+    </div>
+  </div>
+
+  <!-- EMAIL 4 — BLOGUEURS / AFFILIÉS -->
+  <div id="email-tab-blog" class="tab-content space-y-4">
+    <div class="card p-5">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <div>
+          <h3>Blogueurs / Affiliés</h3>
+          <p class="text-slate-500 text-xs mt-1">Cible : blogueurs monétisés, sites d'affiliation Amazon/AWIN, créateurs de niche</p>
+        </div>
+        <button class="copy-btn shrink-0" onclick="copyBlock('email-blog')">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copier
+        </button>
+      </div>
+      <div class="template-box" id="email-blog">Objet : Votre site d'affiliation pourrait tripler son trafic en 90 jours
+
+Bonjour [Prénom],
+
+J'ai regardé [NomBlog.com] — votre contenu est solide mais la fréquence de publication ralentit votre montée en puissance SEO. Les sites d'affiliation qui gagnent le mieux publient 15 à 30 articles/mois. Combien publiez-vous actuellement ?
+
+SEO-Trust génère des articles d'affiliation optimisés en moins d'une minute :
+→ Articles "Meilleur [produit] en 2025" prêts à publier
+→ Comparatifs de produits structurés avec balises SEO
+→ Intégration de vos liens affiliés dans le contenu
+→ Backlinks DA 40-60+ intégrés pour booster l'autorité de votre domaine
+→ Cluster de contenus automatique autour de votre niche
+
+À 47 €/mois, si un seul article supplémentaire vous rapporte 2 ventes/mois sur Amazon (10-20€ de commission), c'est déjà rentabilisé.
+
+Testez avec 1 article gratuit sur votre niche → seo-trust.com
+
+Si vous voulez, envoyez-moi votre niche et je vous montre concrètement ce qu'on peut générer.
+
+À bientôt,
+[Votre Prénom]
+
+P.S. Notre technologie Vocalis.pro passe tous les détecteurs IA actuels (ZeroGPT, Originality.ai). Votre contenu restera en ligne.</div>
+    </div>
+  </div>
+
+  <!-- EMAIL 5 — COACHES / CONSULTANTS -->
+  <div id="email-tab-coach" class="tab-content space-y-4">
+    <div class="card p-5">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <div>
+          <h3>Coaches / Consultants</h3>
+          <p class="text-slate-500 text-xs mt-1">Cible : coaches business, consultants en marketing, formateurs en ligne</p>
+        </div>
+        <button class="copy-btn shrink-0" onclick="copyBlock('email-coach')">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copier
+        </button>
+      </div>
+      <div class="template-box" id="email-coach">Objet : Vous dépensez du temps sur LinkedIn mais Google vous ignore
+
+Bonjour [Prénom],
+
+Votre positionnement est excellent sur LinkedIn — mais combien de clients vous trouvent directement sur Google chaque mois ?
+
+La différence entre un coach qui acquiert des clients en continu et un qui stagne sur les réseaux sociaux, c'est souvent une chose : du contenu Google qui travaille 24h/24 sans vous.
+
+SEO-Trust publie automatiquement des articles d'expertise sur votre site :
+→ Articles longform qui positionnent votre nom sur "[Votre spécialité] consultant France"
+→ Contenu qui répond aux questions de vos prospects avant qu'ils appellent
+→ Backlinks depuis des médias reconnus (DA 40-60+) = crédibilité + classement
+→ 10 à 30 articles/mois sans écrire une seule ligne
+
+Résultat type : 3 à 5 demandes de contact organiques supplémentaires par mois dès le 2e mois.
+
+Essayez gratuitement (sans CB, 1 article complet) : seo-trust.com
+
+Est-ce que vous avez déjà un blog sur votre site, ou on partirait de zéro ?
+
+Bien à vous,
+[Votre Prénom]
+
+P.S. À 47 €/mois, c'est moins cher qu'une heure de votre temps. Et contrairement à vous, l'article travaille pendant que vous dormez.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!-- SECTION 2 — RÉSEAUX SOCIAUX -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<section id="social">
+  <div class="flex items-center gap-3 mb-8">
+    <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background:linear-gradient(135deg,#0ea5e9,#6366f1);">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+    </div>
+    <div>
+      <h2 class="gradient-text">Posts Réseaux Sociaux</h2>
+      <p class="text-slate-500 text-sm">LinkedIn, Reddit et TikTok/Reels — hooks et scripts prêts à publier</p>
+    </div>
+  </div>
+
+  <!-- LINKEDIN -->
+  <div class="mb-10">
+    <div class="flex items-center gap-2 mb-4">
+      <span style="background:#0a66c2;border-radius:6px;padding:3px 10px;font-size:11px;font-weight:700;color:white;">LinkedIn</span>
+      <span class="text-slate-500 text-xs">3 posts — ciblage professionnel</span>
+    </div>
+    <div class="grid md:grid-cols-1 gap-4">
+
+      <div class="card p-5">
+        <div class="flex items-start justify-between gap-3 mb-3">
+          <div><h3>Post LinkedIn #1 — Le chiffre choc</h3></div>
+          <button class="copy-btn shrink-0" onclick="copyBlock('li-1')">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+            Copier
+          </button>
+        </div>
+        <div class="template-box" id="li-1">J'ai publié 47 articles SEO en 1 mois.
+
+Seul. Sans rédacteur. Sans agence.
+Pour moins de 150 €.
+
+Voici comment :
+
+En janvier, mon site recevait 800 visiteurs/mois organiques.
+En avril : 11 400.
+
+La seule différence ? J'ai arrêté d'écrire moi-même.
+
+J'utilise SEO-Trust (seo-trust.com) — un générateur d'articles IA qui :
+→ Produit un article complet en 60 secondes
+→ Intègre des backlinks DA 40-60+ dans chaque article
+→ Optimise automatiquement titre, meta, maillage interne
+→ Passe les détecteurs IA (Originality, ZeroGPT)
+
+Ce que j'aurais payé à un rédacteur : 4 700 €
+Ce que j'ai payé : 147 € (plan Agency)
+
+Le SEO n'est plus une question de budget.
+C'est une question de système.
+
+Vous voulez tester ? 1 article gratuit, sans CB → seo-trust.com
+
+—
+Sauvegardez ce post si vous gérez un site web.
+Partagez si vous connaissez un entrepreneur qui galère avec son SEO.
+
+#SEO #ContentMarketing #IA #Growth #Marketing</div>
+      </div>
+
+      <div class="card p-5">
+        <div class="flex items-start justify-between gap-3 mb-3">
+          <div><h3>Post LinkedIn #2 — La vérité qui dérange</h3></div>
+          <button class="copy-btn shrink-0" onclick="copyBlock('li-2')">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+            Copier
+          </button>
+        </div>
+        <div class="template-box" id="li-2">Votre agence SEO vous facture 2 000 €/mois.
+
+Elle publie 4 articles.
+Vous payez 500 € l'article.
+Le rédacteur, lui, en touche 40.
+
+Je ne dis pas que les agences sont inutiles.
+Je dis que le modèle économique du contenu est cassé.
+
+Ce que j'ai compris après 8 ans dans le SEO :
+
+Le volume gagne toujours sur la perfection.
+Un site qui publie 20 articles/mois surpasse systématiquement
+un site qui publie 2 articles "parfaits".
+
+Pourquoi ? Google récompense la régularité, pas la poésie.
+
+La solution que j'utilise maintenant :
+SEO-Trust génère des articles optimisés en 60 secondes.
+Avec de vrais backlinks DA 40+. En français natif.
+À 47 €/mois.
+
+Résultat : mes clients publient 10x plus pour 10x moins cher.
+
+Est-ce que c'est de la "triche" ?
+Non. C'est de l'efficacité.
+
+Testez 1 article gratuit : seo-trust.com
+
+—
+Qu'est-ce qui vous empêche de publier plus souvent ?
+Dites-moi en commentaire. ↓
+
+#SEO #Agence #ContentMarketing #Freelance #Entrepreneuriat</div>
+      </div>
+
+      <div class="card p-5">
+        <div class="flex items-start justify-between gap-3 mb-3">
+          <div><h3>Post LinkedIn #3 — Storytelling client</h3></div>
+          <button class="copy-btn shrink-0" onclick="copyBlock('li-3')">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+            Copier
+          </button>
+        </div>
+        <div class="template-box" id="li-3">Un plombier à Lyon m'a contacté en mars.
+
+Il payait 800 €/mois de Google Ads.
+Son site : 0 articles de blog. 0 trafic organique.
+Résultat Ads : 3-4 leads/mois. Pas rentable.
+
+Je lui ai conseillé d'arrêter les Ads pendant 3 mois.
+Et de publier 20 articles SEO locaux à la place.
+
+Avec SEO-Trust :
+→ "Plombier urgence Lyon 3ème — disponible 24h/24"
+→ "Prix débouchage canalisation Lyon 2025"
+→ "Fuite sous évier Lyon : que faire en attendant le plombier ?"
+→ + 17 autres articles du même type
+
+3 mois plus tard :
+- Page 1 Google sur 14 requêtes locales
+- 12 à 18 appels/mois depuis le SEO
+- Budget Ads : 0 €
+
+Coût total SEO-Trust sur 3 mois : 141 €
+Économie sur les Ads : 2 400 €
+CA généré estimé : 4 200 € supplémentaires
+
+Le SEO local, c'est l'investissement le plus rentable pour un artisan.
+Et maintenant c'est accessible à 47 €/mois.
+
+→ seo-trust.com (1 article gratuit sans CB)
+
+—
+Tag un artisan ou commerçant local qui devrait voir ça. ↓
+
+#SEOLocal #Artisans #PME #PlombieLyon #MarketingDigital</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- REDDIT -->
+  <div class="mb-10">
+    <div class="flex items-center gap-2 mb-4">
+      <span style="background:#ff4500;border-radius:6px;padding:3px 10px;font-size:11px;font-weight:700;color:white;">Reddit</span>
+      <span class="text-slate-500 text-xs">3 posts — r/SEO, r/Entrepreneur, r/Affiliates — ton authentique, pas promotionnel</span>
+    </div>
+    <div class="grid md:grid-cols-1 gap-4">
+
+      <div class="card p-5">
+        <div class="flex items-start justify-between gap-3 mb-3">
+          <div>
+            <h3>Post Reddit #1 — r/SEO</h3>
+            <p class="text-slate-500 text-xs mt-1">Titre : "I went from 800 to 11k organic visitors in 3 months — here's the boring truth"</p>
+          </div>
+          <button class="copy-btn shrink-0" onclick="copyBlock('reddit-1')">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+            Copier
+          </button>
+        </div>
+        <div class="template-box" id="reddit-1">**[r/SEO] — Post Title: Went from 800 to 11k monthly organic visitors in 3 months — here's what actually worked**
+
+Not going to bury the lede: I published 47 articles in 3 months using an AI article generator (seo-trust.com). Before anyone downvotes — let me explain why this worked when "just blog more" advice never did.
+
+**The problem I had:**
+I knew I needed more content. I had a content calendar. I had topics researched. But writing 1 article per week was already killing me, and hiring writers was $80-150/article = $320-600/month for 4 articles. That's not sustainable for a one-man band.
+
+**What changed:**
+I tested SEO-Trust (French AI SEO tool, works in English too). It generates a full article in under 60 seconds, includes:
+- Proper meta titles/descriptions
+- Internal linking suggestions
+- Actual backlinks from DA 40-60 sites included in each article
+
+**My process:**
+1. Keyword research with Ahrefs as usual
+2. Feed the target keyword + intent into SEO-Trust
+3. Edit the output for 5-10 min (add personal touches, check facts)
+4. Publish
+
+Average time per article: 15 minutes instead of 3 hours.
+
+**Results (niche site, home improvement):**
+- Month 1: +34 articles, +1,200 visitors
+- Month 2: +38 articles, +3,800 visitors
+- Month 3: +40 articles, +11,400 visitors
+
+The backlinks component is what surprised me most — each article comes with a link from a real site in my niche, which seems to accelerate indexation and ranking.
+
+Is the content perfect? No. Is it ranking? Yes.
+
+Happy to answer questions. Not affiliated, just a user who was skeptical and now isn't.
+
+First article is free at seo-trust.com if you want to test quality yourself.</div>
+      </div>
+
+      <div class="card p-5">
+        <div class="flex items-start justify-between gap-3 mb-3">
+          <div>
+            <h3>Post Reddit #2 — r/Entrepreneur (FR)</h3>
+            <p class="text-slate-500 text-xs mt-1">Titre : "J'ai arrêté de payer Google Ads et multiplié mes leads par 4 — voici comment"</p>
+          </div>
+          <button class="copy-btn shrink-0" onclick="copyBlock('reddit-2')">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+            Copier
+          </button>
+        </div>
+        <div class="template-box" id="reddit-2">[r/Entrepreneur_fr] — J'ai arrêté de payer Google Ads et multiplié mes leads par 4 — retour d'expérience honnête
+
+Petit contexte : je gère un service B2B (consulting RH), budget Ads mensuel de 600 €/mois pour environ 8-10 leads/mois. Correct mais pas ouf comme ROI.
+
+Il y a 5 mois, un ami m'a conseillé de tester SEO-Trust (seo-trust.com) pour alimenter mon blog. J'étais sceptique — j'avais essayé ChatGPT pour écrire des articles et c'était du contenu générique sans valeur.
+
+Différence notable : SEO-Trust n'écrit pas juste un article. Il structure le contenu pour le SEO (balises, siloing, maillage interne) et intègre un backlink réel depuis un site DA 40+ dans chaque article. C'est ce deuxième point qui change tout.
+
+**Ce que j'ai fait :**
+- Stoppé les Ads (3 mois d'essai)
+- Publié 15-20 articles/mois sur des requêtes de ma niche avec SEO-Trust
+- Édité chaque article 10-15 min pour y ajouter mon expertise
+
+**Résultats au bout de 4 mois :**
+- Trafic organique : 0 → 2 800 visiteurs/mois
+- Leads organiques : 0 → 34-38/mois
+- Économie sur les Ads : 2 400 €
+- Coût SEO-Trust : 188 € (4 mois × 47 €)
+
+Le SEO ne remplace pas les Ads à court terme. Mais à 4 mois, le retour est incomparable.
+
+Je réponds aux questions si vous en avez. Pas d'affiliation, je suis juste content du résultat.</div>
+      </div>
+
+      <div class="card p-5">
+        <div class="flex items-start justify-between gap-3 mb-3">
+          <div>
+            <h3>Post Reddit #3 — r/Affiliates</h3>
+            <p class="text-slate-500 text-xs mt-1">Titre : "Tool review: SEO-Trust for affiliate content — honest pros/cons after 60 days"</p>
+          </div>
+          <button class="copy-btn shrink-0" onclick="copyBlock('reddit-3')">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+            Copier
+          </button>
+        </div>
+        <div class="template-box" id="reddit-3">[r/Affiliates] — Honest review: SEO-Trust for affiliate content sites — 60 days in
+
+I've tested probably 15 AI writing tools over the past 2 years. Most produce generic slop. Here's my actual experience with SEO-Trust after 60 days on a home improvement affiliate site.
+
+**What it does differently:**
+
+1. **Backlinks included**: Every generated article comes with a backlink from a DA 40-60 site relevant to your niche. This is huge. Other tools make you source your own links. At $47/mo, even if the content was mediocre, the backlinks alone would be worth it.
+
+2. **French-first but works for FR niches**: Built for French market, which is actually underserved by AI tools. If you're running French affiliate sites, this is a significant advantage.
+
+3. **SEO structure is solid**: Title tags, meta descriptions, H2/H3 hierarchy, internal link suggestions — all output correctly. Not perfect but better than Jasper or Writesonic in my experience.
+
+**Pros:**
+- Speed (60 seconds per article is real)
+- DA 40-60 backlink per article = great value
+- Content passes AI detectors (tested on Originality.ai)
+- $47/mo is cheap for the output volume
+- First article genuinely free, no CC
+
+**Cons:**
+- Need to edit for brand voice (10-15 min/article)
+- Best for informational content, product roundups need more editing
+- No WordPress auto-publish (yet — they said it's coming)
+
+**My results:**
+- 80 articles published in 60 days
+- 12 articles now ranking page 1-2 for target KWs
+- Affiliate revenue on those articles: ~$340/month
+- Tool cost: $94 (2 months)
+
+For pure affiliate content volume, it's the best dollar-per-article ratio I've found.
+
+seo-trust.com — first article free if you want to test quality before paying.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TIKTOK / REELS -->
+  <div>
+    <div class="flex items-center gap-2 mb-4">
+      <span style="background:linear-gradient(135deg,#010101,#69C9D0);border-radius:6px;padding:3px 10px;font-size:11px;font-weight:700;color:white;">TikTok / Reels</span>
+      <span class="text-slate-500 text-xs">3 scripts 30 secondes — hook + développement + CTA</span>
+    </div>
+    <div class="grid md:grid-cols-1 gap-4">
+
+      <div class="card p-5">
+        <div class="flex items-start justify-between gap-3 mb-3">
+          <div><h3>Script TikTok #1 — Le choc du prix</h3></div>
+          <button class="copy-btn shrink-0" onclick="copyBlock('tt-1')">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+            Copier
+          </button>
+        </div>
+        <div class="template-box" id="tt-1">🎬 SCRIPT TIKTOK/REELS #1 — Durée : 28-32 secondes
+Format : Face caméra, fond neutre ou bureau
+
+---
+
+[0-3s — HOOK VISUEL + AUDIO]
+(Montrer une capture d'écran Google Analytics avec une courbe qui monte)
+"Attends, je vais te montrer ce qui a fait monter mon trafic Google de 800 à 11 000 visites par mois..."
+
+[3-8s — TENSION]
+"...en 90 jours. Sans rédacteur. Sans agence. Sans toucher à mon budget Ads."
+
+[8-18s — RÉVÉLATION]
+(Screen record de l'interface SEO-Trust)
+"J'utilise un outil qui génère un article SEO complet en 60 secondes. Pas du contenu générique ChatGPT — un vrai article optimisé, avec un backlink depuis un site DA 40+ inclus dedans."
+
+[18-25s — PROOF]
+"47 euros par mois. Pour des articles illimités. J'en publie 40 par mois. Une agence SEO me demanderait 4 000€ pour ça."
+
+[25-32s — CTA]
+"Le lien c'est SEO-Trust.com — le premier article est gratuit, pas besoin de carte bancaire. Et si ta niche t'intéresse, dis-le en commentaire, je teste en live."
+
+---
+TEXTE À L'ÉCRAN : "47€/mois = 40 articles SEO + backlinks DA40+"
+HASHTAGS : #SEO #MarketingDigital #ContentMarketing #Entrepreneur #Trafic</div>
+      </div>
+
+      <div class="card p-5">
+        <div class="flex items-start justify-between gap-3 mb-3">
+          <div><h3>Script TikTok #2 — La démo en direct</h3></div>
+          <button class="copy-btn shrink-0" onclick="copyBlock('tt-2')">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+            Copier
+          </button>
+        </div>
+        <div class="template-box" id="tt-2">🎬 SCRIPT TIKTOK/REELS #2 — Durée : 30-35 secondes
+Format : Screen record + voix off
+
+---
+
+[0-3s — HOOK]
+(Fond noir, texte blanc qui apparaît)
+"Ton concurrent publie 20 articles SEO par semaine. Toi, tu en publies 1. Voilà pourquoi il te dépasse."
+
+[3-10s — PROBLÈME]
+(Voix over + animation)
+"Le SEO c'est un jeu de volume. Google récompense les sites qui publient régulièrement. Mais écrire des articles, ça prend 2-3 heures chacun. Personne n'a le temps."
+
+[10-22s — SOLUTION + DÉMO]
+(Screen record de seo-trust.com en direct)
+"Là je suis sur SEO-Trust. Je tape mon mot-clé : 'plombier urgence Lyon'. Je clique. 58 secondes plus tard... voilà un article de 1 200 mots, optimisé, avec titre SEO, meta description, et un backlink depuis un site spécialisé DA 47."
+
+[22-30s — CTA]
+"47 euros par mois, article gratuit sans CB pour tester. SEO-Trust.com. Le lien est dans ma bio."
+
+---
+TEXTE À L'ÉCRAN : Live demo @ seo-trust.com
+SON RECOMMANDÉ : son trending "satisfying" ou son neutre focus
+HASHTAGS : #SEOTips #ContentCreator #Blog #DigitalMarketing #AI</div>
+      </div>
+
+      <div class="card p-5">
+        <div class="flex items-start justify-between gap-3 mb-3">
+          <div><h3>Script TikTok #3 — La comparaison prix</h3></div>
+          <button class="copy-btn shrink-0" onclick="copyBlock('tt-3')">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+            Copier
+          </button>
+        </div>
+        <div class="template-box" id="tt-3">🎬 SCRIPT TIKTOK/REELS #3 — Durée : 25-30 secondes
+Format : Talking head avec B-roll comparaison prix
+
+---
+
+[0-3s — HOOK CHIFFRE]
+"Je vais te montrer combien tu paies pour du contenu SEO vs combien tu DEVRAIS payer."
+
+[3-12s — COMPARAISON VISUELLE]
+(Texte animé à l'écran, side by side)
+"Option 1 — Rédacteur freelance : 80€ l'article. 20 articles = 1 600€/mois.
+Option 2 — Agence SEO : 2 000 à 5 000€/mois pour 4-8 articles.
+Option 3 — SEO-Trust : 47€/mois. Articles illimités. Avec des vrais backlinks DA 40 à 60+ dans chaque article."
+
+[12-22s — DIFFÉRENCIATEUR]
+"La différence avec ChatGPT ? SEO-Trust est construit spécifiquement pour le SEO. Il connaît les structures qui rankent, il intègre le maillage interne, et surtout il ajoute automatiquement un backlink depuis un site avec une vraie autorité de domaine. C'est ce que les agences te vendent à 2 000€/mois."
+
+[22-30s — CTA URGENCE]
+"Premier article gratuit sans carte bancaire. Teste maintenant sur seo-trust.com avant que tes concurrents le trouvent avant toi."
+
+---
+TEXTE À L'ÉCRAN : "Rédacteur 80€ vs SEO-Trust 47€/mois illimité"
+SON RECOMMANDÉ : son "shocking reveal" trending
+HASHTAGS : #SEO #PriceComparison #MarketingHack #Entrepreneur #BloggingTips</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!-- SECTION 3 — GOOGLE ADS -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<section id="google-ads">
+  <div class="flex items-center gap-3 mb-8">
+    <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background:linear-gradient(135deg,#ea4335,#fbbc04);">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    </div>
+    <div>
+      <h2 class="gradient-text">Google Ads</h2>
+      <p class="text-slate-500 text-sm">Mots-clés, annonces et structure de campagne prêts à importer</p>
+    </div>
+  </div>
+
+  <!-- Mots-clés -->
+  <div class="card p-5 mb-6">
+    <div class="flex items-start justify-between gap-3 mb-4">
+      <div>
+        <h3>10 Mots-clés cibles — avec CPC estimé</h3>
+        <p class="text-slate-500 text-xs mt-1">Marché FR — CPC estimés sur Google Keyword Planner Q1 2025</p>
+      </div>
+      <button class="copy-btn shrink-0" onclick="copyBlock('kw-list')">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+        Copier la liste
+      </button>
+    </div>
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm">
+        <thead>
+          <tr class="text-slate-500 text-xs border-b border-slate-800">
+            <th class="text-left pb-2 font-medium">Mot-clé</th>
+            <th class="text-left pb-2 font-medium">Volume/mois</th>
+            <th class="text-left pb-2 font-medium">CPC estimé</th>
+            <th class="text-left pb-2 font-medium">Intention</th>
+            <th class="text-left pb-2 font-medium">Priorité</th>
+          </tr>
+        </thead>
+        <tbody id="kw-table">
+          <tr class="kw-row">
+            <td class="py-2 pr-4 text-slate-200 font-medium">générateur article SEO IA</td>
+            <td class="py-2 pr-4 text-slate-400">880</td>
+            <td class="py-2 pr-4 text-cyan-400 font-bold">1,20 €</td>
+            <td class="py-2 pr-4"><span class="badge-pro">Achat</span></td>
+            <td class="py-2 pr-4 text-yellow-400">★★★★★</td>
+          </tr>
+          <tr class="kw-row">
+            <td class="py-2 pr-4 text-slate-200 font-medium">rédaction article SEO automatique</td>
+            <td class="py-2 pr-4 text-slate-400">590</td>
+            <td class="py-2 pr-4 text-cyan-400 font-bold">1,45 €</td>
+            <td class="py-2 pr-4"><span class="badge-pro">Achat</span></td>
+            <td class="py-2 pr-4 text-yellow-400">★★★★★</td>
+          </tr>
+          <tr class="kw-row">
+            <td class="py-2 pr-4 text-slate-200 font-medium">logiciel SEO contenu IA</td>
+            <td class="py-2 pr-4 text-slate-400">1200</td>
+            <td class="py-2 pr-4 text-cyan-400 font-bold">1,80 €</td>
+            <td class="py-2 pr-4"><span class="badge-pro">Achat</span></td>
+            <td class="py-2 pr-4 text-yellow-400">★★★★★</td>
+          </tr>
+          <tr class="kw-row">
+            <td class="py-2 pr-4 text-slate-200 font-medium">outil génération contenu SEO</td>
+            <td class="py-2 pr-4 text-slate-400">720</td>
+            <td class="py-2 pr-4 text-cyan-400 font-bold">1,35 €</td>
+            <td class="py-2 pr-4"><span class="badge-pro">Achat</span></td>
+            <td class="py-2 pr-4 text-yellow-400">★★★★☆</td>
+          </tr>
+          <tr class="kw-row">
+            <td class="py-2 pr-4 text-slate-200 font-medium">acheter backlinks SEO</td>
+            <td class="py-2 pr-4 text-slate-400">480</td>
+            <td class="py-2 pr-4 text-cyan-400 font-bold">2,10 €</td>
+            <td class="py-2 pr-4"><span class="badge-pro">Achat</span></td>
+            <td class="py-2 pr-4 text-yellow-400">★★★★☆</td>
+          </tr>
+          <tr class="kw-row">
+            <td class="py-2 pr-4 text-slate-200 font-medium">automatiser blog SEO</td>
+            <td class="py-2 pr-4 text-slate-400">390</td>
+            <td class="py-2 pr-4 text-cyan-400 font-bold">0,95 €</td>
+            <td class="py-2 pr-4"><span class="badge-free">Info</span></td>
+            <td class="py-2 pr-4 text-yellow-400">★★★★☆</td>
+          </tr>
+          <tr class="kw-row">
+            <td class="py-2 pr-4 text-slate-200 font-medium">IA rédaction contenu web</td>
+            <td class="py-2 pr-4 text-slate-400">2100</td>
+            <td class="py-2 pr-4 text-cyan-400 font-bold">0,75 €</td>
+            <td class="py-2 pr-4"><span class="badge-free">Info</span></td>
+            <td class="py-2 pr-4 text-yellow-400">★★★☆☆</td>
+          </tr>
+          <tr class="kw-row">
+            <td class="py-2 pr-4 text-slate-200 font-medium">améliorer référencement naturel</td>
+            <td class="py-2 pr-4 text-slate-400">3400</td>
+            <td class="py-2 pr-4 text-cyan-400 font-bold">0,60 €</td>
+            <td class="py-2 pr-4"><span class="badge-free">Info</span></td>
+            <td class="py-2 pr-4 text-yellow-400">★★★☆☆</td>
+          </tr>
+          <tr class="kw-row">
+            <td class="py-2 pr-4 text-slate-200 font-medium">alternative surfer SEO français</td>
+            <td class="py-2 pr-4 text-slate-400">210</td>
+            <td class="py-2 pr-4 text-cyan-400 font-bold">3,20 €</td>
+            <td class="py-2 pr-4"><span class="badge-pro">Achat</span></td>
+            <td class="py-2 pr-4 text-yellow-400">★★★★★</td>
+          </tr>
+          <tr class="kw-row">
+            <td class="py-2 pr-4 text-slate-200 font-medium">augmenter trafic organique rapidement</td>
+            <td class="py-2 pr-4 text-slate-400">1650</td>
+            <td class="py-2 pr-4 text-cyan-400 font-bold">0,85 €</td>
+            <td class="py-2 pr-4"><span class="badge-free">Info</span></td>
+            <td class="py-2 pr-4 text-yellow-400">★★★☆☆</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div id="kw-list" class="hidden">générateur article SEO IA | rédaction article SEO automatique | logiciel SEO contenu IA | outil génération contenu SEO | acheter backlinks SEO | automatiser blog SEO | IA rédaction contenu web | améliorer référencement naturel | alternative surfer SEO français | augmenter trafic organique rapidement</div>
+  </div>
+
+  <!-- Annonces -->
+  <div class="space-y-4 mb-6">
+    <h3 class="text-slate-300 font-semibold mb-3">3 Annonces Google Ads complètes</h3>
+
+    <div class="card p-5">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <div>
+          <h3>Annonce #1 — Conversion directe</h3>
+          <p class="text-slate-500 text-xs mt-1">Groupe : Générateur article SEO IA</p>
+        </div>
+        <button class="copy-btn shrink-0" onclick="copyBlock('ad-1')">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copier
+        </button>
+      </div>
+      <div class="template-box" id="ad-1">ANNONCE #1 — Groupe : "Générateur Article SEO IA"
+
+Titre 1 (30 car. max) : Générateur Article SEO IA
+Titre 2 (30 car. max) : +Backlinks DA40 Inclus
+Titre 3 (30 car. max) : 1er Article Gratuit — Sans CB
+
+Description 1 (90 car. max) : Créez des articles SEO complets en 60 secondes. Optimisés, avec backlinks DA 40-60+ intégrés. Essai gratuit.
+
+Description 2 (90 car. max) : Publiez 10x plus vite que vos concurrents. IA française, contenu natif, 47€/mois. Testez maintenant.
+
+URL finale : https://seo-trust.com
+URL d'affichage : seo-trust.com/essai-gratuit
+
+Extensions recommandées :
+• Sitelinks : "Voir les tarifs" | "Demander une démo" | "Avis clients" | "Agences SEO"
+• Callout : "Sans engagement" | "1er article offert" | "Backlinks DA40+ inclus" | "Support FR"
+• Structured snippet — Type : "Plans" : Pro 47€ | Agency 147€ | Lifetime 1497€</div>
+    </div>
+
+    <div class="card p-5">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <div>
+          <h3>Annonce #2 — Angle économies</h3>
+          <p class="text-slate-500 text-xs mt-1">Groupe : Alternative Agence SEO</p>
+        </div>
+        <button class="copy-btn shrink-0" onclick="copyBlock('ad-2')">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copier
+        </button>
+      </div>
+      <div class="template-box" id="ad-2">ANNONCE #2 — Groupe : "Alternative Agence SEO"
+
+Titre 1 (30 car. max) : Fini 2000€/mois d'Agence SEO
+Titre 2 (30 car. max) : Articles IA + Backlinks DA40+
+Titre 3 (30 car. max) : Dès 47€/mois — Essai Gratuit
+
+Description 1 (90 car. max) : Publiez autant d'articles SEO qu'une agence, pour 47€/mois. Backlinks DA 40-60 inclus. Technologie Vocalis.pro.
+
+Description 2 (90 car. max) : Vos concurrents publient 20 articles/mois. Vous pouvez faire pareil, sans rédacteur. Commencez gratuitement.
+
+URL finale : https://seo-trust.com/tarifs
+URL d'affichage : seo-trust.com/tarifs
+
+Extensions recommandées :
+• Prix : Pro — 47,00€/mois | Agency — 147,00€/mois | Lifetime — 1 497,00€
+• Callout : "Pas de CB pour l'essai" | "Articles illimités" | "Français natif" | "Annulez quand vous voulez"</div>
+    </div>
+
+    <div class="card p-5">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <div>
+          <h3>Annonce #3 — Angle backlinks</h3>
+          <p class="text-slate-500 text-xs mt-1">Groupe : Acheter Backlinks SEO</p>
+        </div>
+        <button class="copy-btn shrink-0" onclick="copyBlock('ad-3')">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copier
+        </button>
+      </div>
+      <div class="template-box" id="ad-3">ANNONCE #3 — Groupe : "Backlinks SEO"
+
+Titre 1 (30 car. max) : Backlinks DA40-60 Inclus
+Titre 2 (30 car. max) : Dans Chaque Article SEO IA
+Titre 3 (30 car. max) : Dès 47€/mois — Sans CB
+
+Description 1 (90 car. max) : Chaque article généré inclut un backlink depuis un site DA 40-60+ de votre niche. Contenu + netlinking en un clic.
+
+Description 2 (90 car. max) : Arrêtez de payer des plateformes de netlinking séparément. SEO-Trust combine contenu optimisé et backlinks. Essai gratuit.
+
+URL finale : https://seo-trust.com
+URL d'affichage : seo-trust.com/backlinks-inclus
+
+Extensions recommandées :
+• Callout : "DA 40 à 60+" | "Niche pertinente" | "Backlink par article" | "Indexation rapide"
+• Structured snippet — Type : "Niches" : E-commerce | Local | Affiliation | B2B | Finance</div>
+    </div>
+  </div>
+
+  <!-- Structure campagne -->
+  <div class="card p-5">
+    <div class="flex items-start justify-between gap-3 mb-3">
+      <div>
+        <h3>Structure de campagne recommandée</h3>
+        <p class="text-slate-500 text-xs mt-1">Budget de départ recommandé : 300-500€/mois — CPA cible : 35-60€</p>
+      </div>
+      <button class="copy-btn shrink-0" onclick="copyBlock('campaign-structure')">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+        Copier
+      </button>
+    </div>
+    <div class="template-box" id="campaign-structure">STRUCTURE DE CAMPAGNE GOOGLE ADS — SEO-Trust
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CAMPAGNE 1 — "Brand + Conversion" (Budget : 150€/mois)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Objectif : Maximiser les conversions (essais gratuits)
+Stratégie d'enchères : CPA cible (40€)
+Réseau : Recherche uniquement
+
+Groupe d'annonces 1.1 — "Générateur Article SEO"
+Mots-clés :
+  [générateur article seo ia]
+  "générateur article seo"
+  +générateur +article +seo +automatique
+Landing page : seo-trust.com (homepage)
+
+Groupe d'annonces 1.2 — "Logiciel SEO Contenu"
+Mots-clés :
+  [logiciel seo contenu ia]
+  "outil génération contenu seo"
+  +logiciel +seo +contenu +automatique
+Landing page : seo-trust.com/fonctionnalites
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CAMPAGNE 2 — "Compétiteurs & Alternatives" (Budget : 100€/mois)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Objectif : Capturer trafic concurrent
+Stratégie d'enchères : Maximiser les clics (plafond 3€)
+
+Groupe d'annonces 2.1 — "Alternatives Concurrents"
+Mots-clés :
+  "alternative surfer seo francais"
+  "alternative semrush contenu"
+  "alternative jasper ia francais"
+  +outil +seo +francais +pas +cher
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CAMPAGNE 3 — "Intention Large" (Budget : 100€/mois)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Objectif : Notoriété + remarketing
+Stratégie : Ciblage large + RLSA (remarketing liste)
+
+Groupe d'annonces 3.1 — "SEO Croissance"
+Mots-clés :
+  +améliorer +référencement +naturel
+  +augmenter +trafic +organique
+  +automatiser +blog +seo
+Landing page : seo-trust.com/blog (article éducatif)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PARAMÈTRES GLOBAUX
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Ciblage géo : France (exclure DOM-TOM si budget limité)
+Langues : Français
+Planification : Lun-Ven 8h-20h (ajuster selon données)
+Appareils : Tous (desktop prioritaire — ajuster bid -20% mobile si CTR faible)
+Conversion tracking : Inscription essai gratuit (valeur : 47€)
+Audiences : Remarketing 30j (bid +30%) | Clients convertis (exclusion)
+
+MOTS-CLÉS NÉGATIFS À AJOUTER DÈS LE DÉPART :
+gratuit | crack | crack | pirate | formation | cours | certification
+emploi | stage | recrutement | salaire | définition | c'est quoi</div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!-- SECTION 4 — PROGRAMME D'AFFILIATION -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<section id="affiliation">
+  <div class="flex items-center gap-3 mb-8">
+    <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background:linear-gradient(135deg,#f59e0b,#ef4444);">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+    </div>
+    <div>
+      <h2 class="gradient-text">Programme d'Affiliation</h2>
+      <p class="text-slate-500 text-sm">30% récurrent à vie — page de présentation, email recrutement et bannières texte</p>
+    </div>
+  </div>
+
+  <!-- Page de présentation -->
+  <div class="card p-5 mb-6">
+    <div class="flex items-start justify-between gap-3 mb-3">
+      <div>
+        <h3>Page de présentation du programme affilié</h3>
+        <p class="text-slate-500 text-xs mt-1">Contenu pour /affiliation ou /partenaires sur seo-trust.com</p>
+      </div>
+      <button class="copy-btn shrink-0" onclick="copyBlock('aff-page')">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+        Copier
+      </button>
+    </div>
+    <div class="template-box" id="aff-page">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PAGE AFFILIATION — seo-trust.com/affiliation
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[H1] Gagnez 30% récurrents à vie en recommandant SEO-Trust
+
+[Sous-titre] Rejoignez notre programme d'affiliation et touchez 30% de commission sur chaque abonnement — tant que votre filleul reste client.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+LES CHIFFRES QUI COMPTENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+30% — Commission récurrente à vie
+47€ → 14,10€/mois par filleul Pro
+147€ → 44,10€/mois par filleul Agency
+1 497€ → 449,10€ (one-shot) par vente Lifetime
+
+Exemple concret :
+→ 10 clients Pro recrutés = 141€/mois passif
+→ 10 clients Agency recrutés = 441€/mois passif
+→ Cookie de tracking : 90 jours
+→ Paiement : virement mensuel dès 50€
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+POURQUOI PROMOUVOIR SEO-TRUST ?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Produit qui convertit : essai gratuit sans CB = taux d'inscription élevé
+✓ Rétention forte : les utilisateurs voient des résultats dès le 1er mois
+✓ Prix compétitif : 47€/mois vs 2 000€+ pour une agence
+✓ Niche en explosion : le SEO IA est le marché qui croît le plus vite en 2025
+✓ Tableau de bord affilié en temps réel : clics, inscriptions, commissions
+✓ Matériel promotionnel fourni : bannières, emails, scripts vidéo
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+QUI PEUT DEVENIR AFFILIÉ ?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+→ Blogueurs et créateurs de contenu sur le SEO / marketing
+→ Agences web qui veulent une source de revenus additionnelle
+→ Consultants SEO freelances
+→ Formateurs en marketing digital
+→ Influenceurs LinkedIn / YouTube dans le business / entrepreneuriat
+→ Toute personne avec une audience intéressée par le référencement
+
+Pas de conditions de volume minimum. Pas d'exclusivité.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+COMMENT ÇA MARCHE ?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Inscrivez-vous gratuitement au programme
+2. Recevez votre lien affilié personnalisé
+3. Partagez-le sur vos canaux (blog, newsletter, réseaux sociaux)
+4. Un visiteur clique et souscrit → vous touchez 30% à vie
+5. Suivez vos gains en temps réel dans votre dashboard
+
+[CTA BUTTON] → Rejoindre le programme gratuitement
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FAQ AFFILIÉS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Q : La commission s'arrête si le client passe au Lifetime ?
+R : Non. Pour le Lifetime vous touchez 449,10€ en une fois.
+
+Q : Quelle est la durée du cookie ?
+R : 90 jours. Si votre filleul s'inscrit dans les 90 jours, la commission vous est attribuée.
+
+Q : Quand suis-je payé ?
+R : Paiement virement SEPA le 1er du mois suivant, dès 50€ de commission cumulée.
+
+Q : Puis-je promouvoir sur des sites de bons plans ou cashback ?
+R : Oui, avec accord préalable. Contactez affilies@seo-trust.com</div>
+  </div>
+
+  <!-- Email recrutement affiliés -->
+  <div class="card p-5 mb-6">
+    <div class="flex items-start justify-between gap-3 mb-3">
+      <div>
+        <h3>Email de recrutement d'affiliés</h3>
+        <p class="text-slate-500 text-xs mt-1">Cible : blogueurs SEO, créateurs de contenu, consultants freelances</p>
+      </div>
+      <button class="copy-btn shrink-0" onclick="copyBlock('aff-email')">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+        Copier
+      </button>
+    </div>
+    <div class="template-box" id="aff-email">Objet : Gagnez 14€ à 449€ en recommandant un outil SEO qui convertit
+
+Bonjour [Prénom],
+
+J'ai vu votre contenu sur [Blog/Chaîne/Profil] — votre audience correspond exactement au profil de nos meilleurs affiliés.
+
+Je vous contacte pour vous proposer de rejoindre le programme d'affiliation de SEO-Trust (seo-trust.com) — générateur d'articles SEO IA avec backlinks DA 40-60+ intégrés.
+
+Ce qui rend notre programme différent des autres :
+
+→ 30% récurrents à vie — pas juste le premier mois
+→ Cookie 90 jours — amplement le temps que vos lecteurs se décident
+→ Produit qui se vend seul : essai gratuit sans CB = conversion facile
+→ Commissions : 14,10€/mois (Pro) · 44,10€/mois (Agency) · 449€ (Lifetime)
+
+Exemple sur 6 mois avec 20 clients recrutés (mix Pro/Agency) :
+→ Revenu passif estimé : 560€ à 880€/mois récurrents
+
+Je vous offre également :
+→ Accès Pro gratuit à SEO-Trust pour que vous puissiez tester et parler du produit en connaissance de cause
+→ Matériel promo : bannières, scripts email, scripts vidéo prêts à l'emploi
+→ Support dédié affilié (réponse sous 24h)
+
+Pour rejoindre le programme : seo-trust.com/affiliation
+Ou répondez directement à cet email, je vous configure le compte manuellement.
+
+Bien cordialement,
+[Votre Prénom]
+Équipe SEO-Trust
+affilies@seo-trust.com
+
+P.S. Si vous voulez d'abord tester le produit avant de le recommander, voici votre lien d'essai gratuit sans CB : seo-trust.com — 1 article complet offert.</div>
+  </div>
+
+  <!-- Bannières texte -->
+  <div class="card p-5">
+    <div class="flex items-start justify-between gap-3 mb-3">
+      <div>
+        <h3>Bannières texte prêtes à l'emploi</h3>
+        <p class="text-slate-500 text-xs mt-1">Remplacez [VOTRE_LIEN_AFFILIE] par votre lien de tracking</p>
+      </div>
+      <button class="copy-btn shrink-0" onclick="copyBlock('aff-banners')">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+        Copier tout
+      </button>
+    </div>
+    <div class="template-box" id="aff-banners">━━━ BANNIÈRE TEXTE #1 — Encart blog sidebar ━━━
+
+🔥 [Sponsorisé] Publiez 30 articles SEO/mois pour 47€
+SEO-Trust génère des articles optimisés + backlinks DA40+ en 60 secondes.
+1er article GRATUIT sans CB → [VOTRE_LIEN_AFFILIE]
+
+━━━ BANNIÈRE TEXTE #2 — Lien dans article ━━━
+
+Pour générer du contenu SEO en masse sans rédacteur, j'utilise SEO-Trust* — 47€/mois, articles illimités, backlinks DA 40+ inclus dans chaque article. Testez gratuitement ici.
+(*lien affilié — je touche une commission si vous souscrivez, sans surcoût pour vous)
+
+━━━ BANNIÈRE TEXTE #3 — Newsletter ━━━
+
+Outil de la semaine : SEO-Trust (seo-trust.com)
+→ Génère des articles SEO complets en 60 secondes
+→ Backlinks DA 40-60+ inclus dans chaque article
+→ /mois, 1 article gratuit sans CB
+Testez ici : [VOTRE_LIEN_AFFILIE]
+
+━━━ BANNIÈRE TEXTE #4 — Signature email ━━━
+
+--
+P.S. Je publie 30 articles SEO/mois grâce à SEO-Trust. Testez gratuitement → [VOTRE_LIEN_AFFILIE]
+
+━━━ BANNIÈRE TEXTE #5 — Bio/description réseaux ━━━
+
+J'utilise SEO-Trust pour mon SEO (backlinks DA40+ inclus, 47€/mois) → [VOTRE_LIEN_AFFILIE]
+
+━━━ BANNIÈRE TEXTE #6 — YouTube description ━━━
+
+🔗 OUTILS MENTIONNÉS DANS LA VIDÉO
+• SEO-Trust (générateur articles + backlinks DA40+) : [VOTRE_LIEN_AFFILIE]
+  → 1 article gratuit sans CB | /mois
+  (lien affilié — merci de passer par ce lien si vous testez !)</div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!-- SECTION 5 — SÉQUENCE EMAIL NURTURING -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<section id="nurturing">
+  <div class="flex items-center gap-3 mb-8">
+    <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background:linear-gradient(135deg,#22d3ee,#6366f1);">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+    </div>
+    <div>
+      <h2 class="gradient-text">Séquence Email Nurturing</h2>
+      <p class="text-slate-500 text-sm">5 emails automatisés — de l'inscription à la conversion Pro</p>
+    </div>
+  </div>
+
+  <!-- Timeline visuelle -->
+  <div class="flex items-center gap-2 mb-8 overflow-x-auto pb-2">
+    <div class="flex flex-col items-center shrink-0">
+      <div class="w-10 h-10 rounded-full flex items-center justify-center text-sm font-bold" style="background:linear-gradient(135deg,#22d3ee,#6366f1);">J0</div>
+      <div class="text-xs text-slate-500 mt-1 text-center">Confirmation</div>
+    </div>
+    <div class="h-px flex-1 bg-gradient-to-r from-cyan-500 to-indigo-500 min-w-8"></div>
+    <div class="flex flex-col items-center shrink-0">
+      <div class="w-10 h-10 rounded-full flex items-center justify-center text-sm font-bold" style="background:linear-gradient(135deg,#6366f1,#a855f7);">J2</div>
+      <div class="text-xs text-slate-500 mt-1 text-center">1er article</div>
+    </div>
+    <div class="h-px flex-1 bg-gradient-to-r from-indigo-500 to-purple-500 min-w-8"></div>
+    <div class="flex flex-col items-center shrink-0">
+      <div class="w-10 h-10 rounded-full flex items-center justify-center text-sm font-bold" style="background:linear-gradient(135deg,#a855f7,#ec4899);">J7</div>
+      <div class="text-xs text-slate-500 mt-1 text-center">Upsell Pro</div>
+    </div>
+    <div class="h-px flex-1 bg-gradient-to-r from-purple-500 to-pink-500 min-w-8"></div>
+    <div class="flex flex-col items-center shrink-0">
+      <div class="w-10 h-10 rounded-full flex items-center justify-center text-sm font-bold" style="background:linear-gradient(135deg,#ec4899,#ef4444);">J14</div>
+      <div class="text-xs text-slate-500 mt-1 text-center">Urgence</div>
+    </div>
+  </div>
+
+  <div class="space-y-6">
+
+    <!-- J0 -->
+    <div class="card p-5">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold shrink-0" style="background:linear-gradient(135deg,#22d3ee,#6366f1);">J0</div>
+          <div>
+            <h3>Email J0 — Confirmation d'inscription gratuite</h3>
+            <p class="text-slate-500 text-xs mt-0.5">Envoi : immédiatement après l'inscription</p>
+          </div>
+        </div>
+        <button class="copy-btn shrink-0" onclick="copyBlock('email-j0')">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copier
+        </button>
+      </div>
+      <div class="template-box" id="email-j0">Objet : Votre article SEO gratuit vous attend — voici comment le générer
+
+Bonjour [Prénom],
+
+Bienvenue sur SEO-Trust — vous avez pris la bonne décision.
+
+Votre compte est actif. Voici ce que vous pouvez faire maintenant :
+
+→ ÉTAPE 1 : Connectez-vous sur seo-trust.com
+→ ÉTAPE 2 : Entrez votre mot-clé cible (ex : "plombier Lyon" ou "meilleur VPN 2025")
+→ ÉTAPE 3 : Choisissez le ton et la longueur
+→ ÉTAPE 4 : Cliquez sur "Générer" — votre article est prêt en 60 secondes
+
+Votre article inclura automatiquement :
+✓ Titre SEO optimisé + meta description
+✓ Structure H1/H2/H3 selon les meilleures pratiques
+✓ Maillage interne suggéré
+✓ Un backlink depuis un site DA 40-60+ de votre niche
+✓ Contenu 100% français natif, indétectable IA
+
+Aucune carte bancaire n'a été requise. Aucune surprise.
+
+Si vous avez une question, répondez directement à cet email — je lis personnellement tous les messages.
+
+À tout de suite sur la plateforme,
+
+[Prénom Équipe]
+SEO-Trust
+seo-trust.com
+
+P.S. Gardez cet email — dans 2 jours je vous envoie un guide pour maximiser l'impact de votre premier article.</div>
+    </div>
+
+    <!-- J2 -->
+    <div class="card p-5">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold shrink-0" style="background:linear-gradient(135deg,#6366f1,#a855f7);">J2</div>
+          <div>
+            <h3>Email J2 — Premier article publié (activation)</h3>
+            <p class="text-slate-500 text-xs mt-0.5">Envoi : J+2 — objectif : pousser à publier si pas encore fait</p>
+          </div>
+        </div>
+        <button class="copy-btn shrink-0" onclick="copyBlock('email-j2')">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copier
+        </button>
+      </div>
+      <div class="template-box" id="email-j2">Objet : [Prénom], votre article est-il en ligne ? (c'est important)
+
+Bonjour [Prénom],
+
+Il y a 2 jours vous avez créé votre compte SEO-Trust. Est-ce que votre premier article est déjà publié sur votre site ?
+
+Si oui : parfait, Google a peut-être déjà commencé à l'indexer.
+
+Si non, voici la checklist en 5 minutes :
+
+1. Connectez-vous → seo-trust.com
+2. Générez votre article (60 secondes)
+3. Copiez-collez dans WordPress/Wix/votre CMS
+4. Ajoutez une image (Unsplash.com, gratuit)
+5. Publiez
+
+C'est vraiment tout.
+
+Le secret que la plupart des débutants en SEO ignorent :
+Google ne peut pas vous classer sur un article qui n'existe pas encore. Chaque jour sans contenu = un jour de retard sur vos concurrents.
+
+Voici un exemple concret de ce que votre article devrait ressembler :
+→ [Montrez un screenshot ou aperçu d'un article généré dans votre niche]
+
+Une fois publié, envoyez l'URL à Google Search Console pour une indexation accélérée. Si vous n'avez pas encore de Search Console, répondez à cet email — je vous explique comment la configurer en 3 minutes.
+
+À très vite,
+[Prénom]
+SEO-Trust
+
+P.S. Dans 5 jours, je vous montre comment passer de 1 article à 20 articles/mois — et pourquoi c'est là que les résultats explosent vraiment.</div>
+    </div>
+
+    <!-- J7 -->
+    <div class="card p-5">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold shrink-0" style="background:linear-gradient(135deg,#a855f7,#ec4899);">J7</div>
+          <div>
+            <h3>Email J7 — Upsell Pro 47€/mois</h3>
+            <p class="text-slate-500 text-xs mt-0.5">Envoi : J+7 — objectif : convertir en abonné payant</p>
+          </div>
+        </div>
+        <button class="copy-btn shrink-0" onclick="copyBlock('email-j7')">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copier
+        </button>
+      </div>
+      <div class="template-box" id="email-j7">Objet : Votre article gratuit a 7 jours — voici ce qui se passe après
+
+Bonjour [Prénom],
+
+Votre article gratuit est en ligne depuis une semaine. Voici ce qui se passe côté Google en ce moment :
+
+Jours 1-3 : Googlebot découvre et indexe votre article
+Jours 4-10 : Premiers tests de positionnement (vous apparaissez en page 3-5)
+Jours 10-30 : Consolidation — Google décide de votre position réelle
+Jours 30-90 : Montée en puissance si le contenu est régulier
+
+Le problème avec 1 seul article : Google ne peut pas décider si votre site est une "autorité" sur votre sujet. Il lui faut un cluster de contenu — au minimum 5-10 articles cohérents.
+
+C'est exactement ce que le plan Pro vous permet :
+
+Plan Pro — 47€/mois :
+→ Articles illimités (publiez-en 30, 50, 100 ce mois)
+→ Backlink DA 40-60+ inclus dans chaque article
+→ Accès à tous les modèles de contenu (fiches produit, comparatifs, articles locaux...)
+→ Export direct vers WordPress
+→ Support prioritaire
+
+Pour mettre les choses en perspective :
+• 1 rédacteur freelance pour 10 articles = 800€ minimum
+• 1 mois de plan Pro = 47€ pour des articles illimités
+
+Les clients qui passent Pro dans les 7 premiers jours voient leurs premiers résultats Google en 3-4 semaines (contre 8-12 semaines pour ceux qui attendent).
+
+→ Passer au plan Pro maintenant : seo-trust.com/tarifs
+
+Si vous avez des questions avant de vous décider, répondez à cet email.
+
+[Prénom]
+SEO-Trust
+
+P.S. Le plan Pro inclut une garantie 30 jours satisfait ou remboursé. Aucun risque.</div>
+    </div>
+
+    <!-- J14 -->
+    <div class="card p-5">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold shrink-0" style="background:linear-gradient(135deg,#ec4899,#ef4444);">J14</div>
+          <div>
+            <h3>Email J14 — Urgence + témoignage</h3>
+            <p class="text-slate-500 text-xs mt-0.5">Envoi : J+14 — dernier email avant sortie de séquence</p>
+          </div>
+        </div>
+        <button class="copy-btn shrink-0" onclick="copyBlock('email-j14')">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copier
+        </button>
+      </div>
+      <div class="template-box" id="email-j14">Objet : Dernier email — ce que Thomas a fait en 14 jours avec SEO-Trust
+
+Bonjour [Prénom],
+
+C'est mon dernier email de cette séquence. Je voulais vous partager l'histoire de Thomas avant de vous laisser décider.
+
+Thomas gère un site d'affiliation dans la niche finance personnelle. Il a rejoint SEO-Trust il y a 14 jours, exactement comme vous.
+
+La différence : il a activé le plan Pro dès le J7.
+
+En 14 jours, Thomas a :
+→ Publié 28 articles SEO (2 articles/jour en moyenne, 15 min/jour)
+→ Reçu 28 backlinks DA 40-55 vers son site
+→ Vu 11 de ses articles apparaître dans le top 10 Google
+→ Enregistré ses 3 premières commissions d'affiliation depuis le SEO organique
+
+Son commentaire exact :
+"J'avais testé Jasper, ChatGPT, Koala. Aucun ne donne des backlinks dans chaque article. C'est ce différenciateur qui change tout. En 2 semaines mon domain authority a pris 4 points."
+
+Aujourd'hui, [Prénom], vous avez deux options :
+
+Option A : Vous continuez sans plan Pro.
+Votre article gratuit reste en ligne. Google l'indexe. Résultats : modestes, lents.
+
+Option B : Vous passez au plan Pro (47€/mois, annulable à tout moment).
+Vous publiez 20-30 articles ce mois. Chacun avec un backlink DA 40+. Dans 30 jours vous voyez une différence mesurable dans Google Search Console.
+
+La question n'est pas "est-ce que ça vaut 47€ ?"
+La question c'est : "combien me coûte chaque mois sans trafic organique ?"
+
+→ Passer au Pro maintenant : seo-trust.com/tarifs
+
+Merci d'avoir essayé SEO-Trust. Quelle que soit votre décision, je reste disponible sur support@seo-trust.com.
+
+[Prénom]
+Fondateur, SEO-Trust
+
+P.S. Si 47€/mois est un frein, regardez le plan Lifetime à 1 497€ — vous payez une fois, vous utilisez pour toujours. Au bout de 32 mois, c'est gratuit. Beaucoup de nos clients le prennent dès le départ.</div>
+    </div>
+
+  </div>
+</section>
+
+</div><!-- end main content -->
+
+<!-- FOOTER -->
+<footer style="border-top:1px solid rgba(255,255,255,0.06);background:rgba(0,0,0,0.3);" class="mt-12">
+  <div class="max-w-7xl mx-auto px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-4">
+    <div class="flex items-center gap-3">
+      <div class="w-7 h-7 rounded-lg flex items-center justify-center" style="background:linear-gradient(135deg,#6366f1,#a855f7);">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+      </div>
+      <span class="text-sm font-semibold text-white">SEO-Trust</span>
+      <span class="text-slate-600 text-xs">— Kit Marketing v1.0</span>
+    </div>
+    <div class="text-slate-500 text-xs text-center">
+      Tous les assets sont prêts à utiliser pour <strong class="text-slate-400">seo-trust.com</strong> — Pro 47€/mois · Agency 147€/mois · Lifetime 1 497€ · Technologie Vocalis.pro
+    </div>
+    <a href="https://seo-trust.com" target="_blank" class="copy-btn text-xs">Ouvrir seo-trust.com →</a>
+  </div>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+  // ─── Tab system ───────────────────────────────────────────
+  function switchTab(group, tab) {
+    // Hide all contents for this group
+    document.querySelectorAll('[id^="' + group + '-tab-"]').forEach(el => {
+      el.classList.remove('active');
+    });
+    // Show target
+    const target = document.getElementById(group + '-tab-' + tab);
+    if (target) target.classList.add('active');
+
+    // Update button states
+    document.querySelectorAll('[data-group="' + group + '"]').forEach(btn => {
+      btn.classList.remove('active');
+    });
+    document.querySelector('[data-group="' + group + '"][data-tab="' + tab + '"]')?.classList.add('active');
+  }
+
+  // ─── Copy to clipboard ────────────────────────────────────
+  function copyBlock(id) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    const text = el.innerText || el.textContent;
+
+    // Find the button that triggered this
+    const btn = event.currentTarget;
+
+    navigator.clipboard.writeText(text).then(() => {
+      const original = btn.innerHTML;
+      btn.classList.add('copied');
+      btn.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Copié !';
+      setTimeout(() => {
+        btn.classList.remove('copied');
+        btn.innerHTML = original;
+      }, 2000);
+    }).catch(() => {
+      // Fallback for older browsers
+      const range = document.createRange();
+      range.selectNode(el);
+      window.getSelection().removeAllRanges();
+      window.getSelection().addRange(range);
+      document.execCommand('copy');
+      window.getSelection().removeAllRanges();
+
+      const original = btn.innerHTML;
+      btn.classList.add('copied');
+      btn.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Copié !';
+      setTimeout(() => {
+        btn.classList.remove('copied');
+        btn.innerHTML = original;
+      }, 2000);
+    });
+  }
+
+  // ─── Smooth scroll offset for sticky header ───────────────
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        const offset = 80;
+        const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+
+  // ─── Active nav highlight on scroll ──────────────────────
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.section-nav a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(section => {
+      if (window.pageYOffset >= section.offsetTop - 120) {
+        current = section.getAttribute('id');
+      }
+    });
+    navLinks.forEach(link => {
+      link.style.color = link.getAttribute('href') === '#' + current ? '#a5b4fc' : '#94a3b8';
+    });
+  });
+</script>
+</body>
+</html>

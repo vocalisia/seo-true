@@ -1,4 +1,113 @@
+# robots.txt — seo-true.com
+# Last updated: 2026-06-29
+
+# Default: allow all respectful crawlers, block non-public paths
 User-agent: *
 Allow: /
+Allow: /_next/static/
+Disallow: /api/
+Disallow: /dashboard/
+Disallow: /admin
+Disallow: /_next/
+Disallow: /sign-in
+Disallow: /sign-up
+Disallow: /order/success
+Crawl-delay: 1
 
+# Googlebot — explicit allow, no crawl-delay (Google ignores it anyway)
+User-agent: Googlebot
+Allow: /
+Allow: /_next/static/
+Disallow: /api/
+Disallow: /dashboard/
+Disallow: /admin
+Disallow: /_next/
+Disallow: /sign-in
+Disallow: /sign-up
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-News
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+# Bingbot
+User-agent: Bingbot
+Allow: /
+Allow: /_next/static/
+Disallow: /api/
+Disallow: /dashboard/
+Disallow: /admin
+Disallow: /_next/
+
+# AI crawlers — explicitly allowed for GEO/AEO visibility
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /dashboard/
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /dashboard/
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+# Sitemaps
 Sitemap: https://seo-true.com/sitemap.xml
+Sitemap: https://seo-true.com/sitemap-images.xml
