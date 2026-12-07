@@ -34,7 +34,7 @@ Richard Cohen cumule plus de 10 ans d'experience en SEO et marketing digital. Fo
 
 [LinkedIn](https://www.linkedin.com/in/richard-cohen-vault369/)
 
-## 682 articles publiés
+## 681 articles publiés
 
 Page 1 / 23
 
@@ -57,16 +57,6 @@ SEO on-page 2026 : maîtrisez les 10 techniques — balises title, Hn, maillage 
 2025-01-20
 
 [SEO On-Page : Les 10 Techniques Indispensables en 2025](https://seo-true.com/blog/seo-on-page-les-10-techniques-indispensables-en-2025)
-
-seo
-
-### Link Building 2026 : Stratégie Complète pour Obtenir des Backlinks
-
-Link building 2026 : stratégie complète pour obtenir des backlinks de qualité et multiplier votre autorité de domaine par 3. Guide pratique et efficace.
-
-2026-04-28
-
-[Link Building 2026 : Stratégie Complète pour Obtenir des Backlinks](https://seo-true.com/blog/link-building-2025-strategie-complete-pour-obtenir-des-backlinks)
 
 seo
 
@@ -338,6 +328,16 @@ Boostez votre visibilité avec notre guide SEO Strasbourg! Astuces de référenc
 
 [SEO Strasbourg : Guide Local pour Entreprises Alsaciennes](https://seo-true.com/blog/seo-strasbourg-guide-local-pour-entreprises-alsaciennes)
 
-Affichage des 30 premiers articles sur 682. [Voir tous les articles →](https://seo-true.com/blog)
+geo
+
+### Local SEO New York : Dominate Manhattan and the 5 Boroughs
+
+Boost your NYC business with expert Local SEO strategies. Dominate Manhattan, Brooklyn, and all 5 boroughs. Drive traffic and grow locally today!
+
+2025-01-22
+
+[Local SEO New York : Dominate Manhattan and the 5 Boroughs](https://seo-true.com/blog/local-seo-new-york-dominate-manhattan-and-the-5-boroughs)
+
+Affichage des 30 premiers articles sur 681. [Voir tous les articles →](https://seo-true.com/blog)
 
 <!-- geo-md-snapshot -->

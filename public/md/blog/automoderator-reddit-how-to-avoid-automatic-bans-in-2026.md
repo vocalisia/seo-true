@@ -71,15 +71,11 @@ Although AutoModerator YAML config is private, you can infer it:
 
 Example seen on r/marketing (public Wayback excerpt):
 
-```yaml
-
+```
 - author:
-
 combined_karma: "
-- domain: ["medium.com", "linkedin.com/pulse"]
 
-author:
-combined_karma: "The YAML is readable once exposed: that's the key to anticipating and legitimately bypassing.
+The YAML is readable once exposed: that's the key to anticipating and legitimately bypassing.
 
 ## Anti-AutoModerator workflow (safe method in 2026)
 

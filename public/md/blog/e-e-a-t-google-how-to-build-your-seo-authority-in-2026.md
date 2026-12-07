@@ -101,7 +101,7 @@ Each author must have a dedicated page with:
 
 Schema Author example:
 
-```json
+```
 {
 "@context": "https://schema.org",
 "@type": "Person",

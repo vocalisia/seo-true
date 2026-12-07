@@ -66,7 +66,7 @@ Chaque subreddit a son propre seuil minimum de karma + ancienneté de compte. En
 2. Commenter (sans lien) sur les threads "Daily" / "Help me" — 5 commentaires utiles/jour.
 3. Une fois 500 karma atteint, vous pouvez commencer à partager des ressources.
 
-Découvrez aussi notre stratégie de link building complète 2026 qui détaille les méthodes complémentaires de netlinking.
+Découvrez aussi notre [stratégie de link building complète 2026](https://seo-true.com/blog/netlinking-strategie-complete-pour-obtenir-des-backlinks-puissants-2026) qui détaille les méthodes complémentaires de netlinking.
 
 ## 3. AutoModerator : l'ennemi silencieux
 

@@ -76,7 +76,7 @@ Les **balises hreflang** indiquent à Google quelle version linguistique ou rég
 
 Voici un exemple de balise hreflang pour un site en anglais et en français :
 
-```html
+```
 
 ```
 

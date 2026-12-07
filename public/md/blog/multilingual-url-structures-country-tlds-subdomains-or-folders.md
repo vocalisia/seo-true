@@ -129,9 +129,11 @@ Once you’ve chosen your preferred structure, follow these **action steps** to 
 ### 1. Optimize Your Hreflang Tags
 
 Use **hreflang tags** to indicate language and region targeting for each page. For example:
-```html
 
 ```
+
+```
+
 Hreflang tags prevent duplicate content issues and improve user targeting.
 
 ### 2. Configure Geo-Targeting in Google Search Console

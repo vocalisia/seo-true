@@ -172,7 +172,7 @@ Si vous avez plusieurs agences ou intervenez dans plusieurs villes, créez une p
 
 Implémentez le balisage structuré sur votre page d'accueil et pages locales :
 
-```json
+```
 {
 "@context": "https://schema.org",
 "@type": "LocalBusiness",

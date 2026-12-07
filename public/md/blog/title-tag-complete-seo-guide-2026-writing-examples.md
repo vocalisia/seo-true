@@ -24,7 +24,7 @@ Title Tag: Complete SEO Guide 2026 (Writing + Examples)
 
 The title tag is an HTML element defining the title of a web page:
 
-```html
+```
 
 Best CRM Software 2026 - 10 Tools Compared | SiteName
 

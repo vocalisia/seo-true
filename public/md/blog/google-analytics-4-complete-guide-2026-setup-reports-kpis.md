@@ -49,6 +49,7 @@ Google Analytics 4 is Google's web analytics platform built around an event-base
 ### 2. Install the Tag (2 Methods)
 
 **Method A — Google Tag Manager** (recommended):
+
 ```
 GTM → New Tag → Google Analytics: GA4 Configuration
 Measurement ID: G-XXXXXXX
@@ -56,14 +57,14 @@ Trigger: All Pages
 ```
 
 **Method B — Direct gtag.js**:
-```html
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
-<script>
+
+```
+
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-XXXXXXX');
-</script>
+
 ```
 
 ### 3. Verify Installation
@@ -75,7 +76,8 @@ gtag('config', 'G-XXXXXXX');
 ### 4. Consent Mode v2 (Mandatory in EU)
 
 For GDPR compliance in 2026:
-```javascript
+
+```
 gtag('consent', 'default', {
 'analytics_storage': 'denied',
 'ad_storage': 'denied',
@@ -83,6 +85,7 @@ gtag('consent', 'default', {
 'ad_personalization': 'denied'
 });
 ```
+
 Then update to 'granted' upon user consent.
 
 ## The 8 Essential GA4 Reports
@@ -145,7 +148,8 @@ In GA4, conversions are events you mark as important.
 - `contact` (custom event)
 
 For custom conversions, fire the event via GTM or direct gtag:
-```javascript
+
+```
 gtag('event', 'generate_lead', {
 'value': 50,
 'currency': 'USD'

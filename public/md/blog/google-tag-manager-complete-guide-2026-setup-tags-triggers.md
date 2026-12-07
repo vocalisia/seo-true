@@ -49,19 +49,21 @@ GTM is a JavaScript container you install once on your site. From the GTM web in
 
 GTM gives you 2 snippets — both required:
 
-**In `` (as high as possible)**:
-```html
-
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-XXXXXXX');</script>
+**In (as high as possible)**:
 
 ```
 
-**Immediately after `` (for noscript fallback)**:
-```html
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-XXXXXXX');
+
+```
+
+**Immediately after (for noscript fallback)**:
+
+```
 
 ```
 
@@ -191,7 +193,8 @@ Variables hold values you reuse across tags and triggers.
 The dataLayer is a JavaScript array your site pushes events/data into. GTM listens and reacts.
 
 **Push a custom event**:
-```javascript
+
+```
 window.dataLayer = window.dataLayer || [];
 window.dataLayer.push({
 'event': 'form_submit',

@@ -50,7 +50,7 @@ Die technische Implementierung ist der Kern jeder erfolgreichen **internationale
 
 ### Hreflang-Tags im HTML-Head
 
-```html
+```
 
 ```
 

@@ -54,7 +54,7 @@ Un **site bilingue** cible deux langues (par exemple, français et anglais). À 
 
 Les balises **hreflang** indiquent à Google quelle version linguistique afficher pour chaque utilisateur. Par exemple, si votre site propose une version française et une version anglaise, vous devez intégrer des balises telles que :
 
-```html
+```
 
 ```
 

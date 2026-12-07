@@ -36,8 +36,8 @@ Ressource complémentaire : [Référencement Naturel guide complet](https://seo-
 
 ### JSON-LD (recommandé par Google)
 
-```html
-<script type="application/ld+json">
+```
+
 {
 "@context": "https://schema.org",
 "@type": "Article",
@@ -47,14 +47,14 @@ Ressource complémentaire : [Référencement Naturel guide complet](https://seo-
 "name": "Laurent Duplat"
 }
 }
-</script>
+
 ```
 
 **Avantages JSON-LD** : s'ajoute dans le head ou body sans modifier le HTML existant. Facile à maintenir.
 
 ### Microdata
 
-```html
+```
 
 Laurent Duplat
 
@@ -72,7 +72,7 @@ Utilisé principalement pour les articles académiques et gouvernementaux. À é
 
 Pour tous vos articles de blog et actualités. Génère des rich snippets dans Google Discover et Google News.
 
-```json
+```
 {
 "@context": "https://schema.org",
 "@type": "BlogPosting",
@@ -105,7 +105,7 @@ Pour tous vos articles de blog et actualités. Génère des rich snippets dans G
 
 Déclenche les accordéons FAQ directement dans les SERP (CTR +30 % en moyenne).
 
-```json
+```
 {
 "@context": "https://schema.org",
 "@type": "FAQPage",
@@ -132,7 +132,7 @@ Déclenche les accordéons FAQ directement dans les SERP (CTR +30 % en moyenne).
 
 ### 3. Product (e-commerce)
 
-```json
+```
 {
 "@context": "https://schema.org",
 "@type": "Product",
@@ -164,7 +164,7 @@ Essentiel pour le SEO local. Voir la section dédiée dans notre guide [Référe
 
 Affiche les fil d'Ariane dans les SERP (remplace les URLs par un chemin lisible).
 
-```json
+```
 {
 "@context": "https://schema.org",
 "@type": "BreadcrumbList",
@@ -195,7 +195,7 @@ Affiche les fil d'Ariane dans les SERP (remplace les URLs par un chemin lisible)
 
 Pour les tutoriels et guides étape par étape.
 
-```json
+```
 {
 "@context": "https://schema.org",
 "@type": "HowTo",
@@ -222,7 +222,7 @@ Ressource liée : [Google Tag Manager guide](https://seo-true.com/blog/google-ta
 
 ### Sur Next.js
 
-```tsx
+```
 // app/blog/[slug]/page.tsx
 export default function BlogPost({ article }) {
 const schema = {
@@ -235,11 +235,8 @@ const schema = {
 
 return (
 <>
-<script
-type="application/ld+json"
-dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-/>
-{/*contenu*/}
+
+{/* contenu */}
 
 );
 }

@@ -57,7 +57,7 @@ Voici quelques erreurs fréquentes qui limitent le potentiel international des s
 
 Les balises **hreflang** indiquent à Google quelles versions de vos pages doivent être affichées dans chaque langue ou région. Par exemple, si vous souhaitez cibler la France, le Royaume-Uni et l’Allemagne, vos balises pourraient ressembler à ceci :
 
-```html
+```
 
 ```
 
@@ -139,16 +139,6 @@ Bien référencer un site en anglais depuis un .fr : astuces multirégionales
 
 SEO-Trueseo
 
-Link Building 2026 : Stratégie Complète pour Obtenir des Backlinks
-
-Link Building 2026 : Stratégie Complète pour Obtenir des Backlinks
-
-2026-04-28
-
-[SEO-TrueseoLink Building 2026 : Stratégie Complète pour Obtenir des BacklinksLink Building](https://seo-true.com/blog/link-building-2025-strategie-complete-pour-obtenir-des-backlinks)
-
-SEO-Trueseo
-
 SEO multilingue : 12 étapes pour réussir votre stratégie internationale
 
 SEO multilingue : 12 étapes pour réussir votre stratégie internationale
@@ -156,6 +146,16 @@ SEO multilingue : 12 étapes pour réussir votre stratégie internationale
 2025-04-03
 
 [SEO-TrueseoSEO multilingue : 12 étapes pour réussir votre stratégie internationaleSEO mult](https://seo-true.com/blog/seo-multilingue-12-etapes-pour-reussir-votre-strategie-internationale)
+
+SEO-Trueseo
+
+Référencement site multilingue : guide complet avec exemples Decathlon et Nina Ricci
+
+Référencement site multilingue : guide complet avec exemples Decathlon et Nina Ricci
+
+2025-04-04
+
+[SEO-TrueseoRéférencement site multilingue : guide complet avec exemples Decathlon et Nina ](https://seo-true.com/blog/referencement-site-multilingue-guide-complet-avec-exemples-decathlon-et-nina-ricci)
 
 ## Renforcer votre SEO avec une méthode vérifiable
 

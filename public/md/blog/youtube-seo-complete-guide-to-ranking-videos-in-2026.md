@@ -87,6 +87,7 @@ See [YouTube Video Title Templates](https://seo-true.com/blog/titre-de-video-you
 YouTube descriptions can be up to 5000 characters. The first 150 are critical (visible without "Show more").
 
 **Structure**:
+
 ```
 [Hook 1-2 lines repeating value prop]
 
@@ -99,9 +100,7 @@ YouTube descriptions can be up to 5000 characters. The first 150 are critical (v
 ...
 
 📚 RESOURCES MENTIONED
-
 - Resource 1: [link]
-
 - Resource 2: [link]
 
 🎯 ABOUT THIS CHANNEL

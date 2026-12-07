@@ -71,15 +71,11 @@ Bien que la config YAML d'AutoModerator soit privée, on peut la déduire :
 
 Exemple de configuration vue sur r/marketing (extrait public Wayback) :
 
-```yaml
-
+```
 - author:
-
 combined_karma: "
-- domain: ["medium.com", "linkedin.com/pulse"]
 
-author:
-combined_karma: "Le YAML est lisible une fois exposé : c'est la clé pour anticiper et bypasser légitimement.
+Le YAML est lisible une fois exposé : c'est la clé pour anticiper et bypasser légitimement.
 
 ## Workflow anti-AutoModerator (méthode safe en 2026)
 

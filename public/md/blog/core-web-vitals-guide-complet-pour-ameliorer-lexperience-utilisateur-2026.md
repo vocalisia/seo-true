@@ -52,7 +52,7 @@ Le LCP est le temps nécessaire pour afficher l'élément le plus grand visible 
 
 ### Comment diagnostiquer le LCP
 
-```bash
+```
 # PageSpeed Insights (données terrain + labo)
 https://pagespeed.web.dev/
 
@@ -73,9 +73,7 @@ npx lighthouse https://votre-site.com --only-categories=performance
 
 **Optimiser les images hero**
 
-```html
-
-Description
+```
 
 ```
 
@@ -89,9 +87,10 @@ Description
 
 **Éliminer les render-blocking resources**
 
-```html
+```
 
-<script src="/app.js" defer></script>
+/* Critical CSS ici */
+
 ```
 
 ## INP — Interaction to Next Paint
@@ -113,7 +112,7 @@ Une interaction = le délai entre le moment où l'utilisateur agit et le moment 
 
 **Identifier les Long Tasks**
 
-```javascript
+```
 // PerformanceObserver pour détecter les Long Tasks
 const observer = new PerformanceObserver((list) => {
 for (const entry of list.getEntries()) {
@@ -125,7 +124,7 @@ observer.observe({ type: 'longtask', buffered: true });
 
 **Décomposer les tâches lourdes**
 
-```javascript
+```
 // Avant : bloque le thread
 function heavyTask() {
 // 300ms de calcul synchrone
@@ -142,7 +141,7 @@ await scheduler.yield(); // cède le contrôle au navigateur
 
 **Charger les third-party scripts en différé**
 
-```javascript
+```
 // Charger l'analytics seulement après interaction utilisateur
 document.addEventListener('click', () => {
 loadScript('https://analytics.example.com/script.js');
@@ -169,9 +168,7 @@ Score CLS = impact fraction × distance fraction
 
 **Toujours définir les dimensions des images**
 
-```html
-
-...
+```
 
 .image-container {
 aspect-ratio: 16/9;
@@ -181,20 +178,20 @@ width: 100%;
 
 **Réserver l'espace pour les pubs**
 
-```css
+```
 .ad-container {
-min-height: 250px; /*hauteur minimale réservée*/
+min-height: 250px; /* hauteur minimale réservée */
 width: 300px;
 }
 ```
 
 **Font display swap**
 
-```css
+```
 @font-face {
 font-family: 'MaPolice';
 src: url('/fonts/mapolice.woff2') format('woff2');
-font-display: swap; /*affiche la police système en attendant*/
+font-display: swap; /* affiche la police système en attendant */
 }
 ```
 
@@ -222,7 +219,7 @@ Google utilise les données terrain (CrUX) pour le ranking, pas les données de 
 
 ### Monitoring en production
 
-```javascript
+```
 // web-vitals library (Google)
 import { onCLS, onINP, onLCP } from 'web-vitals';
 

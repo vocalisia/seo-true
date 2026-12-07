@@ -96,7 +96,7 @@ To avoid confusion for search engines, make sure your hreflang tags are:
 
 For instance, if you target both Spanish speakers in Spain and Mexico, your hreflang tags might look like this:
 
-```html
+```
 
 ```
 

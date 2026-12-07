@@ -82,9 +82,11 @@ Les balises hreflang doivent être intégrées dans le code HTML ou le sitemap X
 
 1. Identifiez toutes les versions linguistiques et régionales de vos pages.
 2. Ajoutez une balise hreflang pour chaque version. Exemple :
-```html
 
 ```
+
+```
+
 3. Testez vos balises avec des outils comme **Google Search Console** ou **Ahrefs**.
 
 ### Structuration des URL

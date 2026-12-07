@@ -68,14 +68,14 @@ Vérifiez :
 
 C'est l'approche recommandée par Google. Un seul code HTML, le CSS s'adapte via media queries.
 
-```css
-/*Mobile-first CSS*/
+```
+/* Mobile-first CSS */
 .container {
 width: 100%;
 padding: 0 16px;
 }
 
-/*Desktop*/
+/* Desktop */
 @media (min-width: 768px) {
 .container {
 max-width: 1200px;
@@ -95,7 +95,8 @@ margin: 0 auto;
 Le contenu mobile doit être identique au desktop. Google ne pénalise plus le contenu masqué en accordéon sur mobile — mais il doit être présent dans le DOM.
 
 **Vérification** :
-```bash
+
+```
 # Comparer le DOM mobile vs desktop
 curl -A "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Mobile Safari/537.36" https://votre-site.com/page | grep -c ""
 
@@ -123,21 +124,21 @@ Cibles pour mobile (PageSpeed Insights) :
 **Actions prioritaires** :
 
 **Images** :
-```html
 
-Description
+```
+
 ```
 
 **Polices** :
-```html
+
+```
 
 ```
 
 **JavaScript** :
-```html
 
-<script src="/analytics.js" defer></script>
-<script src="/chat.js" async></script>
+```
+
 ```
 
 ### 4. UX mobile : les règles Google
@@ -149,9 +150,11 @@ Google évalue l'UX mobile avec ces critères :
 **Taille de la police** : minimum 16px pour le texte courant. Pas de zoom requis pour lire.
 
 **Viewport configuré** :
-```html
 
 ```
+
+```
+
 Sans ce meta tag, Google ne considère pas votre site comme mobile-friendly.
 
 **Pas d'interstitiels intrusifs** :
@@ -168,12 +171,13 @@ Sans ce meta tag, Google ne considère pas votre site comme mobile-friendly.
 
 **Open Graph pour les partages mobile** (WhatsApp, Facebook, iMessage) :
 
-```html
+```
 
 ```
 
 **Apple-specific** :
-```html
+
+```
 
 ```
 

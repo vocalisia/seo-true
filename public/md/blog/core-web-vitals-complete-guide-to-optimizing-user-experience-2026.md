@@ -52,7 +52,7 @@ LCP is the time needed to render the largest visible element in the viewport:
 
 ### How to Diagnose LCP
 
-```bash
+```
 # PageSpeed Insights (field + lab data)
 https://pagespeed.web.dev/
 
@@ -72,17 +72,16 @@ npx lighthouse https://your-site.com --only-categories=performance
 
 **Optimize hero images**
 
-```html
-
-Description
+```
 
 ```
 
 **Eliminate render-blocking resources**
 
-```html
+```
 
-<script src="/app.js" defer></script>
+/* Critical CSS here */
+
 ```
 
 ## INP — Interaction to Next Paint
@@ -104,7 +103,7 @@ An interaction = the delay between when the user acts and when the browser displ
 
 **Break up heavy tasks**
 
-```javascript
+```
 // Before: blocks the thread
 function heavyTask() {
 // 300ms synchronous computation
@@ -125,9 +124,7 @@ await scheduler.yield(); // hand control back to browser
 
 **Always define image dimensions**
 
-```html
-
-...
+```
 
 .image-container {
 aspect-ratio: 16/9;
@@ -137,7 +134,7 @@ width: 100%;
 
 **Font display swap**
 
-```css
+```
 @font-face {
 font-family: 'MyFont';
 src: url('/fonts/myfont.woff2') format('woff2');

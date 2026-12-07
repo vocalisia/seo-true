@@ -24,7 +24,7 @@ Balise Title : Guide Complet SEO 2026 (Rédaction + Exemples)
 
 La **balise title** est un élément HTML dans le head de chaque page web qui définit le titre de la page pour les navigateurs et les moteurs de recherche :
 
-```html
+```
 Balise Title : Guide Complet SEO 2026 | SEO-True
 ```
 

@@ -100,7 +100,7 @@ Un LLM peut connaitre votre marque, votre site, vos reseaux sociaux — mais s'i
 
 L'entity disambiguation resout ce probleme via le champ `sameAs` dans votre schema Organization :
 
-```json
+```
 {
 "@context": "https://schema.org",
 "@type": "Organization",
@@ -143,17 +143,13 @@ Format recommande :
 
 ```
 # Nom de votre site
-
 > Description courte de votre expertise
 
 ## Pages prioritaires
-
 - [Accueil](https://votresite.com/) : Resume de l'offre
-
 - [Blog](https://votresite.com/blog) : Articles et guides
 
 ## Domaine d'expertise
-
 SEO, referencement naturel, optimisation Google 2026
 ```
 

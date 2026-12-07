@@ -47,7 +47,8 @@ One of the most critical steps in multiregional SEO is ensuring your website is 
 Implementing **hreflang tags** is essential for signaling the language and region of your content to search engines. These tags tell Google which version of your website to show to users based on their location and language preferences.
 
 For example:
-```html
+
+```
 
 ```
 

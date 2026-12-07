@@ -1,6 +1,6 @@
-# SEO-True 2026 : Automatisation SEO IA | Backlinks DA 40+
+# SEO-True : préparation et publication de contenus SEO IA
 
-> Générez des articles SEO haute autorité en 2 minutes avec l'IA. Publiés sur domaines DA 40-60+, backlinks puissants inclus. À partir de 17€/mois.
+> Préparez et publiez des contenus SEO avec l’IA, puis vérifiez leur adoption dans Google. À partir de 17€/mois.
 
 Source: https://seo-true.com/
 
@@ -83,57 +83,6 @@ Recevez votre premier article SEO haute autorité gratuitement.
 ## C'est parti !
 
 Votre article SEO haute autorité est en cours de génération. Vous recevrez un email dans les 48h.
-
-## ⚙️ Admin
-
-🔐
-
-0
-
-Total
-
-0
-
-Published
-
-0
-
-Drafts
-
-Titre de l'article *
-
-60 caractères max pour le SEO optimal
-
-Catégorie
-
-Statut
-
-Mots-clés SEO
-
-Meta description *
-0/160
-
-140?'#f87171':this.value.length>100?'#fbbf24':'#34d399'"
-class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-indigo-500 resize-none">
-
-Image URL (optionnel)
-
-Contenu (Markdown)
-
-🔗 **Backlinks automatiques** vers
-[Vocalis.pro](https://www.vocalis.pro/) &
-[Vocalis Blog](https://www.vocalis.blog/)
-(optionnel)
-
-📅
-
-### Auto-publish schedule
-
-Set up automatic daily publishing for your SEO blog
-
-Time
-
-Frequency
 
 ## Mentions légales
 

@@ -150,7 +150,7 @@ Profound et SEO Clarity sont des outils Enterprise excellents dans leurs domaine
 
 - **Prix accessible** — à partir de 0 € (premier article gratuit, sans CB)
 
-- **Résultats en 24-72h** — les articles sont indexés rapidement grâce à IndexNow
+- **Suivi après publication** — vérifiez l'exploration et l'indexation dans Search Console ; le délai varie selon les pages
 
 Pour les équipes qui cherchent spécifiquement à automatiser leur workflow de contenu SEO, consultez notre [guide SEO content automation 2026](https://seo-true.com/blog/seo-content-automation-guide-complet-2026).
 

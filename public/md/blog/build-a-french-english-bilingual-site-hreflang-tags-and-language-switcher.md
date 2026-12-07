@@ -54,9 +54,11 @@ Hreflang tags are HTML attributes that tell search engines which language and re
 
 1. **Identify language and region codes**: Use ISO 639-1 codes for languages (e.g., "fr" for French and "en" for English) and ISO 3166-1 alpha-2 codes for regions (e.g., "FR" for France, "CA" for Canada).
 2. **Add hreflang tags to your HTML**: Insert tags into the `` section of your pages. For example:
-```html
 
 ```
+
+```
+
 3. **Use XML sitemaps**: If your site has hundreds of pages, include hreflang attributes in your XML sitemap for easier management.
 4. **Test your implementation**: Tools like **Google Search Console** or **Ahrefs Site Audit** can help verify hreflang tag accuracy.
 

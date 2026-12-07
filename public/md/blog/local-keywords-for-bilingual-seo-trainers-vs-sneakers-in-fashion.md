@@ -90,7 +90,7 @@ Hreflang tags signal to Google which language and region your content is intende
 
 For example:
 
-```html
+```
 
 ```
 

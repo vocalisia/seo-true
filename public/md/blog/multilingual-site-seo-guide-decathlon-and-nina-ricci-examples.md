@@ -44,7 +44,7 @@ Brands like Decathlon excel because they combine both strategies. Their French w
 
 Hreflang tags are the backbone of multilingual SEO. They signal to search engines which language and region a specific page targets. For example:
 
-```html
+```
 
 ```
 
@@ -106,14 +106,14 @@ For example:
 
 Structured data helps search engines understand your content better. Use schema.org markup to specify language and region. For example:
 
-```html
-<script type="application/ld+json">
+```
+
 {
 "@context": "https://schema.org",
 "@type": "WebPage",
 "inLanguage": "fr-FR"
 }
-</script>
+
 ```
 
 ---

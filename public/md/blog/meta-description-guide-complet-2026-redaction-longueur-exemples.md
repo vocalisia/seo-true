@@ -24,7 +24,7 @@ Meta Description : Guide Complet 2026 (Rédaction, Longueur, Exemples)
 
 La **meta description** est une balise HTML dans le head d'une page web qui fournit un résumé court du contenu de la page. Elle apparaît généralement sous le titre bleu dans les résultats Google — mais pas toujours : Google peut choisir d'afficher un extrait de votre contenu à la place.
 
-```html
+```
 
 ```
 

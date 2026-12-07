@@ -36,8 +36,8 @@ Related resource: [Complete SEO Guide 2026](https://seo-true.com/blog/referencem
 
 ### JSON-LD (Recommended by Google)
 
-```html
-<script type="application/ld+json">
+```
+
 {
 "@context": "https://schema.org",
 "@type": "Article",
@@ -47,7 +47,7 @@ Related resource: [Complete SEO Guide 2026](https://seo-true.com/blog/referencem
 "name": "Richard Cohen"
 }
 }
-</script>
+
 ```
 
 **JSON-LD advantages**: added in head or body without modifying existing HTML. Easy to maintain.
@@ -60,7 +60,7 @@ Related resource: [Complete SEO Guide 2026](https://seo-true.com/blog/referencem
 
 For all blog articles and news. Generates rich snippets in Google Discover and Google News.
 
-```json
+```
 {
 "@context": "https://schema.org",
 "@type": "BlogPosting",
@@ -80,7 +80,7 @@ For all blog articles and news. Generates rich snippets in Google Discover and G
 
 Triggers FAQ accordions directly in SERPs (average CTR +30%).
 
-```json
+```
 {
 "@context": "https://schema.org",
 "@type": "FAQPage",
@@ -101,7 +101,7 @@ Triggers FAQ accordions directly in SERPs (average CTR +30%).
 
 Displays breadcrumbs in SERPs (replaces URLs with readable paths).
 
-```json
+```
 {
 "@context": "https://schema.org",
 "@type": "BreadcrumbList",
@@ -126,7 +126,7 @@ Displays breadcrumbs in SERPs (replaces URLs with readable paths).
 
 For tutorials and step-by-step guides.
 
-```json
+```
 {
 "@context": "https://schema.org",
 "@type": "HowTo",
@@ -146,7 +146,7 @@ Related resource: [Google Tag Manager Guide](https://seo-true.com/blog/google-ta
 
 ## Implementing Structured Data on Next.js
 
-```tsx
+```
 export default function BlogPost({ article }) {
 const schema = {
 "@context": "https://schema.org",
@@ -158,10 +158,6 @@ const schema = {
 
 return (
 <>
-<script
-type="application/ld+json"
-dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-/>
 
 );
 }

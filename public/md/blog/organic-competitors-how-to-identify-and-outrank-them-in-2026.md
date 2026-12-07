@@ -46,7 +46,7 @@ Each cluster has different competitive dynamics and requires a different strateg
 Start with keyword-level competitor identification rather than domain-level:
 
 1. List your 20 most important target keywords
-2. For each keyword, search Google (incognito) and record positions 1-5
+2. For each keyword, record the country, language, device, date and positions 1-5 in a current Google results sample. Incognito mode does not remove location or all contextual differences.
 3. Create a matrix: keywords as rows, competing domains as columns, position as the cell value
 
 After 20 keywords, look at which domains appear most frequently in the top 5. These are your core organic competitors — the sites you need to understand and outperform.
@@ -57,7 +57,7 @@ After 20 keywords, look at which domains appear most frequently in the top 5. Th
 
 - **Ahrefs Competing Domains** adds a visual keyword overlap map
 
-- **Google Search Console** → Performance → Compare two date ranges to see if competitors are gaining on you (check if your impressions are declining while positions hold — that often signals a competitor is stealing clicks with richer SERP features)
+- **Google Search Console** → Performance → Compare two date ranges for your own property, keeping search type, page, query, country and device filters comparable. This report does not reveal competitors’ clicks or impressions. A change in your impressions alone does not identify a competitor or prove that richer search features caused the change. [Google explains the report’s scope](https://support.google.com/webmasters/answer/7576553?hl=en).
 
 ## Step 2: Analyze What Makes Them Rank
 
@@ -89,7 +89,7 @@ Use Ahrefs or Semrush to analyze:
 
 - Link velocity (are they gaining or losing links?)
 
-The backlink gap between you and a competitor is the single most important factor in how long it will take to outrank them. For a site with 500 referring domains vs. your 50, you're not going to catch up in 90 days — but you can target their long-tail keywords while you build authority.
+Referring-domain counts and third-party authority scores are diagnostic inputs, not a ranking formula or a timetable. Compare the relevance and quality of individual links alongside the page’s usefulness, query intent and other signals. A count such as 500 versus 50 does not establish whether or when one page can outrank another.
 
 For detailed backlink analysis, see [Backlink Checker guide](https://seo-true.com/blog/backlink-checker-10-best-tools-to-analyze-your-link-profile-2026).
 
@@ -103,7 +103,7 @@ Run competitor URLs through PageSpeed Insights:
 
 - Schema markup types they use
 
-If their pages are technically superior, even equal content will rank below them. Technical parity is the minimum — outranking requires technical advantage or other compensating factors.
+Better technical metrics do not establish which page will rank higher. Google considers many signals and can show more relevant content even when its page experience is weaker. Use performance measurements to improve usability; do not treat a Core Web Vitals score as a ranking guarantee. [Google’s page-experience guidance](https://developers.google.com/search/docs/appearance/page-experience) explains this distinction.
 
 ### On-Page Optimization
 
@@ -111,7 +111,7 @@ Manually inspect their highest-traffic pages:
 
 - Is the primary keyword in the title, H1, and first paragraph?
 
-- Do they use FAQ schema (earning People Also Ask boxes)?
+- Do their visible answers address the questions readers actually ask? FAQ markup does not guarantee a People Also Ask placement.
 
 - How deeply do they use semantic/LSI keywords?
 
@@ -127,7 +127,7 @@ Every organic competitor has vulnerabilities. Common weaknesses to exploit:
 
 **Missing content clusters**: A competitor ranking for the head term may have no cluster articles covering long-tail variations. Capture those long-tail rankings first, build authority in the topic, then challenge their head term position.
 
-**Schema gaps**: A competitor without FAQ schema on an informational page is missing People Also Ask real estate. Adding FAQ schema to your competing article gives you a SERP feature they don't have.
+**Answer gaps**: Inspect whether competing pages leave a relevant reader question unanswered, then provide a clear, sourced answer when it belongs on your page. Do not count absent FAQ markup as a missed People Also Ask placement. Google discontinued FAQ rich results from May 7, 2026; that feature and People Also Ask are distinct. See the [Google Search documentation changelog](https://developers.google.com/search/updates#removing-faq-rich-result).
 
 **Poor Core Web Vitals**: If a competitor ranks above you but their LCP is 5 seconds and yours is 2 seconds, fixing your page speed is a direct competitive advantage.
 
@@ -149,7 +149,7 @@ With a full competitor analysis, your outranking strategy becomes specific rathe
 
 - Target long-tail variations of the head term first to build topical authority
 
-- Add FAQ schema for featured snippet opportunities in PAA boxes
+- Answer relevant reader questions clearly, without promising a featured snippet or People Also Ask placement from schema markup
 
 **For keyword clusters dominated by high-authority aggregators (Forbes, HubSpot, etc.)**:
 

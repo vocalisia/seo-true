@@ -52,14 +52,14 @@ Go to [search.google.com/test/mobile-friendly](https://search.google.com/test/mo
 
 Google's recommended approach. Single HTML codebase, CSS adapts via media queries.
 
-```css
-/*Mobile-first CSS*/
+```
+/* Mobile-first CSS */
 .container {
 width: 100%;
 padding: 0 16px;
 }
 
-/*Desktop*/
+/* Desktop */
 @media (min-width: 768px) {
 .container {
 max-width: 1200px;
@@ -96,9 +96,7 @@ Mobile targets (PageSpeed Insights):
 
 **Priority actions**:
 
-```html
-
-Description
+```
 
 ```
 
@@ -120,7 +118,7 @@ Description
 
 **Open Graph for mobile sharing** (WhatsApp, Facebook, iMessage):
 
-```html
+```
 
 ```
 

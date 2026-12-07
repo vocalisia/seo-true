@@ -103,7 +103,7 @@ Chaque auteur doit avoir une page dédiée avec :
 
 Exemple de schema Author :
 
-```json
+```
 {
 "@context": "https://schema.org",
 "@type": "Person",

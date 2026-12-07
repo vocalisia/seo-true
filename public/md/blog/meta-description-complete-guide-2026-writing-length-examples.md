@@ -24,7 +24,7 @@ Meta Description: Complete Guide 2026 (Writing, Length, Examples)
 
 The meta description is an HTML attribute in your page's ``:
 
-```html
+```
 
 ```
 

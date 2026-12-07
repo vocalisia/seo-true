@@ -68,7 +68,7 @@ Format : structurer la réponse en tableau ou liste comparative.
 J'ai comparé [solution A] vs [solution B] sur [critère] pendant [période]. Résultats :
 
 | Critère | A | B |
-| --- | --- | --- |
+|---|---|---|
 | [métrique 1] | X | Y |
 | [métrique 2] | X | Y |
 | [métrique 3] | X | Y |
@@ -103,11 +103,8 @@ Format : raconter un échec personnel + leçons.
 Histoire vraie : j'ai brûlé [montant temps/argent] sur [approche] avant de comprendre [insight].
 
 Ce que j'aurais dû faire :
-
 - [action 1]
-
 - [action 2]
-
 - [action 3]
 
 Si ça peut éviter à quelqu'un de faire la même erreur, j'ai détaillé tout le processus ici : [LINK].
@@ -141,11 +138,8 @@ Format : recommander un outil/ressource (le vôtre, naturellement contextualisé
 Pour ce problème spécifique, j'utilise [outil/méthode] qui m'a fait gagner [bénéfice quantifié].
 
 Les 3 features qui font la différence :
-
 - [feature 1]
-
 - [feature 2]
-
 - [feature 3]
 
 Pas affilié [SI vous l'êtes, dire honnêtement] mais c'est le seul qui m'a vraiment résolu [problème]. Lien : [LINK].

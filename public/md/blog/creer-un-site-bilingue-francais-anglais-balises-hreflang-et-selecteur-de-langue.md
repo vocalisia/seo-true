@@ -56,7 +56,7 @@ Prenons l’exemple de **Decathlon**, qui propose un site multilingue parfaiteme
 
 La balise hreflang est un attribut HTML qui indique aux moteurs de recherche la langue et la région ciblées par une page. Par exemple :
 
-```html
+```
 
 ```
 

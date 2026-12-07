@@ -64,11 +64,11 @@ Voor een **hreflang Nederlandse websites** strategie raden we aan altijd de voll
 
 ### Praktisch voorbeeld: Hreflang voor NL en BE
 
-```html
+```
 
 ```
 
-De `x-default` tag is verplicht en geeft aan welke pagina Google moet tonen als geen van de andere versies overeenkomt met de gebruiker.
+De `x-default` tag is optioneel en geeft een terugvalpagina aan voor gebruikers van wie de taalinstellingen niet overeenkomen met de opgegeven taalversies.
 
 ---
 
@@ -90,7 +90,7 @@ Merken zoals **Zalando** en **H&M** gebruiken submappen voor hun Europese markte
 
 Je kunt hreflang toevoegen via:
 
-1. **HTML ``**: Direct in de broncode van elke pagina
+1. **HTML **: Direct in de broncode van elke pagina
 2. **HTTP-headers**: Ideaal voor PDF's en niet-HTML bestanden
 3. **XML-sitemap**: Meest schaalbare optie voor grote websites
 
@@ -122,9 +122,9 @@ Zelfs ervaren SEO-specialisten maken fouten bij de implementatie van hreflang vo
 
 `hreflang="nl"` is te vaag als je specifiek Nederland of België wilt targeten. Gebruik altijd `nl-NL` of `nl-BE` voor **internationale SEO** doeleinden.
 
-### Fout 2: Vergeten van x-default
+### 2. Optionele terugvalpagina met x-default
 
-Zonder `x-default` weet Google niet welke pagina de fallback is voor gebruikers buiten je doelregio's. Dit kan leiden tot inconsistente weergave in zoekresultaten.
+Met `x-default` kun je een terugvalpagina aanwijzen voor gebruikers van wie de taalinstellingen niet overeenkomen met je opgegeven taalversies. Deze annotatie is optioneel; gebruik haar wanneer zo'n terugvalpagina past bij je website.
 
 ### Fout 3: Verschillende URL's in sitemap en HTML
 
@@ -174,7 +174,7 @@ De belangrijkste punten om te onthouden:
 
 - Gebruik altijd `nl-NL` en `nl-BE` in plaats van alleen `nl`
 
-- Vergeet de `x-default` tag nooit
+- Overweeg `x-default` voor een passende terugvalpagina
 
 - Zorg voor bidirectionele verwijzingen
 

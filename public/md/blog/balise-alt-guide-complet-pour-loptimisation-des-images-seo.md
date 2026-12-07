@@ -24,8 +24,8 @@ Balise Alt : Guide Complet pour l'Optimisation des Images SEO
 
 La balise alt est un attribut HTML de la balise img :
 
-```html
-Guide SEO 2026 : schéma des 4 piliers du référencement naturel
+```
+
 ```
 
 Ses 3 fonctions :

@@ -68,7 +68,7 @@ Format: structure the answer as a table or comparison list.
 I compared [solution A] vs [solution B] on [criterion] over [period]. Results:
 
 | Criterion | A | B |
-| --- | --- | --- |
+|---|---|---|
 | [metric 1] | X | Y |
 | [metric 2] | X | Y |
 | [metric 3] | X | Y |
@@ -103,11 +103,8 @@ Format: tell a personal failure + lessons.
 True story: I burned [time/money amount] on [approach] before understanding [insight].
 
 What I should have done:
-
 - [action 1]
-
 - [action 2]
-
 - [action 3]
 
 If this saves someone the same mistake, I detailed the whole process here: [LINK].
@@ -141,11 +138,8 @@ Format: recommend a tool/resource (yours, naturally contextualized).
 For this specific problem, I use [tool/method] which saved me [quantified benefit].
 
 The 3 features that make the difference:
-
 - [feature 1]
-
 - [feature 2]
-
 - [feature 3]
 
 Not affiliated [IF you are, say so honestly] but it's the only one that actually solved [problem] for me. Link: [LINK].

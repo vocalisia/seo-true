@@ -46,7 +46,7 @@ Les anglophones s’attendent à trouver des contenus écrits dans un anglais na
 
 Les balises **hreflang** indiquent à Google la langue et la région ciblées de chaque page de votre site. Par exemple, si vous avez une page destinée aux anglophones américains, elle devrait inclure une balise comme :
 
-```html
+```
 
 ```
 
