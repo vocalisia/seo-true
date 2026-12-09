@@ -12,7 +12,6 @@ Disallow: /_next/
 Disallow: /sign-in
 Disallow: /sign-up
 Disallow: /order/success
-Crawl-delay: 1
 
 # Googlebot — explicit allow, no crawl-delay (Google ignores it anyway)
 User-agent: Googlebot

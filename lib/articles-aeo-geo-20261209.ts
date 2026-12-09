@@ -129,5 +129,69 @@ export const aeoGeoArticles20261209: Article[] = [
         "answer": "Seulement si elle est relue et utile au lecteur."
       }
     ]
+  },
+  {
+    "id": 930005,
+    "title": "Mesurer ses citations dans ChatGPT, Perplexity et Gemini",
+    "seoTitle": "Mesurer ses citations dans ChatGPT, Perplexity et Gemini",
+    "slug": "mesurer-citations-ia-chatgpt-perplexity-gemini-2026",
+    "category": "SEO",
+    "status": "published",
+    "lang": "fr",
+    "keywords": "GEO, SEO IA",
+    "meta": "Protocole simple pour suivre si votre site est cité par les assistants IA : questions fixes, relevés datés, lecture de la tendance.",
+    "image": "/images/generated/seo-true-ai-analytics.png",
+    "imageAlt": "Visuel éditorial SEO-True : Mesurer ses citations dans ChatGPT, Perplexity et Gemini",
+    "body": "> **Réponse courte :** Pour mesurer vos citations dans les assistants IA, fixez une liste de questions, interrogez les mêmes assistants à intervalle régulier et consignez pour chaque réponse si votre page est citée, par quelle source concurrente elle est remplacée et avec quelle formulation. Seule la tendance sur plusieurs relevés est exploitable.\n\n## Pourquoi un protocole\n\nUne réponse générée change d'une session à l'autre, selon la formulation, l'historique et la date. Une capture isolée ne prouve donc rien. Un protocole fixe rend les relevés comparables.\n\n## Construire la liste de questions\n\n1. Partez des requêtes de Search Console qui ont des impressions et sont formulées comme des questions.\n2. Ajoutez les questions posées par vos clients en rendez-vous ou par e-mail.\n3. Gardez entre quinze et vingt-cinq questions, réparties sur les pages que vous voulez voir citées.\n4. Ne changez pas la liste en cours de période : ajoutez les nouvelles questions dans une série séparée.\n\n## Réaliser les relevés\n\nUtilisez les mêmes assistants, la même langue, un compte sans personnalisation forte et le même jour du mois. Pour chaque question, notez dans un tableau : date, assistant, réponse citée ou non, URL citée, sources concurrentes, extrait de formulation. Conservez la capture ou le texte de la réponse.\n\n## Lire les résultats\n\n- **Cité** : vérifiez que l'extrait correspond à la réponse que vous avez écrite.\n- **Non cité, concurrent cité** : comparez la structure de leur page à la vôtre (réponse directe, source, date).\n- **Non cité, aucune source** : la question est peut-être mal posée ou trop large.\n\nComparez sur au moins trois relevés avant de conclure, et ne modifiez qu'une variable à la fois sur la page concernée.\n\n## Croiser avec les données de votre site\n\nSurveillez dans vos journaux et vos statistiques le trafic de référence provenant des assistants, les impressions Search Console des mêmes requêtes et l'évolution des clics. Ces données ne prouvent pas la citation, mais elles aident à repérer un effet.\n\n## À lire aussi\n\n- [GEO : checklist pour être cité par ChatGPT, Gemini et Perplexity](/blog/geo-generative-engine-optimization-checklist-2026)\n- [AEO : optimiser un site pour les moteurs de réponses en 2026](/blog/aeo-answer-engine-optimization-guide-2026)",
+    "date": "2026-12-09",
+    "updatedDate": "2026-12-09",
+    "views": 0,
+    "noindex": false,
+    "faq": [
+      {
+        "question": "Peut-on automatiser les relevés ?",
+        "answer": "Oui pour la collecte, à condition de respecter les conditions d'usage de chaque service. La lecture des résultats reste humaine."
+      },
+      {
+        "question": "Combien de questions faut-il suivre ?",
+        "answer": "Quinze à vingt-cinq suffisent pour voir une tendance sans multiplier le travail."
+      },
+      {
+        "question": "Une citation garantit-elle du trafic ?",
+        "answer": "Non. Une citation peut apporter peu de clics ; mesurez aussi les visites et les conversions."
+      }
+    ]
+  },
+  {
+    "id": 930006,
+    "title": "robots.txt et robots IA : quoi autoriser en 2026",
+    "seoTitle": "robots.txt et robots IA : quoi autoriser en 2026",
+    "slug": "robots-txt-robots-ia-que-autoriser-2026",
+    "category": "SEO",
+    "status": "published",
+    "lang": "fr",
+    "keywords": "GEO, SEO IA",
+    "meta": "Distinguer robots de recherche et robots d'entraînement, écrire des règles lisibles et contrôler l'accès réel dans les journaux serveur.",
+    "image": "/images/generated/seo-true-ai-analytics.png",
+    "imageAlt": "Visuel éditorial SEO-True : robots.txt et robots IA : quoi autoriser en 2026",
+    "body": "> **Réponse courte :** Un robots.txt doit distinguer les robots qui alimentent la recherche et les citations des robots qui collectent des données d'entraînement. Autorisez les premiers si vous souhaitez être cité, décidez pour les seconds selon votre politique éditoriale, puis vérifiez dans les journaux que les règles sont réellement appliquées.\n\n## Deux familles de robots\n\n- **Robots de recherche et de réponse** : ils explorent les pages pour les afficher ou les citer dans un service de recherche ou un assistant.\n- **Robots d'entraînement** : ils collectent du contenu pour entraîner des modèles.\n\nChaque éditeur documente ses noms d'agents utilisateur ; consultez la documentation officielle avant d'écrire une règle, car ces noms évoluent.\n\n## Écrire des règles lisibles\n\n```text\nUser-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /dashboard/\n\nUser-agent: GPTBot\nDisallow: /prive/\n\nSitemap: https://example.com/sitemap.xml\n```\n\nUne règle par agent, des chemins explicites, un seul groupe par agent et le sitemap déclaré en bas. Évitez les règles contradictoires entre le groupe général et un groupe spécifique : un agent suit le groupe qui le désigne et ignore le groupe général.\n\n## Ce que robots.txt ne fait pas\n\nIl n'empêche pas une page d'être indexée si d'autres pages la lient, il ne protège pas un contenu confidentiel et il n'est pas respecté par tous les robots. Pour retirer une page de l'index, utilisez une directive noindex accessible aux robots ; pour protéger un contenu, utilisez une authentification.\n\n## Le délai d'exploration\n\nLa directive crawl-delay n'est pas prise en compte par Google. Si le serveur souffre, traitez la cause (cache, performance) plutôt que d'ajouter une directive que les principaux moteurs ignorent.\n\n## Contrôles\n\n1. Tester le fichier avec l'outil de test de robots.txt de la Search Console.\n2. Chercher dans les journaux les agents concernés et leurs codes de réponse.\n3. Vérifier que le pare-feu ou le CDN ne bloque pas ce que le fichier autorise.\n4. Relire le fichier à chaque changement de politique éditoriale.\n\n## À lire aussi\n\n- [GEO : checklist pour être cité par ChatGPT, Gemini et Perplexity](/blog/geo-generative-engine-optimization-checklist-2026)\n- [AEO : optimiser un site pour les moteurs de réponses en 2026](/blog/aeo-answer-engine-optimization-guide-2026)",
+    "date": "2026-12-09",
+    "updatedDate": "2026-12-09",
+    "views": 0,
+    "noindex": false,
+    "faq": [
+      {
+        "question": "Faut-il bloquer les robots d'entraînement ?",
+        "answer": "C'est un choix éditorial et juridique propre à chaque site. Bloquer ces robots n'empêche pas d'être exploré par les robots de recherche."
+      },
+      {
+        "question": "Un Disallow retire-t-il une page de Google ?",
+        "answer": "Non. Utilisez noindex ou une suppression via la Search Console."
+      },
+      {
+        "question": "Où placer la déclaration du sitemap ?",
+        "answer": "N'importe où dans le fichier, avec une URL absolue. En bas est la convention la plus lisible."
+      }
+    ]
   }
 ];
