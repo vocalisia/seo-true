@@ -190,6 +190,15 @@ export function SeoTrueShell({ children }: { children: ReactNode }) {
   );
 }
 
+const footerExtraLinks = [
+  { href: "/oliverlist-alternative", label: "Alternative Oliverlist" },
+  { href: "/seo-for-south-african-businesses", label: "SEO South Africa" },
+  {
+    href: "/blog/estrategias-link-building-2025-guia-completa-para-posicionar-en-google",
+    label: "Link building (ES)",
+  },
+];
+
 export function SeoTrueFooter() {
   return (
     <footer className="relative border-t border-white/10 bg-black/30">
@@ -204,6 +213,15 @@ export function SeoTrueFooter() {
         </div>
         <div className="flex flex-wrap gap-2 md:justify-end">
           {navItems.slice(1).map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="rounded-lg border border-white/10 px-3 py-2 text-slate-300 transition hover:border-cyan-200/50 hover:text-white"
+            >
+              {item.label}
+            </Link>
+          ))}
+          {footerExtraLinks.map((item) => (
             <Link
               key={item.href}
               href={item.href}
