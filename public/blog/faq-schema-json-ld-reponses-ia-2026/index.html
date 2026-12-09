@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQPage en JSON-LD : bien baliser sa FAQ en 2026</title>
+  <meta name="description" content="Quand et comment utiliser le balisage FAQPage : correspondance exacte avec le texte visible, exemple JSON-LD, limites d&#x27;affichage dans Google.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://seo-true.com/blog/faq-schema-json-ld-reponses-ia-2026/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="FAQPage en JSON-LD : bien baliser sa FAQ en 2026">
+  <meta property="og:description" content="Quand et comment utiliser le balisage FAQPage : correspondance exacte avec le texte visible, exemple JSON-LD, limites d&#x27;affichage dans Google.">
+  <meta property="og:url" content="https://seo-true.com/blog/faq-schema-json-ld-reponses-ia-2026/">
+  <meta property="og:image" content="https://seo-true.com/images/generated/seo-true-ai-analytics.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    body{margin:0;background:#030014;color:#e5e7eb;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.78}
+    a{color:#a5b4fc}header,article{max-width:860px;margin:auto;padding:30px 20px}.back{color:#94a3b8;text-decoration:none;font-size:14px}
+    h1{font-size:clamp(2.1rem,6vw,4.6rem);line-height:1.02;color:#fff;letter-spacing:-.04em;margin:42px 0 18px}
+    .lead{font-size:1.2rem;color:#cbd5e1}.meta{color:#94a3b8;font-size:14px;margin:18px 0 28px}
+    img.hero{width:100%;border-radius:24px;max-height:430px;object-fit:cover;box-shadow:0 24px 80px rgba(0,0,0,.35)}
+    h2{font-size:1.7rem;line-height:1.2;color:#fff;margin-top:42px}h3{color:#fff;margin-top:28px}p,li{color:#cbd5e1}
+    blockquote{border-left:4px solid #6366f1;margin:28px 0;padding:14px 18px;background:rgba(99,102,241,.08);border-radius:14px;color:#fff}
+    .note{background:rgba(15,23,42,.8);border:1px solid rgba(148,163,184,.22);border-radius:18px;padding:18px}.cta{margin-top:44px;padding:24px;border-radius:22px;background:linear-gradient(135deg,rgba(99,102,241,.25),rgba(34,211,238,.12));border:1px solid rgba(165,180,252,.28)}
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"FAQPage en JSON-LD : bien baliser sa FAQ en 2026","description":"Quand et comment utiliser le balisage FAQPage : correspondance exacte avec le texte visible, exemple JSON-LD, limites d'affichage dans Google.","image":"https://seo-true.com/images/generated/seo-true-ai-analytics.png","datePublished":"2026-12-09","dateModified":"2026-12-09","inLanguage":"fr","author":{"@type":"Organization","name":"SEO-True","url":"https://seo-true.com"},"publisher":{"@type":"Organization","name":"SEO-True","url":"https://seo-true.com","logo":{"@type":"ImageObject","url":"https://seo-true.com/og-image.png"}},"mainEntityOfPage":"https://seo-true.com/blog/faq-schema-json-ld-reponses-ia-2026/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SEO-True","item":"https://seo-true.com"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://seo-true.com/blog"},{"@type":"ListItem","position":3,"name":"FAQPage en JSON-LD : bien baliser sa FAQ en 2026","item":"https://seo-true.com/blog/faq-schema-json-ld-reponses-ia-2026/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Le FAQPage donne-t-il des étoiles ou un encart dans Google ?","acceptedAnswer":{"@type":"Answer","text":"Plus en général : l'affichage est très restreint. Ne le comptez pas comme levier de clics."}},{"@type":"Question","name":"Puis-je mettre du HTML dans les réponses ?","acceptedAnswer":{"@type":"Answer","text":"Oui, un HTML limité (liens, listes, gras) est accepté dans le champ text."}},{"@type":"Question","name":"Faut-il baliser une FAQ générée automatiquement ?","acceptedAnswer":{"@type":"Answer","text":"Seulement si elle est relue et utile au lecteur."}}]}]}</script>
+</head>
+<body>
+<header>
+  <a class="back" href="/blog">Retour Blog SEO-True</a>
+  <h1>FAQPage en JSON-LD : bien baliser sa FAQ en 2026</h1>
+  <p class="lead">Quand et comment utiliser le balisage FAQPage : correspondance exacte avec le texte visible, exemple JSON-LD, limites d&#x27;affichage dans Google.</p>
+  <p class="meta">Publié le 9 décembre 2026 - Mis à jour le 9 décembre 2026 - SEO-True - Schema</p>
+</header>
+<article>
+  <blockquote><strong>En bref :</strong> Le balisage FAQPage décrit en JSON-LD les questions et réponses déjà visibles sur la page. Il doit reproduire exactement le texte affiché. Google limite l&#x27;affichage de ces résultats enrichis, mais le balisage reste lisible par d&#x27;autres systèmes.</blockquote>
+  <h2>Règles de base</h2><ul><li>Chaque question et chaque réponse du JSON-LD existe telle quelle dans le HTML visible.</li><li>Une seule FAQ par page, sur le sujet de la page.</li><li>Aucune publicité ni appel commercial déguisé en réponse.</li></ul><h2>Exemple minimal</h2><pre><code>{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{
+    "@type": "Question",
+    "name": "Qu'est-ce que l'AEO ?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Structurer une page pour fournir une réponse courte et citable."
+    }
+  }]
+}</code></pre><h2>Ce que le balisage ne fait pas</h2><p>Il n'améliore pas à lui seul le classement et n'assure pas une mise en avant. Google a réduit l'affichage des résultats enrichis FAQ ; la valeur principale est la clarté de la structure. Associez-le au schéma Article et Organization décrits dans <a href="/blog/schema-article-organization-seo-ia/">cet article</a>.</p><h2>Contrôle avant publication</h2><p>Validez le JSON, comparez les textes avec la page rendue, puis testez l'URL avec l'outil de test des résultats enrichis. Relancez ce contrôle à chaque modification de la FAQ. Voir aussi l'<a href="/blog/aeo-answer-engine-optimization-guide-2026/">approche AEO</a>.</p>
+  <h2>FAQ</h2>
+  <h3>Le FAQPage donne-t-il des étoiles ou un encart dans Google ?</h3><p>Plus en général : l&#x27;affichage est très restreint. Ne le comptez pas comme levier de clics.</p><h3>Puis-je mettre du HTML dans les réponses ?</h3><p>Oui, un HTML limité (liens, listes, gras) est accepté dans le champ text.</p><h3>Faut-il baliser une FAQ générée automatiquement ?</h3><p>Seulement si elle est relue et utile au lecteur.</p>
+  <h2>Sources</h2>
+  <p><a href="https://developers.google.com/search/docs/appearance/structured-data/faqpage">Google Search Central : FAQPage</a><br><a href="https://schema.org/FAQPage">schema.org : FAQPage</a></p>
+  <h2>À lire aussi</h2>
+  <p><a href="/blog/aeo-answer-engine-optimization-guide-2026/">AEO : optimiser un site pour les moteurs de réponses en 2026</a> · <a href="/blog/schema-article-organization-seo-ia/">Schéma Article et Organization pour le SEO IA</a></p>
+  <div class="cta"><strong>Prochaine étape :</strong> demandez un audit gratuit de 30 minutes via la <a href="/contact">page contact</a>.</div>
+</article>
+</body>
+</html>

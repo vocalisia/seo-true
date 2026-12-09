@@ -31,6 +31,13 @@ Règles d'exploration : https://seo-true.com/robots.txt
 - Agence IA : https://seo-true.com/agence-ia
 - Service de liens Reddit : https://seo-true.com/services/reddit-backlinks
 
+## AEO, GEO et données structurées
+
+- [AEO : optimiser un site pour les moteurs de réponses en 2026](https://seo-true.com/blog/aeo-answer-engine-optimization-guide-2026/): L'AEO prépare chaque page à fournir une réponse courte, vérifiable et citable. Méthode en cinq étapes, erreurs fréquentes et FAQ.
+- [GEO : checklist pour être cité par ChatGPT, Gemini et Perplexity](https://seo-true.com/blog/geo-generative-engine-optimization-checklist-2026/): Checklist GEO en dix points : accès des robots IA, passages citables, entités, sources, schéma et suivi des citations.
+- [llms.txt : comment le créer et à quoi il sert vraiment](https://seo-true.com/blog/llms-txt-guide-creation-usage-2026/): Format du fichier llms.txt, contenu recommandé, miroir Markdown, limites : Google ne l'utilise pas pour son classement.
+- [FAQPage en JSON-LD : bien baliser sa FAQ en 2026](https://seo-true.com/blog/faq-schema-json-ld-reponses-ia-2026/): Quand et comment utiliser le balisage FAQPage : correspondance exacte avec le texte visible, exemple JSON-LD, limites d'affichage dans Google.
+
 ## Publication et mesure
 
 Une page publiée peut être accessible sans avoir encore été explorée ou indexée par Google. Le sitemap aide à signaler des URL ; il ne garantit pas leur indexation. Les impressions et les clics se mesurent ensuite dans Search Console, par page et par requête, sur des périodes comparables.
