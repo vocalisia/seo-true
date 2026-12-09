@@ -7,6 +7,7 @@ import { growthArticles20260713 } from "./articles-growth-20260713"
 import { growthArticles20260714 } from "./articles-growth-20260714"
 import { growthArticles20260714Extra } from "./articles-growth-20260714-extra"
 import { seo3000Articles20260812 } from "./articles-seo3000-20260812"
+import { aeoGeoArticles20261209 } from "./articles-aeo-geo-20261209"
 import { inboundAuditArticles20260721 } from "./articles-inbound-audit-20260721"
 import { inboundAuditArticlesLocales20260724 } from "./articles-inbound-audit-locales-20260724"
 
@@ -68,6 +69,7 @@ const rawArticles: Record<string, unknown>[] = [
   ...(growthArticles20260714 as Record<string, unknown>[]),
   ...(growthArticles20260714Extra as Record<string, unknown>[]),
   ...(seo3000Articles20260812 as unknown as Record<string, unknown>[]),
+  ...(aeoGeoArticles20261209 as unknown as Record<string, unknown>[]),
   ...(inboundAuditArticles20260721 as Record<string, unknown>[]),
   ...(inboundAuditArticlesLocales20260724 as Record<string, unknown>[]),
 ]
