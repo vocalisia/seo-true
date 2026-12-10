@@ -9,6 +9,7 @@ import { growthArticles20260714Extra } from "./articles-growth-20260714-extra"
 import { seo3000Articles20260812 } from "./articles-seo3000-20260812"
 import { aeoGeoArticles20261209 } from "./articles-aeo-geo-20261209"
 import { applyEnrichment } from "./article-enrichments-20261210"
+import { articleEnrichment20261209 } from "./article-enrichment-20261209"
 import { inboundAuditArticles20260721 } from "./articles-inbound-audit-20260721"
 import { inboundAuditArticlesLocales20260724 } from "./articles-inbound-audit-locales-20260724"
 
@@ -81,7 +82,8 @@ const articles: Article[] = rawArticles.map((raw) => {
   const a: Record<string, unknown> = override
     ? { ...raw, ...(override.values as Record<string, unknown>) }
     : raw
-  const body = `${a.body as string}${override?.bodyAppend ?? ""}`
+  const enrichment = articleEnrichment20261209[originalSlug]
+  const body = `${a.body as string}${override?.bodyAppend ?? ""}${enrichment ? `\n\n${enrichment}` : ""}`
 
   return {
     id: a.id as number,
@@ -99,7 +101,7 @@ const articles: Article[] = rawArticles.map((raw) => {
     imageAlt: a.imageAlt as string | undefined,
     body: normalizeArticleLinks(body),
     date: a.date as string,
-    updatedDate: a.updatedDate as string | undefined,
+    updatedDate: enrichment ? "2026-12-09" : (a.updatedDate as string | undefined),
     views: a.views as number,
     noindex: (a.noindex as boolean | undefined) ?? false,
     faq: a.faq as FaqItem[] | undefined,

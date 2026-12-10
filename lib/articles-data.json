@@ -8795,31 +8795,31 @@
   },
   {
     "id": 344,
-    "title": "Indexation rapide : Search Console, sitemap et controle post-publication",
-    "seoTitle": "Indexation rapide Search Console : sitemap et controle SEO",
+    "title": "Indexation rapide : Search Console, sitemap et contrôle post-publication",
+    "seoTitle": "Indexation Google : sitemap et Search Console",
     "category": "indexation",
     "keywords": "indexation rapide Search Console, sitemap SEO, controle post publication",
     "meta": "Procedure propre pour faire decouvrir une page : statut 200, sitemap, liens internes, Search Console et verification live.",
     "image": "/images/generated/seo-true-ai-analytics.png",
-    "body": "> **Reponse courte :** pour accelerer la decouverte d'une page, publiez une URL en statut 200, ajoutez-la au sitemap, liez-la depuis une page connue, puis soumettez le sitemap dans Search Console.\n\n## Checklist technique\n\nControlez canonical, robots meta, robots.txt, sitemap.xml, liens internes et rendu HTML. Une page inaccessible ou orpheline ralentit l'indexation.\n\n## Search Console\n\nLa soumission ne garantit pas un classement. Elle signale simplement a Google que le sitemap doit etre relu. Pour les contenus strategiques, inspectez aussi l'URL.\n\n## Apres publication\n\nVerifiez le contenu visible, l'image, le title, la description et le schema. Utilisez ensuite la [checklist SEO LLM](/blog/checklist-seo-llm-google-gemini-2026).\n\n## Erreurs frequentes\n\nPublier sans lien interne, oublier le sitemap, utiliser une canonical contradictoire ou soumettre une URL qui redirige inutilement.\n\n## Sources\n\n[Google Search Central - AI features and your website](https://developers.google.com/search/docs/appearance/ai-overviews)\n[Google Search Central - Helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)\n[Google Search Central - Structured data gallery](https://developers.google.com/search/docs/appearance/structured-data/search-gallery)",
+    "body": "> **Réponse courte :** pour accélérer la découverte d'une page, publiez une URL en statut 200, ajoutez-la au sitemap, liez-la depuis une page connue, puis soumettez le sitemap dans Search Console.\n\n## Checklist technique\n\nContrôlez canonical, robots meta, robots.txt, sitemap.xml, liens internes et rendu HTML. Une page inaccessible ou orpheline ralentit l'indexation.\n\n## Search Console\n\nLa soumission ne garantit pas un classement. Elle signale simplement à Google que le sitemap doit être relu. Pour les contenus stratégiques, inspectez aussi l'URL.\n\n## Après publication\n\nVérifiez le contenu visible, l'image, le title, la description et le schéma. Utilisez ensuite la [checklist SEO LLM](/blog/checklist-seo-llm-google-gemini-2026).\n\n## Erreurs fréquentes\n\nPublier sans lien interne, oublier le sitemap, utiliser une canonical contradictoire ou soumettre une URL qui redirige inutilement.\n\n## Que veulent dire les statuts de la Search Console ?\n\nLe rapport sur l'indexation des pages donne un motif pour chaque page absente de l'index. Tous ne sont pas des erreurs.\n\n### Détectée, actuellement non indexée\n\nGoogle connaît l'adresse mais ne l'a pas encore explorée. Selon sa documentation, il a en général reporté l'exploration pour ne pas surcharger le site.\n\nÀ vérifier : le temps de réponse du serveur, et la présence de liens internes vers la page.\n\n### Explorée, actuellement non indexée\n\nGoogle a lu la page et ne l'a pas retenue dans l'index. Il précise que ce message est courant et ne signale pas forcément un problème.\n\nPour une page importante, comparez-la aux autres pages du site : apporte-t-elle une réponse qui n'existe pas déjà ailleurs ? Si deux pages disent la même chose, mieux vaut les réunir.\n\n### Autre page avec balise canonique correcte\n\nLa page se présente comme une variante d'une autre, et Google a suivi cette indication. Il n'y a rien à corriger si c'est bien ce que vous vouliez.\n\n### Page avec redirection\n\nL'adresse redirige vers une autre : elle ne sera pas indexée elle-même. Remplacez-la par l'adresse finale dans le sitemap et dans vos liens internes.\n\n### Introuvable (404)\n\nLa page n'existe plus. Retirez-la du sitemap. Si un contenu équivalent existe, redirigez vers lui.\n\n## Peut-on forcer Google à indexer une page ?\n\nNon. L'outil d'inspection d'URL permet de demander une nouvelle exploration, avec un quota. Google indique que répéter la demande pour la même adresse n'accélère rien. Pour un grand nombre de pages, envoyez un sitemap.\n\n## Un sitemap suffit-il pour être indexé ?\n\nNon. Google présente l'envoi d'un sitemap comme une suggestion : il aide à découvrir les adresses, sans garantir leur exploration ni leur indexation.\n\n## Sources\n\n[Google Search Console - Rapport sur l'indexation des pages](https://support.google.com/webmasters/answer/7440203?hl=fr)\n[Google Search Central - Demander une nouvelle exploration](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl?hl=fr)\n[Google Search Central - Créer et envoyer un sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap?hl=fr)\n[Google Search Central - AI features and your website](https://developers.google.com/search/docs/appearance/ai-overviews)\n[Google Search Central - Helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)",
     "faq": [
       {
-        "question": "Un sitemap force-t-il l'indexation ?",
-        "answer": "Non. Il aide la decouverte, mais Google decide ensuite quoi indexer."
+        "question": "Peut-on forcer Google à indexer une page ?",
+        "answer": "Non. L'outil d'inspection d'URL permet de demander une nouvelle exploration, avec un quota. Google indique que répéter la demande pour la même adresse n'accélère rien. Pour un grand nombre de pages, envoyez un sitemap."
       },
       {
-        "question": "Faut-il soumettre chaque URL ?",
-        "answer": "Pour un lot de pages, soumettre le sitemap suffit souvent."
+        "question": "Un sitemap suffit-il pour être indexé ?",
+        "answer": "Non. Google présente l'envoi d'un sitemap comme une suggestion : il aide à découvrir les adresses, sans garantir leur exploration ni leur indexation."
       },
       {
-        "question": "Pourquoi une page reste non indexee ?",
-        "answer": "Qualite faible, duplication, signaux faibles ou problemes techniques peuvent bloquer."
+        "question": "Pourquoi une page reste-t-elle non indexée ?",
+        "answer": "Qualité faible, duplication, signaux faibles ou problèmes techniques peuvent bloquer."
       }
     ],
     "status": "published",
     "lang": "fr",
     "date": "2026-06-02",
-    "updatedDate": "2026-06-02",
+    "updatedDate": "2026-12-09",
     "views": 0
   },
   {

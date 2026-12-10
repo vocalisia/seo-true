@@ -5,8 +5,8 @@
 export const legacySeo3000RecoveryRedirects = [
   { source: "/blog/google-analytics-4-configuration-e-commerce-guide-pas-a-pas", destination: "/blog/ga4-e-commerce-configuration-complete", permanent: true },
   { source: "/blog/profound-vs-seo-clarity-quel-outil-pour-automatiser-votre-workflow-seo", destination: "/blog/profound-vs-seo-clarity-outil-automatiser-workflow-seo", permanent: true },
-  { source: "/blog/schema-markup-guide-complet-seo-2026", destination: "/blog/schema-markup-seo-guide-complet-json-ld-2026", permanent: true },
-  { source: "/blog/core-web-vitals-france-guide-optimisation-2026", destination: "/blog/core-web-vitals-france-guide-doptimisation-2026", permanent: true },
+  { source: "/blog/schema-markup-guide-complet-seo-2026", destination: "/blog/schema-markup-guide-complet-des-donnees-structurees", permanent: true },
+  { source: "/blog/core-web-vitals-france-guide-optimisation-2026", destination: "/blog/core-web-vitals-guide-complet-pour-ameliorer-lexperience-utilisateur-2026", permanent: true },
   { source: "/blog/referencement-local-france-guide-complet", destination: "/blog/referencement-local-france-guide-complet-hors-paris-2026", permanent: true },
   { source: "/blog/cocon-semantique-seo-ia-2026", destination: "/blog/cocon-semantique-seo-ia-plan-2026", permanent: true },
   { source: "/blog/guest-posting-france-obtenir-des-backlinks-de-qualite", destination: "/blog/guest-posting-france-obtenir-des-backlinks-de-qualite-en-2026", permanent: true },
@@ -48,6 +48,22 @@ export const legacySeo3000RecoveryRedirects = [
   { source: "/blog/contenu-expert-a-partir-dun-audit", destination: "/blog/contenu-expert-transformer-un-audit-en-articles", permanent: true },
   { source: "/blog/seo-local-multi-villes-sans-duplication", destination: "/blog/seo-local-multi-villes-eviter-les-pages-dupliquees", permanent: true },
   { source: "/blog/getautoseo-review-2026-alternatives-and-verdict", destination: "/getautoseo-alternative", permanent: true },
+  // 2026-12-09: same-topic duplicates crawled but not indexed, merged into the strongest page
+  { source: "/blog/core-web-vitals-guide-doptimisation-complet-2025", destination: "/blog/core-web-vitals-guide-complet-pour-ameliorer-lexperience-utilisateur-2026", permanent: true },
+  { source: "/blog/core-web-vitals-france-guide-doptimisation-2026", destination: "/blog/core-web-vitals-guide-complet-pour-ameliorer-lexperience-utilisateur-2026", permanent: true },
+  { source: "/blog/core-web-vitals-seo-guide-complet", destination: "/blog/core-web-vitals-guide-complet-pour-ameliorer-lexperience-utilisateur-2026", permanent: true },
+  { source: "/blog/core-web-vitals-france-priorites", destination: "/blog/core-web-vitals-guide-complet-pour-ameliorer-lexperience-utilisateur-2026", permanent: true },
+  { source: "/blog/core-web-vitals-complete-optimization-guide-for-2025", destination: "/blog/core-web-vitals-complete-guide-to-optimizing-user-experience-2026", permanent: true },
+  { source: "/blog/donnees-structurees-guide-schema-markup-seo-2026", destination: "/blog/schema-markup-guide-complet-des-donnees-structurees", permanent: true },
+  { source: "/blog/schema-markup-seo-guide-complet-json-ld-2026", destination: "/blog/schema-markup-guide-complet-des-donnees-structurees", permanent: true },
+  { source: "/blog/donnees-structurees-seo-guide-complet", destination: "/blog/schema-markup-guide-complet-des-donnees-structurees", permanent: true },
+  { source: "/blog/structured-data-complete-schema-markup-seo-guide-2026", destination: "/blog/schema-markup-complete-guide-to-structured-data-for-seo", permanent: true },
+  { source: "/blog/structured-data-seo-complete-guide", destination: "/blog/schema-markup-complete-guide-to-structured-data-for-seo", permanent: true },
+  { source: "/blog/referencement-local-paris-dominer-les-recherches-de-proximite-en-2026", destination: "/blog/referencement-local-paris-guide-complet-pour-les-entreprises", permanent: true },
+  { source: "/blog/seo-local-lyon-guide-complet-2026", destination: "/blog/seo-local-lyon-dominer-google-maps-dans-la-capitale-des-gaules", permanent: true },
+  { source: "/blog/automatiser-son-contenu-seo-avec-lia-workflow-complet", destination: "/blog/automatiser-votre-contenu-seo-avec-lia-guide-complet", permanent: true },
+  { source: "/blog/seo-automation-with-ai-practical-guide-2026", destination: "/blog/automate-your-seo-content-with-ai-complete-workflow-guide", permanent: true },
+  { source: "/blog/complete-seo-audit-checklist", destination: "/blog/seo-audit-complete-checklist-to-fix-your-website-in-2026", permanent: true },
   { source: "/blog/trafic-organique-qualifie-vraie-valeur", destination: "/blog/trafic-organique-qualifie-mesurer-la-vraie-valeur", permanent: true }
 ] as const
 
