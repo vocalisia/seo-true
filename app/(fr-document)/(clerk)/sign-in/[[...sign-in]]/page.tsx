@@ -133,7 +133,7 @@ export default function SignInPage() {
                   colorNeutral: "#ffffff",
                   borderRadius: "0.75rem",
                   fontFamily: "Inter, system-ui, sans-serif",
-                },
+                } as Record<string, string>, // older variable names, no longer in Clerk's types
                 elements: {
                   rootBox: "w-full",
                   card: "bg-white/[0.03] border border-white/10 shadow-2xl shadow-indigo-500/5 backdrop-blur-xl",
