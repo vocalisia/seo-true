@@ -376,6 +376,62 @@ Méthode : saisissez chaque variante dans le moteur configuré sur le pays cible
       ["Faut-il traduire toutes les pages d'un coup ?", "Non. Commencez par les pages qui correspondent à une demande réelle sur le marché visé, puis élargissez selon les données de la Search Console."],
     ],
   },
+  "search-console-indexation-multilingue": {
+    md: `## Cas d'un site Next.js multilingue
+
+Avant de lire les rapports de la Search Console, vérifiez que le site envoie des signaux cohérents.
+
+- Chaque version linguistique a sa propre URL et elle est générée côté serveur, par exemple avec generateStaticParams.
+- Chaque page déclare une canonical vers elle-même et les alternates de ses traductions dans ses métadonnées.
+- Le sitemap liste toutes les versions et aucune URL redirigée.
+- L'inspection d'URL montre que la canonical retenue par Google est celle que vous avez déclarée.`,
+    faqTitle: "Indexation multilingue avec Next.js",
+    faq: [
+      ["Que faire si Google retient une autre canonical que la mienne ?", "Comparez les deux pages. Si elles sont presque identiques, différenciez réellement leur contenu ou fusionnez-les."],
+    ],
+  },
+  "search-console-for-multilingual-indexation": {
+    md: `## The case of a multilingual Next.js site
+
+Before reading Search Console reports, check that the site sends consistent signals.
+
+- Each language version has its own URL and is rendered on the server, for example with generateStaticParams.
+- Each page declares a canonical to itself and lists its translations as alternates in its metadata.
+- The sitemap lists every version and no redirected URL.
+- URL Inspection shows that the canonical Google selected is the one you declared.`,
+    faqTitle: "Multilingual indexing with Next.js",
+    faq: [
+      ["What if Google selects a different canonical from mine?", "Compare the two pages. If they are nearly identical, make their content genuinely different or merge them."],
+    ],
+  },
+  "search-console-voor-meertalige-indexatie": {
+    md: `## Een meertalige Next.js-site
+
+Controleer eerst of de site consistente signalen geeft, voordat u de rapporten in Search Console leest.
+
+- Elke taalversie heeft een eigen URL en wordt op de server gerenderd, bijvoorbeeld met generateStaticParams.
+- Elke pagina heeft een canonical naar zichzelf en vermeldt de vertalingen als alternates in de metadata.
+- De sitemap bevat alle versies en geen doorgestuurde URL's.
+- URL-inspectie toont dat Google de canonical kiest die u hebt opgegeven.`,
+    faqTitle: "Meertalige indexatie met Next.js",
+    faq: [
+      ["Wat als Google een andere canonical kiest dan de mijne?", "Vergelijk beide pagina's. Zijn ze bijna identiek, maak de inhoud dan echt verschillend of voeg ze samen."],
+    ],
+  },
+  "search-console-fur-mehrsprachige-indexierung": {
+    md: `## Der Fall einer mehrsprachigen Next.js-Website
+
+Prüfen Sie vor den Berichten in der Search Console, ob die Website einheitliche Signale sendet.
+
+- Jede Sprachversion hat eine eigene URL und wird serverseitig gerendert, etwa mit generateStaticParams.
+- Jede Seite setzt ein Canonical auf sich selbst und nennt ihre Übersetzungen als Alternates in den Metadaten.
+- Die Sitemap enthält alle Versionen und keine weitergeleiteten URLs.
+- Die URL-Prüfung zeigt, dass Google das von Ihnen angegebene Canonical gewählt hat.`,
+    faqTitle: "Mehrsprachige Indexierung mit Next.js",
+    faq: [
+      ["Was tun, wenn Google ein anderes Canonical wählt?", "Vergleichen Sie beide Seiten. Sind sie fast identisch, unterscheiden Sie die Inhalte deutlich oder führen Sie die Seiten zusammen."],
+    ],
+  },
   "autonomous-ai-seo-agents-workflow-without-human-intervention-2026": {
     md: `## Which actions an agent may take alone
 

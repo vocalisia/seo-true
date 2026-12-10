@@ -64,7 +64,12 @@ export const legacySeo3000RecoveryRedirects = [
   { source: "/blog/automatiser-son-contenu-seo-avec-lia-workflow-complet", destination: "/blog/automatiser-votre-contenu-seo-avec-lia-guide-complet", permanent: true },
   { source: "/blog/seo-automation-with-ai-practical-guide-2026", destination: "/blog/automate-your-seo-content-with-ai-complete-workflow-guide", permanent: true },
   { source: "/blog/complete-seo-audit-checklist", destination: "/blog/seo-audit-complete-checklist-to-fix-your-website-in-2026", permanent: true },
-  { source: "/blog/trafic-organique-qualifie-vraie-valeur", destination: "/blog/trafic-organique-qualifie-mesurer-la-vraie-valeur", permanent: true }
+  { source: "/blog/trafic-organique-qualifie-vraie-valeur", destination: "/blog/trafic-organique-qualifie-mesurer-la-vraie-valeur", permanent: true },
+  // 2026-12-10: Next.js multilingual indexation pages (~95% same text as the Search Console ones)
+  { source: "/blog/indexation-nextjs-multilingue-fr-en-de-nl", destination: "/blog/search-console-indexation-multilingue", permanent: true },
+  { source: "/blog/nextjs-multilingual-indexation-fr-en-de-nl", destination: "/blog/search-console-for-multilingual-indexation", permanent: true },
+  { source: "/blog/nextjs-meertalige-indexatie-fr-en-de-nl", destination: "/blog/search-console-voor-meertalige-indexatie", permanent: true },
+  { source: "/blog/mehrsprachige-nextjs-indexierung-fr-en-de-nl", destination: "/blog/search-console-fur-mehrsprachige-indexierung", permanent: true }
 ] as const
 
 export const legacySeo3000SitemapExcludedSlugs = new Set([
