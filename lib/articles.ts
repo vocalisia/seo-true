@@ -8,6 +8,7 @@ import { growthArticles20260714 } from "./articles-growth-20260714"
 import { growthArticles20260714Extra } from "./articles-growth-20260714-extra"
 import { seo3000Articles20260812 } from "./articles-seo3000-20260812"
 import { aeoGeoArticles20261209 } from "./articles-aeo-geo-20261209"
+import { applyEnrichment } from "./article-enrichments-20261210"
 import { inboundAuditArticles20260721 } from "./articles-inbound-audit-20260721"
 import { inboundAuditArticlesLocales20260724 } from "./articles-inbound-audit-locales-20260724"
 
@@ -103,7 +104,7 @@ const articles: Article[] = rawArticles.map((raw) => {
     noindex: (a.noindex as boolean | undefined) ?? false,
     faq: a.faq as FaqItem[] | undefined,
   }
-})
+}).map(applyEnrichment)
 
 const duplicateIds = articles.filter(
   (article, index) => articles.findIndex((candidate) => candidate.id === article.id) !== index,
