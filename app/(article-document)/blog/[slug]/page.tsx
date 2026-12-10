@@ -10,6 +10,7 @@ import {
   type Article,
 } from "@/lib/articles"
 import { getArticlePair } from "@/lib/article-pairs"
+import { pickRelatedArticles } from "@/lib/related-articles"
 import { visibleFaqEntries } from "@/lib/visible-faq"
 import { EcosystemCrosslinks } from "@/components/EcosystemCrosslinks"
 import { ArticleAuthorMeta } from "@/components/ArticleAuthorMeta"
@@ -133,22 +134,8 @@ function usesGenericSeoImage(image?: string) {
   return !image || /(?:https:\/\/seo-true\.com)?\/og-image\.(jpg|png|webp)$/i.test(image)
 }
 
-function getRelatedArticles(current: Article, count = 3): Article[] {
-  const all = getAllArticles()
-  const myKw = new Set(
-    (current.keywords || "").toLowerCase().split(/[\s,]+/).filter((w) => w.length > 3)
-  )
-  return all
-    .filter((a) => a.slug !== current.slug && a.lang === current.lang)
-    .map((a) => {
-      const kw = new Set((a.keywords || "").toLowerCase().split(/[\s,]+/).filter((w) => w.length > 3))
-      let score = 0
-      for (const k of myKw) if (kw.has(k)) score++
-      return { article: a, score }
-    })
-    .sort((a, b) => b.score - a.score)
-    .slice(0, count)
-    .map((x) => x.article)
+function getRelatedArticles(current: Article): Article[] {
+  return pickRelatedArticles(getAllArticles(), current)
 }
 
 export const dynamicParams = false
@@ -200,7 +187,8 @@ export async function generateMetadata({
   const displayTitle = article.seoTitle || article.title
 
   return {
-    title: `${displayTitle} - SEO-True Blog`,
+    // Long titles get truncated in results: only add the brand when it fits.
+    title: displayTitle.length <= 49 ? `${displayTitle} | SEO-True` : displayTitle,
     description: article.meta,
     alternates,
     ...(shouldNoindex ? { robots: { index: false, follow: true } } : {}),
